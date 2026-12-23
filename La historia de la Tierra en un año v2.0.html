@@ -1,0 +1,1571 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La historia de la Tierra en un año</title>
+<meta name="claude:search" content="Recurso interactivo que comprime la historia de la Tierra en un año: un calendario de hitos de la evolución con fichas y referencias, un zoom hasta el último minuto, un modo de predicción y un conversor de escala. Herramienta didáctica de tiempo profundo, al estilo del calendario cósmico.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Outfit:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f5f5f2,#121416);--ink:light-dark(#1c1f22,#eef0f1);--soft:light-dark(#5f656b,#a9afb4);--deep:#22262a;--sea:light-dark(#e6e7e3,#24282c);--coral:#f2a93b;--line:light-dark(#d8d9d4,#33383d);--card:light-dark(#fff,#1a1d20)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,system-ui,sans-serif;line-height:1.05;margin:0}
+button,input,select{font:inherit;font-size:16px}
+button{min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:0 16px;cursor:pointer}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.ill{display:grid;place-items:center;border-radius:50%;flex:none;overflow:hidden}
+.ill svg,.ill img{width:78%;height:78%;object-fit:cover}.ill img{width:100%;height:100%}
+.unit b,.zl b,.dgrid .su,.dgrid .wd:nth-child(7),.apa .links a,.sheet a{color:light-dark(#94600f,#f2b65a)!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--deep);color:#eef0f1;padding:28px 0 0}
+header h1{font-size:clamp(32px,6vw,52px)}
+header p{color:#c4c9cd;max-width:68ch;margin:10px 0 18px}
+header .subt{font:500 clamp(18px,2.6vw,24px)/1.3 Outfit,system-ui,sans-serif;color:#f6c46e;margin:8px 0 4px}
+.scale{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;color:#dde1e4;padding-bottom:18px}
+.scale b{color:#fff}
+.strip{display:flex;gap:8px;overflow-x:auto;padding:4px 0 16px;scroll-snap-type:x mandatory}
+.strip button{padding:0;border:0;background:transparent;min-height:0;flex:none;scroll-snap-align:start;display:flex;flex-direction:column;align-items:center;width:76px;color:#dde1e4;font-size:12px;line-height:1.2;text-align:center}
+.strip .ill{width:64px;height:64px;border:2px solid rgb(255 255 255/.25);margin-bottom:4px}
+.pv{display:inline-flex;gap:4px;align-items:center;background:rgb(255 255 255/.08);border-radius:12px;padding:4px;margin:0 0 14px;font-size:13px;color:#c4c9cd}
+.pv span{padding:0 8px}.pv button{min-height:34px;font-size:14px;background:transparent;border:0;color:#dde1e4;padding:0 12px}
+.pv button[aria-pressed=true]{background:#f6c46e;color:#22262a;font-weight:600}
+.strip.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(70px,1fr));overflow:visible;gap:10px 6px;scroll-snap-type:none}
+@media (min-width:900px){.strip.grid{grid-template-columns:repeat(12,1fr)}}
+.strip.grid button{width:auto;font-size:11.5px}.strip.grid .ill{width:54px;height:54px}
+.strip.tl{display:block;position:relative;overflow:visible;padding:0 0 10px}
+.strip.tl svg.lk{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.strip.tl button{position:absolute;width:98px;margin-left:-49px;font-size:12.5px;color:#f1f2f3}
+.strip.tl .tt{display:block;line-height:1.2;font-weight:500;text-wrap:balance}
+.strip.tl .ill{width:44px;height:44px;margin-bottom:2px;transition:transform .15s}
+.strip.tl button:hover .ill,.strip.tl button:focus-visible .ill{transform:scale(1.12);border-color:#f6c46e}
+.strip.tl .bar{position:absolute;left:0;right:0;border-radius:6px;overflow:hidden;display:flex;flex-direction:column;gap:2px}
+.strip.tl .bar>div{display:flex}.strip.tl .bar i{display:block;flex:none}
+.strip.tl .eo{height:22px}.strip.tl .eo i{height:100%;font:600 12px/22px Inter,system-ui,sans-serif;font-style:normal;color:#fff;text-align:center;overflow:hidden;white-space:nowrap;letter-spacing:.02em;border-right:1px solid rgb(0 0 0/.25)}
+.strip.tl .er{height:9px}.strip.tl .er i{height:100%}
+.strip.tl .lg{position:absolute;left:0;font-size:12px;color:#c4c9cd}.strip.tl .lg b{display:inline-block;width:10px;height:10px;border-radius:2px;margin:0 4px 0 12px;vertical-align:-1px}.strip.tl .lg b:first-of-type{margin-left:6px}
+.strip.tl .tmb{position:absolute;left:0;right:0;height:20px;display:flex;border-radius:5px;overflow:hidden;border:1px solid rgb(255 255 255/.18)}.strip.tl .tmb i{flex:none;font:600 11.5px/18px Inter,system-ui,sans-serif;font-style:normal;text-align:center;color:#e6e8ea;background:rgb(255 255 255/.06);white-space:nowrap;overflow:hidden;border-right:1px solid rgb(255 255 255/.14)}.strip.tl .tmb i.par{background:rgb(255 255 255/.16)}.strip.tl .tmb i:last-child{border-right:0}
+.strip.tl .mt{position:absolute;font-size:11.5px;color:#c4c9cd;transform:translateX(-50%)}
+.strip.tl .tk{position:absolute;width:1px;height:26px;background:rgb(255 255 255/.35)}
+.strip.tl svg.lk path{opacity:0;transition:opacity .15s}.strip.tl svg.lk path.on{opacity:1}
+.strip.tl svg.lk circle.on{r:5px;fill:#f6c46e}
+.strip.tl .ill{border-color:var(--ec)!important;border-width:3px!important}
+.strip.tl .pie{position:absolute;left:0;right:0;display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px}.strip.tl .ayuda{font-size:12px;color:#c4c9cd}
+.strip.tl .nota{font-size:12px;color:#f6c46e;text-align:right}
+nav{display:flex;gap:6px;overflow-x:auto}
+nav button{background:transparent;color:#dde1e4;border:0;border-radius:10px 10px 0 0;flex:none}
+nav button[aria-selected=true]{background:var(--bg);color:var(--ink);font-weight:600}
+</style>
+<header>
+  <div class="wrap">
+    <h1>La historia de la Tierra en un año</h1>
+    <p class="subt">Todo lo que pasó antes de la medianoche del 31 de diciembre</p>
+    <p>4.540 millones de años comprimidos en un calendario: la Tierra se forma el 1 de enero a las 00:00 y el presente es el último instante del año.</p>
+    <div class="strip" id="strip"></div>
+    <div class="scale" id="scale"></div>
+    <nav role="tablist" id="tabs">
+      <button role="tab" data-v="cal" aria-selected="true">Calendario</button>
+      <button role="tab" data-v="zoom" aria-selected="false">Zoom</button>
+      <button role="tab" data-v="pred" aria-selected="false">Predice</button>
+      <button role="tab" data-v="conv" aria-selected="false">Reto</button>
+      <button role="tab" data-v="ord" aria-selected="false">Ordena y coloca</button>
+      <button role="tab" data-v="eras" aria-selected="false">Eones y eras</button>
+      <button role="tab" data-v="full" aria-selected="false">Línea completa</button>
+    </nav>
+  </div>
+</header>
+
+<style>
+main{padding:28px 0 40px}
+section.view[hidden],#zsheet[hidden],#zline[hidden]{display:none}
+.lead{color:var(--soft);max-width:70ch;margin:0 0 18px}
+.months{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:12px}
+.month{position:relative;background:light-dark(#fefefc,#1e2225);border:1px solid var(--line);border-radius:4px 4px 3px 3px;padding:0 14px 16px;margin-top:16px;box-shadow:0 1px 0 var(--line),0 3px 0 light-dark(#efefeb,#181b1e),0 4px 0 var(--line),0 6px 0 light-dark(#e6e7e3,#15181a),0 7px 0 var(--line),0 12px 18px -10px rgb(0 0 0/.35)}
+.month::after{content:"";position:absolute;right:-1px;bottom:-1px;width:26px;height:26px;background:linear-gradient(135deg,transparent 50%,light-dark(#d8d9d4,#0f1113) 50%,var(--bg) 62%);border-radius:0 0 3px 0;box-shadow:-2px -2px 3px rgb(0 0 0/.08)}
+.rings{position:absolute;left:14px;right:14px;top:-12px;height:24px;background:radial-gradient(ellipse 3.5px 10px at 50% 50%,transparent 62%,#9aa9ae 66%,#c9d3d6 76%,#7f8f94 86%,transparent 90%) 0 0/16px 24px repeat-x;z-index:1}
+.mhead{margin:0 -14px;padding:20px 14px 10px;background:var(--deep);color:#fff;border-radius:3px 3px 0 0;position:relative}
+.mhead::before{content:"";position:absolute;left:14px;right:14px;top:6px;height:6px;background:radial-gradient(circle 2.6px at 50% 50%,light-dark(#121416,#040d10) 95%,transparent 100%) 0 0/16px 6px repeat-x}
+.month h3{font-size:24px;display:flex;justify-content:space-between;align-items:baseline;gap:8px;text-transform:capitalize}
+.month h3 small{font:13px Inter,sans-serif;color:#c4c9cd;text-transform:none}
+.dgrid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:2px;margin:10px 0 12px;text-align:center;font-size:13px}
+.dgrid .wd{font-weight:600;color:var(--soft);font-size:11px;padding-bottom:2px}
+.dgrid .wd:nth-child(7),.dgrid .su{color:var(--coral)}
+.dgrid span,.dgrid button{aspect-ratio:1.15;display:grid;place-items:center;border-radius:6px;min-height:0;padding:0;border:0;background:transparent;font:inherit;color:var(--ink)}
+.dgrid span.dd{border-top:1px solid var(--line)}
+.dgrid button{position:relative;background:var(--coral);color:#2b1a02;font-weight:700;cursor:pointer}
+.dgrid button:hover{filter:brightness(1.08)}
+.dgrid button small{position:absolute;top:-6px;right:-6px;background:var(--deep);color:#fff;border-radius:99px;font:700 9px/14px Inter,sans-serif;padding:0 4px}
+.month ul{list-style:none;margin:0;padding:0}
+.month li button{width:100%;text-align:left;border:0;padding:6px 8px;min-height:44px;display:flex;align-items:center;gap:10px;background:transparent}
+.month li .ill{width:40px;height:40px}.month li em{font-style:normal;flex:1}
+.month li button:hover{background:var(--sea)}
+.month li span{color:var(--soft);font-size:14px;flex:none}
+.empty{color:var(--soft);font-size:14px;margin:4px 0 0}
+.dec{grid-column:1/-1}.dec .mhead{background:var(--coral);color:#2b1a02}.dec .mhead small{color:#4a2e05}
+.dec .mbody{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:20px;align-items:start}
+@media(max-width:640px){.dec .mbody{grid-template-columns:minmax(0,1fr)}}
+.dec ul{columns:2 240px;margin-top:10px}
+
+/* hojas de pared realistas */
+#months{gap:26px 20px;align-items:start;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr))}
+#zsheet{gap:22px 16px;align-items:start}
+.wm .dn{position:absolute;left:5px;top:3px;font-style:normal;line-height:1.55}.wm.mini .dn{left:3px;top:2px}
+.wm{position:relative;padding:28px 8px 20px;background:light-dark(#e9e6df,#1b1e21);border-radius:12px}
+.wm.dec{grid-column:1/-1}
+.wm .nail{position:absolute;left:50%;top:6px;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#f4f4f4,#8a8f94 55%,#4a4f54);box-shadow:0 2px 3px rgb(0 0 0/.4);z-index:4}
+.wm .string{position:absolute;left:50%;top:12px;width:44%;height:32px;transform:translateX(-50%);border:2px solid #6d6a63;border-bottom:0;border-radius:50% 50% 0 0/100% 100% 0 0;clip-path:polygon(0 0,100% 0,100% 60%,0 60%)}
+.wm .pad{position:relative}
+.wm .pad::before,.wm .pad::after{content:"";position:absolute;left:6px;right:6px;bottom:-5px;height:100%;background:#f3efe6;border-radius:3px;box-shadow:0 1px 2px rgb(0 0 0/.25);z-index:0}
+.wm .pad::after{left:12px;right:12px;bottom:-10px;background:#ece7dc;z-index:-1}
+.wm .page{position:relative;z-index:1;background:#fbf9f4;color:#22262a;border-radius:3px;box-shadow:0 1px 0 rgb(0 0 0/.08),0 18px 30px -14px rgb(0 0 0/.5);overflow:hidden}
+.wm .page::after{content:"";position:absolute;inset:0;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .3 0 0 0 0 .25 0 0 0 0 .2 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E");mix-blend-mode:multiply}
+.wm .wire,.wm .holes{position:absolute;left:0;right:0;display:flex;justify-content:center;gap:7px;z-index:3;pointer-events:none}
+.wm .wire{top:-8px}.wm .holes{top:7px;z-index:2}
+.wm .wire i{display:block;width:6px;height:21px;border-radius:4px;background:linear-gradient(90deg,#5d6166,#e7e9eb 45%,#8b9095 70%,#4c5055);box-shadow:0 1px 1px rgb(0 0 0/.35)}
+.wm .holes i{display:block;width:6px;height:5px;border-radius:50%;background:#2a2d30}
+.wm .wire i.gap,.wm .holes i.gap{visibility:hidden;width:38px}
+.wm .photo{position:relative;min-height:150px;padding:30px 12px 30px;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px}
+.wm .photo::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 45%,transparent 55%,rgb(0 0 0/.4))}
+.wm .photo button{position:relative;z-index:1;border:0;background:transparent;padding:0;cursor:pointer;border-radius:50%;min-height:0}
+.wm .photo button:focus-visible{outline:3px solid #fff}
+.wm .photo .ill{width:84px;height:84px;background:#f4efe6!important;box-shadow:0 0 0 3px rgb(255 255 255/.55),0 8px 14px -6px rgb(0 0 0/.55)}
+.wm .photo.many{gap:8px}.wm .photo.many .ill{width:60px;height:60px}
+.wm .photo.lots{gap:8px}.wm .photo.lots .ill{width:76px;height:76px}
+@media (max-width:700px){.wm .photo.lots .ill{width:56px;height:56px}}
+.wm .photo .more{position:relative;z-index:1;color:#fff;font:700 15px Outfit,sans-serif}
+.wm .cap{position:absolute;left:12px;right:12px;bottom:7px;z-index:1;color:#f6f1e6;font-size:12px;text-shadow:0 1px 2px rgb(0 0 0/.8);margin:0}
+.wm .mh{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:12px 2px 4px;border-bottom:2px solid #22262a;margin:0 14px}
+.wm .mh h3{font-size:26px;text-transform:capitalize;margin:0}.wm .mh span{font-size:12px;color:#5f6367;text-align:right}
+.wm .cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));margin:6px 14px 12px}
+.wm .cal b{font:600 11px Inter,sans-serif;color:#5f6367;text-align:center;padding:5px 0}
+.wm .cal b:nth-child(7){color:#a0531a}
+.wm .cal>span,.wm .cal>button{position:relative;height:44px;border:0;border-top:1px solid #e2ddd2;border-left:1px solid #e2ddd2;padding:3px 5px;font:500 13px Outfit,sans-serif;color:#22262a;text-align:left;background:transparent;border-radius:0;min-height:0;display:block}
+.wm .cal>:nth-child(7n+7){border-right:1px solid #e2ddd2}
+.wm .cal .su{color:#a0531a}.wm .cal .x{color:#c4bfb4}
+.wm .cal>button{cursor:pointer}.wm .cal>button:hover{background:#f3e7d6}.wm .cal>button:focus-visible{outline:2px solid #a8460f;outline-offset:-2px}
+.wm .ring{position:absolute;left:0;top:-4px;width:30px;height:27px;pointer-events:none}
+.wm .note{position:absolute;left:3px;right:1px;bottom:2px;font:600 14px/1 Caveat,cursive;color:#a8460f;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wm .lst{padding:0 14px 6px}
+.wm .lst ul{list-style:none;margin:0;padding:0}
+.wm .lst li button{width:100%;text-align:left;border:0;padding:6px 8px;min-height:44px;display:flex;align-items:center;gap:10px;background:transparent;color:#22262a;border-radius:8px}
+.wm .lst li button:hover{background:#f1ebe0}
+.wm .lst .ill{width:38px;height:38px}.wm .lst em{font-style:normal;flex:1}.wm .lst li span{color:#5f6367;font-size:13px;flex:none}.wm .lst li .dh{color:#3c4044;line-height:1.35;min-width:76px}.wm .lst li .dh small{color:#7a7e82;font-size:11.5px}
+.wm .foot{display:flex;justify-content:space-between;padding:4px 16px 12px;font-size:11px;color:#6a6e72}
+.wm.dec .body{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:10px;align-items:start}
+.wm.dec .lst ul{columns:2 230px;margin-top:8px}
+@media(max-width:700px){.wm.dec .body{grid-template-columns:minmax(0,1fr)}}
+.wm.mini{padding:24px 6px 14px}.wm.mini .mh h3{font-size:18px}.wm.mini .cal>span,.wm.mini .cal>button{height:28px;font-size:11px;padding:2px 3px}
+.wm.mini .ring{width:22px;height:20px;top:-2px}.wm.mini .wire i,.wm.mini .holes i{width:4px}.wm.mini .wire i{height:17px}.wm.mini .wire{top:-7px}.wm.mini .holes{top:6px}
+.wm.mini .cal{margin:4px 8px 10px}.wm.mini .mh{margin:0 8px;padding-top:18px}
+</style>
+<main class="wrap">
+<section class="view" id="v-cal">
+  <p class="lead">Cada punto es un hito. Pulsa cualquiera para ver su fecha real, qué dice el artículo y su enlace. Fíjate en cuántos se amontonan en diciembre.</p>
+  <div class="months" id="months"></div>
+</section>
+
+<style>
+.levels{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.levels button[aria-pressed=true]{background:var(--deep);color:#fff;border-color:var(--deep)}
+.unit{font-family:Outfit,sans-serif;font-size:clamp(22px,3.5vw,30px);margin:6px 0 20px}
+.unit b{color:var(--coral)}
+.track{position:relative;height:150px;margin:0 8px}
+.track .axis{position:absolute;left:0;right:0;top:72px;height:6px;background:var(--deep);border-radius:3px}
+:root[data-theme=dark] .track .axis{background:#4a5157}
+.mk{position:absolute;top:61px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;border:0;background:transparent;padding:0;min-height:0}
+.mk i{width:14px;height:14px;border-radius:50%;background:var(--coral);border:2px solid var(--bg);margin-top:7px}
+.mk span{position:absolute;font:600 13px Inter,sans-serif;background:var(--bg);padding:1px 5px;border-radius:6px}
+.tline{margin-top:26px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px 12px}
+.tline h3{font-size:18px;margin-bottom:4px}
+.bands{position:absolute;left:0;right:0;top:64px;height:22px;display:flex;border-radius:4px;overflow:hidden}
+.bands div{height:100%;color:#fff;font-size:11px;line-height:22px;text-align:center;overflow:hidden;white-space:nowrap;text-overflow:clip;border-right:1px solid rgb(255 255 255/.5)}
+.track .axis{display:none}
+.mk.ref i{background:#7f8f94}
+.zclock{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:24px;align-items:center}
+@media(max-width:700px){.zclock{grid-template-columns:minmax(0,1fr)}}
+.clock svg{width:100%;height:auto;display:block;filter:drop-shadow(0 10px 14px rgb(0 0 0/.25))}
+.clock .mkc{cursor:pointer}.clock .mkc:focus-visible circle{stroke:var(--ink);stroke-width:3}
+.months.yr{grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr))}
+.mini{padding-bottom:10px}.mini h3{font-size:18px}.mini .mhead{padding:16px 12px 8px}.mini .dgrid{font-size:11px;margin-bottom:0}
+.zl .ref{display:flex;align-items:center;gap:8px;padding:4px 6px;min-height:40px;color:var(--soft)}.zl .ref b{color:var(--soft)}
+.zl{list-style:none;padding:0;margin:0}
+.zl button{border:0;background:transparent;width:100%;text-align:left;min-height:40px;padding:4px 6px}
+.zl button:hover{background:var(--sea)}.zl button{display:flex;align-items:center;gap:8px}.zl .ill{width:36px;height:36px}.zl b{color:var(--coral)}.zl small{color:var(--soft)}
+.mk.mu span{bottom:30px}.mk.md span{top:30px}
+.mk.mu span,.mk.md span{border-left:2px solid var(--coral)}
+.track{height:auto;margin:6px 8px 4px}
+.track .bands{border-radius:6px}.track .bands div{font:600 12px Inter,sans-serif}
+.track .tdot{position:absolute;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;background:var(--coral);border:2px solid #fff;z-index:2}
+.track .tdot.ref{background:#7f8f94}
+.track .lead{position:absolute;width:0;border-left:1.5px solid var(--soft);opacity:.6;z-index:1}
+.track svg.slant{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;z-index:1}.track svg.slant line{stroke:var(--soft);stroke-width:1.5;opacity:.6}
+.track .tic{position:absolute;transform:translateX(-50%);border:0;padding:0;background:transparent;cursor:pointer;min-height:0;border-radius:50%;z-index:3}
+.track .tic .ill{width:var(--s);height:var(--s);box-shadow:0 0 0 2px var(--card),0 3px 8px -3px rgb(0 0 0/.45)}
+.track .tic b{position:absolute;top:-5px;right:-8px;background:var(--deep);color:#fff;border-radius:99px;font:700 10px/16px Inter,sans-serif;padding:0 4px}
+.track .tic:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.track span.tic.ref{display:grid;place-items:center;background:#7f8f94;color:#fff;font:700 14px Inter,sans-serif}
+.track .mtk{position:absolute;transform:translateX(-50%);font-size:11px;color:var(--soft);text-transform:capitalize}
+.track .mcut{position:absolute;width:0;border-left:1px solid rgb(255 255 255/.55);z-index:1}
+.track .brace{position:absolute;right:0;height:10px;border:2px solid var(--coral);border-top:0;border-radius:0 0 8px 8px}
+#tbrace .btxt{margin:0 8px 10px auto;max-width:min(100%,560px);text-align:right;font-size:13px;line-height:1.45;color:var(--ink)}
+#tbrace .tback{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-start;margin:4px 8px 10px}
+#tbrace .tback button{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:10px;padding:0 14px;min-height:40px;font:600 13px Inter,sans-serif;cursor:pointer}
+#tbrace .tback button:hover{border-color:var(--coral)}
+#tbrace .bgo{margin-left:6px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:8px;padding:2px 10px;font:600 12px Inter,sans-serif;cursor:pointer;min-height:32px}
+.ends{display:flex;justify-content:space-between;color:var(--soft);font-size:14px;margin:0 8px}
+.offscreen{color:var(--soft);font-size:14px;margin-top:10px}
+</style>
+<section class="view" id="v-zoom" hidden>
+  <p class="lead">Acércate nivel a nivel. Al final del año la escala cambia tanto que cada salto de zoom deja ver hitos que antes eran un solo punto.</p>
+  <div class="levels" id="levels"></div>
+  <p class="unit" id="unit"></p>
+  <div class="months" id="zsheet" hidden></div>
+  <div class="zclock" id="zline" hidden>
+    <div class="clock" id="clock"></div>
+    <div><p class="offscreen" id="off"></p><ul class="zl" id="zl"></ul></div>
+  </div>
+  <div class="tline" hidden style="display:none">
+    <h3>Línea temporal de este tramo</h3>
+    <div class="track" id="track"><div class="bands" id="bands"></div></div>
+    <div id="tbrace"></div>
+    <div class="ends"><span id="z0"></span><span id="z1"></span></div>
+  </div>
+</section>
+
+<style>
+.pcard{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;max-width:900px}
+.pcard h2{font-size:clamp(24px,4vw,34px);margin:4px 0 14px}
+.ptitle{display:flex;align-items:center;gap:14px}.ptitle .ill{width:84px;height:84px}
+.count{color:var(--soft);font-size:14px}
+.ybar{position:relative;height:44px;margin:18px 0 6px}
+.ybar .months12{display:grid;grid-template-columns:repeat(12,1fr);height:100%;border-radius:8px;overflow:hidden}
+.ybar .months12 div{border-right:1px solid var(--line);background:var(--sea);font-size:12px;color:var(--soft);display:flex;align-items:flex-end;justify-content:center;padding-bottom:3px}
+.ybar .pin{position:absolute;top:-6px;bottom:-6px;width:4px;margin-left:-2px;border-radius:2px}
+.pin.you{background:var(--deep)}:root[data-theme=dark] .pin.you{background:#fff}
+.pin.real{background:var(--coral)}
+input[type=range]{width:100%;height:44px;accent-color:var(--coral)}
+.guess{font-family:Outfit,sans-serif;font-size:22px;margin:6px 0 14px}
+.res{border-left:4px solid var(--coral);padding:8px 14px;margin:14px 0;background:var(--sea);border-radius:0 10px 10px 0}
+.row{display:flex;flex-wrap:wrap;gap:10px}
+.primary{background:var(--coral);border-color:var(--coral);color:#2b1a02;font-weight:600}
+.sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin:14px 0}
+.sum div{background:var(--sea);border-radius:12px;padding:12px}
+.sum b{display:block;font-family:Outfit,sans-serif;font-size:30px}
+</style>
+<section class="view" id="v-pred" hidden>
+  <p class="lead">Antes de mirar el calendario: ¿en qué fecha crees que cae cada hito? Mueve el marcador y comprueba. Al final verás tu error medio.</p>
+  <div class="pcard" id="pcard"></div>
+</section>
+
+<style>
+.eqbox{margin-top:16px}.eqbox h2{font-size:24px;margin-bottom:12px}
+.eq{display:grid;grid-template-columns:6.5em minmax(0,1fr) auto;gap:10px;align-items:center}
+.eq div{display:contents}.eq .bar{height:10px;background:var(--coral);border-radius:5px}
+.eq span:last-child{font-variant-numeric:tabular-nums;text-align:right}
+.gscale{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.gmonths{display:grid;grid-template-columns:repeat(12,1fr);margin-left:4.5em;font-size:12px;color:var(--soft)}
+.gmonths span{border-left:1px solid var(--line);padding-left:3px}
+.grow{display:flex;align-items:center;gap:8px;margin-top:6px}.glab{width:4em;flex:none;font-size:13px;font-weight:600}
+.gbar{flex:1;display:flex;height:40px;border-radius:6px;overflow:hidden}
+.gbar button{min-height:0;height:100%;border:0;border-right:1px solid rgb(255 255 255/.6);border-radius:0;padding:0 2px;color:#fff;font-size:11px;line-height:1.1;overflow:hidden;white-space:nowrap;text-overflow:clip}
+.ecards{margin-top:8px}.gtit{font-size:20px;margin:18px 0 10px}
+.egrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:12px}
+.egrid.eo{grid-template-columns:repeat(auto-fit,minmax(min(100%,215px),1fr))}
+.ec .eb dl{display:grid;grid-template-columns:auto 1fr;gap:3px 10px;margin:0 0 8px}.ec .eb dt{color:var(--soft)}.ec .eb dd{margin:0}
+.ec{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.ec h3{font-size:19px;color:#fff;padding:12px 14px 10px}.ec h3 small{display:block;font:12px Inter,sans-serif;opacity:.85;margin-top:3px}
+.ec .eb{padding:10px 14px 12px;font-size:14px}.ec dl{display:grid;grid-template-columns:auto 1fr;gap:3px 10px;margin:0 0 8px}.ec dt{color:var(--soft)}.ec dd{margin:0}
+.ec .hs{display:flex;flex-wrap:wrap;gap:6px}.ec .hs button{min-height:0;padding:2px;border-radius:50%;border:0;background:transparent}.ec .hs .ill{width:38px;height:38px}
+.ec.sel{outline:3px solid var(--coral);outline-offset:2px}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:10px;margin:14px 0}
+.opts button{text-align:left;padding:10px 14px;line-height:1.3}
+.opts button.ok{background:#d9f2e3;border-color:#2e8b57;color:#1c1f22}
+.opts button.no{background:#ffe0d9;border-color:var(--coral);color:#1c1f22}
+.cmp{display:grid;gap:8px;margin:12px 0}
+.cmp div{display:grid;grid-template-columns:minmax(0,12em) minmax(0,1fr);gap:10px;align-items:center;font-size:14px}
+.cmp i{display:block;height:16px;border-radius:4px;background:var(--coral);min-width:2px}
+.cmp i.b{background:var(--deep)}:root[data-theme=dark] .cmp i.b{background:#7fb3bf}
+.idea{font-size:14px;border:1px dashed var(--coral);border-radius:10px;padding:8px 12px;margin:10px 0}.idea span{color:var(--soft)}
+.fuentes{margin-top:16px;font-size:14px}.fuentes summary{cursor:pointer;min-height:44px;display:flex;align-items:center}
+.score{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px}.score span{width:12px;height:12px;border-radius:50%;background:var(--line)}
+.score .ok{background:#2e8b57}.score .no{background:var(--coral)}
+</style>
+<section class="view" id="v-conv" hidden>
+  <p class="lead">Diecinueve preguntas para pensar con la escala del calendario; las siete últimas abordan ideas previas erróneas documentadas en la investigación. Elige una respuesta antes de ver la solución.</p>
+  <div class="pcard" id="rcard"></div>
+  <div class="pcard eqbox">
+    <h2>¿Cuánto tiempo real es…?</h2>
+    <div class="eq" id="eq"></div>
+    <p class="count" style="margin-top:12px">Barras en escala logarítmica: cada unidad del calendario abarca muchísimo más tiempo real que la siguiente.</p>
+  </div>
+</section>
+<section class="view" id="v-eras" hidden>
+  <p class="lead">Las grandes divisiones del tiempo geológico sobre el mismo año. Los eones son las unidades mayores y se dividen en eras. El Fanerozoico, el eón de la vida animal visible, ocupa solo desde el 18 de noviembre.</p>
+  <div class="gscale">
+    <div class="gmonths" id="gmonths"></div>
+    <div class="grow"><span class="glab">Eones</span><div class="gbar" id="geon"></div></div>
+    <div class="grow"><span class="glab">Eras</span><div class="gbar" id="gera"></div></div>
+  </div>
+  <div class="ecards" id="ecards"></div>
+  <p class="count" style="margin-top:14px">Límites según la tabla cronoestratigráfica de la ICS (stratigraphy.org/chart). El Hádico no tiene eras formales.</p>
+</section>
+<style>
+.osteps{display:flex;gap:8px;margin:0 0 14px;flex-wrap:wrap}.osteps span{padding:4px 12px;border-radius:20px;background:var(--sea);color:var(--soft);font-size:14px}.osteps span.on{background:var(--deep);color:#fff}
+.opick{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:8px;margin:0 0 16px;max-width:900px}
+.opick button{display:flex;flex-direction:column;align-items:center;gap:6px;padding:10px 6px;min-height:0;line-height:1.2;font-size:14px;text-align:center}.opick button .ill{width:52px;height:52px}.opick button:hover{border-color:var(--coral)}
+.opick button[disabled]{visibility:hidden}
+.oh3{font-size:18px;margin:6px 0 8px}.oh3 small{font:400 13px Inter,sans-serif;color:var(--soft)}
+.olist li.empty{border-style:dashed;color:var(--soft);min-height:54px;cursor:default}
+.olist li button.back{all:unset;display:flex;align-items:center;gap:10px;flex:1;cursor:pointer}
+.olist{list-style:none;margin:0;padding:0;display:grid;gap:6px;max-width:640px}
+.olist li{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px 8px;cursor:grab}
+.olist li.drag{opacity:.4}.olist li.over{border-color:var(--coral)}
+.olist .n{width:26px;text-align:center;font-weight:700;color:var(--soft)}.olist .ill{width:40px;height:40px}.olist em{flex:1;font-style:normal}
+.olist .mv{display:flex;gap:4px}.olist .mv button{min-height:36px;padding:0 10px}
+.olist li.ok{border-color:#2e8b57;background:light-dark(#e9f7ef,#16301f)}.olist li.no{border-color:var(--coral);background:light-dark(#fff1ec,#3a2018)}
+.olist .pos{font-size:13px;color:var(--soft)}
+.orow{display:grid;grid-template-columns:170px 1fr 92px;gap:10px;align-items:center;margin:2px 0}
+.orow>b{font-weight:600;font-size:14px;line-height:1.2}.orow .od{font-size:13px;color:var(--soft);text-align:right}
+.otrack{position:relative;height:46px;border-radius:8px;background:var(--card);border:1px solid var(--line);touch-action:none;cursor:pointer}
+.otrack .ms{position:absolute;inset:0;display:flex;border-radius:8px;overflow:hidden}.otrack .ms i{flex:none;height:100%;border-right:1px solid var(--line)}.otrack .ms i.par{background:var(--sea)}
+.othumb{position:absolute;top:4px;transform:translateX(-50%);cursor:grab;border:0;background:transparent;padding:0;min-height:0;border-radius:50%;z-index:2}
+.othumb .ill{width:36px;height:36px;box-shadow:0 0 0 2px var(--card),0 2px 6px rgb(0 0 0/.3)}.othumb.new .ill{box-shadow:0 0 0 3px var(--coral)}
+.othumb .ill svg{width:28px;height:28px}
+.otrue{position:absolute;top:2px;bottom:2px;width:4px;margin-left:-2px;border-radius:2px;background:#2e8b57;z-index:1}
+.ogap{position:absolute;top:50%;height:3px;margin-top:-1px;background:var(--coral);opacity:.7}
+.omonths{display:grid;grid-template-columns:170px 1fr 92px;gap:10px}.omonths div{display:flex}.omonths div span{flex:none;font-size:11.5px;color:var(--soft);text-align:center;overflow:hidden}
+.obtns{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+@media (max-width:640px){.orow,.omonths{grid-template-columns:1fr}.orow .od{text-align:left}.omonths>span{display:none}}
+</style>
+<section class="view" id="v-ord" hidden>
+  <p class="lead">Dos pasos. Primero, ordena los hitos del más antiguo al más reciente. Después, coloca cada uno en el día del año en que crees que ocurrió. Al final, compara tu propuesta con lo que dicen los datos.</p>
+  <div class="osteps"><span id="os1" class="on">1 · Ordenar</span><span id="os2">2 · Colocar en el año</span></div>
+  <div id="ord1">
+    <p>Pulsa los hitos en orden, empezando por el <b>más antiguo</b>. Cada uno pasa a tu lista. Si te equivocas, pulsa sobre él en la lista para devolverlo.</p>
+    <div class="opick" id="opick"></div>
+    <h3 class="oh3">Tu orden <small>(del más antiguo al más reciente)</small></h3>
+    <ol class="olist" id="olist"></ol>
+    <div class="obtns"><button id="ochk">Comprobar el orden</button><button id="onext" hidden>Paso 2: colocar en el año →</button></div>
+    <div id="ores1"></div>
+  </div>
+  <div id="ord2" hidden>
+    <p>Pulsa o arrastra en la línea de cada hito para ponerlo en el día del año en que crees que ocurrió: 1 de enero a la izquierda, 31 de diciembre a la derecha. Con el teclado, usa las flechas.</p>
+    <div class="omonths"><span></span><div id="omh"></div><span></span></div>
+    <div id="orows"></div>
+    <div class="obtns"><button id="ochk2">Comprobar</button><button id="oagain">Volver a empezar</button></div>
+    <div id="ores2"></div>
+  </div>
+</section>
+<style>
+.fpv{background:var(--deep);margin:4px 0 0}.fpv button{color:#dde1e4}
+.fh2{font-size:22px;margin:26px 0 10px;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px}.fh2 small{font:400 14px Inter,system-ui,sans-serif;color:var(--soft)}.fsw{width:16px;height:16px;border-radius:4px;align-self:center}
+.fpan{overflow-x:auto}.fin{min-width:730px}
+.fpan{position:relative;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px 10px}
+.frow{display:grid;grid-template-columns:76px 1fr;align-items:center;gap:10px;margin:3px 0}
+.frow>span{font-size:12.5px;color:var(--soft);text-align:right}
+.fbar{position:relative;height:26px;display:flex;border-radius:6px;overflow:hidden;background:var(--sea)}
+.fbar i{display:block;height:100%;flex:none;font:600 12px/26px Inter,system-ui,sans-serif;font-style:normal;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:clip;border-right:1px solid rgb(255 255 255/.35)}
+.fbar i:last-child{border-right:0}
+.fcall{position:relative;margin-top:2px}.fcall{z-index:3}.fcall span{position:absolute;z-index:3;background:var(--card);padding-left:3px;padding-right:3px;transform:translateX(-50%);font:700 12px/1 Inter,system-ui,sans-serif;white-space:nowrap;padding-top:3px}.fcall span i{position:absolute;left:50%;border-left:1.5px solid currentColor}
+.frow>div{min-width:0}.frow:has(.fcall)>span{align-self:start;padding-top:6px}
+.fhit{position:relative}
+.fhit button{position:absolute;transform:translateX(-50%);border:0;padding:0;background:transparent;min-height:0;border-radius:50%;z-index:2}
+.fhit button .ill{margin:0 auto}.fhit .ill svg{width:27px;height:27px}.fhit .fdt{display:block;text-align:center;font-size:11px;font-weight:600;line-height:14px;color:var(--ink);white-space:nowrap;margin-top:6px;padding:0 3px;background:var(--card);border-radius:4px}
+.fhit .ill{width:34px;height:34px;box-shadow:0 0 0 2px var(--card),0 0 0 4px var(--ec)}
+.fhit svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}.fhit line{stroke:var(--soft);stroke-width:1.5;opacity:.6}
+.fhit .brace{position:absolute;top:6px;height:12px;border:2px solid var(--coral);border-top:0;border-radius:0 0 8px 8px}.fhit .btx{position:absolute;top:22px;transform:translateX(-50%);font-size:12.5px;color:var(--ink);background:var(--card);padding:0 6px;white-space:nowrap}
+.fmes{position:relative;height:18px}.fmes span{position:absolute;transform:translateX(-50%);font-size:11.5px;color:var(--soft)}
+.fmes i{position:absolute;top:-4px;height:6px;border-left:1px solid var(--line)}
+.fmb{position:relative;display:flex;height:22px;border-radius:5px;overflow:hidden;border:1px solid var(--line)}.fmb i{flex:none;font:600 12px/20px Inter,system-ui,sans-serif;font-style:normal;text-align:center;color:var(--ink);background:var(--card);white-space:nowrap;overflow:hidden;border-right:1px solid var(--line)}.fmb i.par{background:var(--sea)}.fmb i:last-child{border-right:0}
+.fmk{position:absolute;inset:0;pointer-events:none}.fmk i{position:absolute;top:-1px;bottom:-1px;border-left:2px solid var(--coral)}
+.fdts{position:relative}.fdts span{position:absolute;transform:translateX(-50%);font:600 11.5px/14px Inter,system-ui,sans-serif;color:var(--ink);white-space:nowrap}.fdts span b{position:absolute;left:50%;bottom:100%;border-left:1px solid var(--coral)}
+.fdk{position:relative;height:18px}.fdk i{position:absolute;top:0;height:4px;border-left:1px solid var(--soft);opacity:.6}.fdk i.lg{height:7px;opacity:1}.fdk span{position:absolute;top:6px;transform:translateX(-50%);font-size:11px;color:var(--soft)}
+.fma{border-bottom:1px solid var(--soft);margin-bottom:4px;height:20px}.fma i{top:auto;bottom:-1px;height:5px;border-color:var(--soft)}.fma span{top:0;color:var(--ink)}
+.frow>span{line-height:1.15}
+.flist{list-style:none;margin:0;padding:0;position:relative}
+.flist .feon{margin:22px 0 8px;padding:12px 16px;border-radius:12px;color:#fff}
+.flist .feon h3{font-size:22px}.flist .feon p{margin:4px 0 0;font-size:13.5px;opacity:.92}
+.flist .fera{margin:14px 0 6px 104px;font:600 15px Outfit,system-ui,sans-serif;display:flex;align-items:center;gap:8px}
+.flist .fera b{width:12px;height:12px;border-radius:3px;display:inline-block}.flist .fera small{font:400 12.5px Inter,sans-serif;color:var(--soft)}
+.fit{display:grid;grid-template-columns:150px 34px 1fr;gap:0 12px;position:relative}
+.fit .fd{text-align:right;font-size:13px;line-height:1.35;padding-top:12px}.fit .fd b{display:block;font-size:14.5px}.fit .fd small{color:var(--soft)}
+.fit .rail{position:relative}.fit .rail::before{content:"";position:absolute;left:50%;top:0;bottom:0;border-left:3px solid var(--rc)}
+.fit .rail i{position:absolute;left:50%;top:22px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--card);border:3px solid var(--rc)}
+.fit .fc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:6px 0;display:grid;grid-template-columns:54px 1fr;gap:4px 12px;cursor:pointer;text-align:left;color:var(--ink);font:inherit;min-height:0;width:100%}
+.fit .fc:hover{border-color:var(--coral)}
+.fit .fc .ill{width:54px;height:54px;grid-row:1 / span 4;grid-column:1}.fit .fc>:not(.ill){grid-column:2}.fend .fc>*{grid-column:1/-1!important}
+.fit .fc h4{margin:0;font:600 17px/1.2 Outfit,system-ui,sans-serif}.fit .fc h4 small{font:400 13px Inter,sans-serif;color:var(--soft);margin-left:6px}
+.fit .chips{display:flex;flex-wrap:wrap;gap:4px}.fit .chips span{font-size:11.5px;padding:1px 8px;border-radius:20px;border:1px solid var(--line);color:var(--soft)}
+.fit .chips span.c{border-color:transparent;color:#fff}
+.fit .fc p{margin:2px 0 0;font-size:14px;color:var(--ink)}.fit .fc .rf{font-size:12.5px;color:var(--soft)}
+.fgap{display:grid;grid-template-columns:150px 34px 1fr;gap:0 12px}.fgap .rail{position:relative}.fgap .rail::before{content:"";position:absolute;left:50%;top:0;bottom:0;border-left:3px dotted var(--rc)}
+.fgap p{margin:0;padding:4px 0;font-size:12.5px;color:var(--soft)}
+.fend .fc{cursor:default;grid-template-columns:1fr}
+@media (max-width:640px){.fit,.fgap{grid-template-columns:70px 22px 1fr;gap:0 8px}.flist .fera{margin-left:30px}.fit .fc{grid-template-columns:42px 1fr}.fit .fc .ill{width:42px;height:42px}.frow{grid-template-columns:54px 1fr}}
+</style>
+<section class="view" id="v-full" hidden>
+  <p class="lead">Eones, eras y los 24 hitos, con su fecha en el calendario y hace cuántos millones de años ocurrieron. Debajo, cada eón por separado. Pulsa un hito para abrir su ficha.</p>
+    <h2 class="fh2">Toda la historia en una sola línea</h2>
+  <div class="fpan" id="fpan"></div>
+  <div id="fzooms"></div>
+  <p class="count" style="margin-top:14px">Límites de eones y eras según la tabla cronoestratigráfica de la ICS (v2024/12). El Hádico no tiene eras formales.</p>
+</section>
+</main>
+
+<style>
+.close{background:var(--deep);color:#eef0f1;padding:18px 0}
+.close h2{font-size:clamp(26px,4.5vw,40px);max-width:24ch}
+.close p{color:#c4c9cd;max-width:70ch}
+.close .src{font-size:14px}
+.close a{color:#f6c46e}
+</style>
+<footer class="close">
+  <div class="wrap">
+    <p class="src"><b>Bibliografía general:</b> Knoll, A. H., &amp; Nowak, M. A. (2017). The timetable of evolution. <i>Science Advances</i>, <i>3</i>(5), Artículo e1603076. <a href="https://doi.org/10.1126/sciadv.1603076">https://doi.org/10.1126/sciadv.1603076</a> (en abierto)</p>
+  </div>
+</footer>
+
+<style>
+.ov{position:fixed;inset:0;background:rgb(0 0 0/.45);display:flex;align-items:flex-end;justify-content:center;padding:12px;z-index:9}
+.ov[hidden]{display:none}
+.sheet{background:var(--card);color:var(--ink);border-radius:18px;max-width:640px;width:100%;max-height:88vh;overflow:auto;padding:22px}
+@media(min-width:700px){.ov{align-items:center}}
+.sheet h2{font-size:clamp(24px,4vw,32px);margin:6px 0 10px}
+.hero{display:flex;gap:16px;align-items:center;margin:-22px -22px 14px;padding:22px;border-radius:18px 18px 0 0}
+.hero .ill{width:140px;height:140px;background:rgb(255 255 255/.15)!important}
+.hero h2{color:#fff}.hero p{margin:0;color:rgb(255 255 255/.85);font-size:14px}
+.tag{display:inline-block;font-size:13px;padding:2px 10px;border-radius:99px;background:var(--sea)}
+.tag.posible,.tag.debate{background:#ffe0d9;color:#7a2416}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:12px 0}
+.facts div{background:var(--sea);border-radius:10px;padding:10px}
+.facts b{display:block;font-family:Outfit,sans-serif;font-size:20px}
+.frame{display:grid;gap:4px;background:var(--sea);border-radius:12px;padding:12px;margin:0 0 14px}
+.frame label{display:grid;grid-template-columns:6em 1fr;align-items:center;gap:8px;font-size:14px}
+.frame input{height:36px}.mv{display:grid;grid-template-columns:6em 7.5em 1fr 7.5em;align-items:center;gap:8px;font-size:14px}
+.mv button{min-height:40px;padding:0 10px;font-size:13px;white-space:nowrap}
+@media(max-width:520px){.mv{grid-template-columns:1fr 1fr}.mv span,.mv input{grid-column:1/-1}}
+.frame .row{margin:6px 0}.frame .row button{font-size:14px}
+.frame small{color:var(--soft);font-size:13px}
+.up{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:10px;cursor:pointer}
+.up:focus-within{outline:3px solid var(--coral)}
+.rh{font-size:16px;margin:16px 0 6px}
+.apa{border-left:3px solid var(--line);padding:2px 0 2px 12px;margin-bottom:12px}
+.apa .rh{margin:0 0 2px;font:600 12px Inter,sans-serif;letter-spacing:.03em;text-transform:uppercase;color:var(--soft)}
+.apa p{margin:0;font-size:14px;padding-left:2em;text-indent:-2em;overflow-wrap:anywhere}
+.apa .links{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:6px;font-size:14px}
+.apa .warn{font-size:13px;color:var(--soft);text-indent:0;padding:0;margin-top:4px}
+.ref{font-size:14px;color:var(--soft)}
+.sheet a{color:var(--coral);overflow-wrap:anywhere}
+</style>
+<div class="ov" id="ov" hidden>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="fh" id="sheet"></div>
+</div>
+
+<script>
+{
+const E = 4540; // millones de años
+const H = [
+ ["Formación de la Tierra",4540,"firme","A lo largo del siglo XX se resolvió la cuestión de la edad de la Tierra. La estimación más fiable, 4.540 ± 50 millones de años, procede de los isótopos de plomo de los meteoritos, que se formaron a la vez que nuestro planeta.","Dalrymple (2001). Geological Society, London, Special Publications, 190, 205–221.","10.1144/GSL.SP.2001.190.01.14"],
+ ["Mineral terrestre más antiguo",4400,"firme","En las rocas de Jack Hills (Australia Occidental) se encontró un cristal de circón de 4.404 millones de años, unos 130 millones de años más antiguo que cualquier otro mineral terrestre conocido hasta entonces. Su composición indica que ya existían corteza continental y océanos. No se conserva ninguna roca de esa época: lo que ha llegado hasta nosotros es el mineral.","Wilde et al. (2001). Nature, 409, 175–178.","10.1038/35051550"],
+ ["Posible primer indicio de vida",4100,"posible","Dentro de un circón de 4.100 millones de años de Jack Hills (Australia Occidental) se encontraron inclusiones de grafito. Su carbono es rico en carbono-12, una firma compatible con un origen biológico, y como está completamente encerrado en el cristal no puede ser una contaminación posterior. Por eso se considera un posible indicio de vida, aunque no una prueba.","Bell et al. (2015). PNAS, 112(47), 14518–14521.","10.1073/pnas.1517557112"],
+ ["Primeros estromatolitos",3480,"firme","En la zona de North Pole, en el bloque de Pilbara (Australia Occidental), hay estromatolitos de entre 3.400 y 3.500 millones de años: estructuras laminadas construidas por comunidades microbianas. Son una de las pruebas fósiles de vida más antiguas y aceptadas.","Walter et al. (1980). Nature, 284, 443–445.","10.1038/284443a0"],
+ ["Gran Oxidación",2400,"firme","Las rocas de hace más de 2.450 millones de años conservan una señal en los isótopos de azufre que solo se produce cuando la atmósfera apenas tiene oxígeno. En las rocas de menos de unos 2.090 millones de años esa señal ya no aparece: el oxígeno había empezado a acumularse en la atmósfera.","Farquhar et al. (2000). Science, 289, 756–758.","10.1126/science.289.5480.756"],
+ ["Primeros eucariotas",1750,"firme","Los fósiles de eucariotas (células con núcleo) más antiguos que se conocen proceden de rocas del norte de Australia de hace unos 1.750 millones de años. La química de esas rocas muestra que vivían en fondos marinos costeros con oxígeno, y probablemente ya tenían mitocondrias. Algunos fósiles algo más antiguos, como las espirales de Grypania en Michigan, se han interpretado como algas eucariotas.","Lechte et al. (2026). Nature, 655, 670–675.","10.1038/s41586-026-10533-4"],
+ ["Primer multicelular de un grupo actual",1047,"firme","Bangiomorpha pubescens, un alga roja fósil del Ártico canadiense, es el eucariota más antiguo que puede asignarse con seguridad a un grupo actual. Era pluricelular, con células diferenciadas, y formaba esporas y gametos distintos, la prueba más antigua de reproducción sexual. La datación de sus rocas la sitúa hace unos 1.047 millones de años.","Butterfield (2000), Paleobiology, 26, 386–404; fecha: Gibson et al. (2018), Geology, 46, 135–138.","10.1130/G39829.1"],
+ ["Fauna de Ediacara",575,"firme","Entre hace 575 y 542 millones de años aparecen los primeros organismos grandes y de estructura compleja de la historia de la Tierra. Eran de cuerpo blando y se conservan como impresiones en areniscas o bajo capas de ceniza volcánica. Entre ellos había animales primitivos, «experimentos fallidos» de la evolución animal que no dejaron descendencia y quizá representantes de otros reinos.","Narbonne (2005). Annual Review of Earth and Planetary Sciences, 33, 421–442.","10.1146/annurev.earth.33.092203.122519"],
+ ["Explosión cámbrica",530,"firme","Entre hace unos 540 y 520 millones de años, la diversidad y la abundancia de animales aumentan con rapidez en el registro fósil. Hoy se interpreta como una fase más dentro de varias radiaciones animales, unas anteriores, ya en el Ediacárico, y otras posteriores. En el calendario se sitúa en 530 Ma, el punto medio de ese intervalo; la base del Cámbrico está en 538,8 Ma según la tabla de la ICS.","Wood et al. (2019). Nature Ecology & Evolution, 3(4), 528–538.",""],
+ ["Primeros vertebrados",518,"firme","En los yacimientos del Cámbrico inferior de Chengjiang (sur de China) aparecieron dos pequeños peces sin mandíbulas, Myllokunmingia y Haikouichthys. Son los vertebrados más antiguos que se conocen.","Shu et al. (1999). Nature, 402, 42–46.","10.1038/46965"],
+ ["Primeras plantas terrestres",475,"firme","Las pruebas fósiles más antiguas de plantas terrestres son esporas microscópicas del Ordovícico medio, de hace unos 475 millones de años. En rocas del Ordovícico de Omán se encontraron fragmentos de plantas con esas mismas esporas, lo que permite saber qué plantas las producían: la estructura de su pared indica que eran parientes de las hepáticas actuales.","Wellman et al. (2003). Nature, 425, 282–285.","10.1038/nature01884"],
+ ["Posibles primeros insectos",407,"debate","Rhyniognatha hirsti es un fósil muy fragmentario del sílex de Rhynie (Escocia), de hace unos 400 millones de años, del que se conservan sobre todo las mandíbulas. Por la forma de esas mandíbulas se identificó como el insecto verdadero más antiguo, aunque un estudio posterior con nuevas técnicas de imagen propone que podría ser un miriápodo, posiblemente un ciempiés.","Engel y Grimaldi (2004). Nature, 427, 627–630.","10.1038/nature02291"],
+ ["Peces con aletas-pata (Tiktaalik)",375,"firme","En rocas del Devónico superior del Ártico canadiense se encontró Tiktaalik, un pez de aletas lobuladas muy bien conservado. Con su cabeza plana, su cuello y sus aletas robustas, es un intermedio entre los peces con aletas y los tetrápodos con patas, y permite ver en qué orden aparecieron los rasgos de los tetrápodos.","Daeschler et al. (2006). Nature, 440, 757–763.","10.1038/nature04639"],
+ ["Primeros amniotas (reptiles)",318,"firme","Los esqueletos de reptil más antiguos que se conocen, como Hylonomus, se encontraron dentro de troncos fósiles en Nueva Escocia (Canadá) y tienen unos 318 millones de años. Sin embargo, unas huellas con garras halladas en Australia indican que los amniotas ya existían hace unos 355 millones de años. Hacia 300 millones de años, los reptiles ya se habían diversificado.","Long et al. (2025); Carroll (1964); Modesto et al. (2015).","10.1111/j.1096-3642.1964.tb00488.x"],
+ ["Primeros dinosaurios",230,"firme","Los dinosaurios más antiguos que se conocen son del Triásico superior. En el sur de Brasil aparecen en rocas datadas con precisión en unos 233 millones de años, y en Wyoming (Estados Unidos), hacia 230 millones de años. Eran animales pequeños, al comienzo de una historia muy larga.","Sereno (1999); Langer et al. (2018); Lovelace et al. (2025).","10.1126/science.284.5423.2137"],
+ ["Primeros mamaliaformes",215,"firme","En el Triásico superior aparecen los mamaliaformes, el grupo formado por los mamíferos y sus parientes más cercanos, descendientes de los cinodontos. Uno de los más antiguos es Kalaallitkigun jenkinsi, de Groenlandia, de hace unos 215 millones de años. Su mandíbula ya tenía dientes con dos raíces y molares con dos filas de cúspides, más resistentes a las fuerzas de la mordida.","Sulej et al. (2020). PNAS, 117(43), 26861–26867.","10.1073/pnas.2012437117"],
+ ["Primeras aves",150,"firme","En el Jurásico superior, hace unos 150 millones de años, aparecen algunos de los primeros representantes del linaje de las aves, como Archaeopteryx en Alemania y Baminornis en China. Combinaban rasgos de los dinosaurios terópodos con otros propios de las aves actuales; Baminornis, por ejemplo, ya tenía la cola corta.","Ostrom (1976); Chen et al. (2025).","10.1111/j.1095-8312.1976.tb00244.x"],
+ ["Primeras plantas con flor",135,"firme","Los restos seguros más antiguos de plantas con flor (angiospermas) son granos de polen del Cretácico inferior, de hace unos 135 millones de años. Los relojes moleculares apuntan a un origen anterior, pero ningún fósil lo ha confirmado. Después se diversificaron con rapidez, aunque no llegaron a dominar los ecosistemas terrestres de golpe, sino en varias etapas.","Coiro et al. (2019); Ding et al. (2025).","10.1111/nph.15708"],
+ ["Extinción de los dinosaurios no aviares",66,"firme","Hace 66 millones de años, el impacto de un asteroide en Chicxulub (México) desencadenó una de las tres mayores extinciones masivas de los últimos 500 millones de años, en la que desaparecieron los dinosaurios no aviares. La prueba clave es una capa con restos del impacto que aparece en todo el mundo, justo en el límite entre el Cretácico y el Paleógeno.","Schulte et al. (2010). Science, 327, 1214–1218.","10.1126/science.1177265"],
+ ["Primeros primates de aspecto moderno",56,"firme","Los primates de aspecto moderno (euprimates) aparecen de forma brusca hacia 56 millones de años, al comienzo del Eoceno, durante un breve episodio de calentamiento global. Desde el principio ya estaban divididos en los dos grandes linajes actuales: el de los lémures y loris, y el de los tarseros, monos y simios.","Dunn et al. (2016). Journal of Human Evolution, 99, 25–51.","10.1016/j.jhevol.2016.06.006"],
+ ["Separación humano–chimpancé",7,"debate","Los linajes de los humanos y de los chimpancés se separaron hace millones de años, pero la fecha exacta depende del método. Al medir cuánto duran las generaciones en chimpancés y gorilas salvajes, la separación se sitúa hace al menos 7–8 millones de años. Estimaciones genéticas anteriores daban 4–6 millones de años, una cifra difícil de encajar con los fósiles de homininos de más de 6 millones de años.","Langergraber et al. (2012). PNAS, 109(39), 15716–15721.","10.1073/pnas.1211740109"],
+ ["Aparece el género Homo",2.8,"firme","Una mandíbula parcial con dientes hallada en Ledi-Geraru (Afar, Etiopía), de entre 2,80 y 2,75 millones de años, es el fósil más antiguo atribuido a nuestro género. Combina rasgos primitivos de los primeros Australopithecus con otros propios de Homo.","Villmoare et al. (2015). Science, 347, 1352–1355.","10.1126/science.aaa1343"],
+ ["Aparece Homo sapiens",0.315,"firme","Los fósiles de Jebel Irhoud (Marruecos), de unos 315.000 años, documentan la fase más temprana conocida de Homo sapiens: la cara y la mandíbula ya son modernas, pero el cráneo conserva una forma más arcaica. Junto con otros fósiles africanos, indican que en el origen de nuestra especie participó todo el continente.","Hublin et al. (2017). Nature, 546, 289–292.","10.1038/nature22336"],
+ ["Primeras especies domesticadas",0.011,"firme","Hace más de 10.000 años, en varias regiones del mundo y de forma independiente, los seres humanos empezaron a cultivar plantas y a criar animales. La domesticación puede definirse como una relación mutualista mantenida durante muchas generaciones: una especie influye en la reproducción y el cuidado de otra para obtener un recurso de forma más previsible, y la otra también sale beneficiada.","Zeder (2015). PNAS, 112(11), 3191–3198.","10.1073/pnas.1501711112"]
+];
+const ML = [31,28,31,30,31,30,31,31,30,31,30,31];
+const MN = ["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"];
+const $ = s => document.querySelector(s);
+const ILL = [
+`<defs><radialGradient id="f0a" cx="38%" cy="36%" r="70%"><stop offset="0" stop-color="#7a3a22"/><stop offset=".6" stop-color="#4a2016"/><stop offset="1" stop-color="#26100b"/></radialGradient>
+<radialGradient id="f0h" cx="50%" cy="50%" r="50%"><stop offset=".72" stop-color="#ff9a3c" stop-opacity=".55"/><stop offset="1" stop-color="#ff9a3c" stop-opacity="0"/></radialGradient>
+<radialGradient id="f0t" cx="35%" cy="35%" r="70%"><stop offset="0" stop-color="#b9a48c"/><stop offset="1" stop-color="#5e4c3c"/></radialGradient></defs>
+<circle cx="56" cy="58" r="40" fill="url(#f0h)"/>
+<circle cx="56" cy="58" r="32" fill="url(#f0a)"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M28 50l10 4 6-6 10 3 4-7 9 2 6-6M34 70l8-6 8 2 6-5 10 3 6-4M44 84l4-10 10-3 2-8M60 28l-2 12 6 8 10 2 6 8M30 58l8 8M70 58l4 10 8 2" stroke="#ff7a1a" stroke-width="3.2"/>
+<path d="M28 50l10 4 6-6 10 3 4-7 9 2 6-6M34 70l8-6 8 2 6-5 10 3 6-4M44 84l4-10 10-3 2-8M60 28l-2 12 6 8 10 2 6 8M30 58l8 8M70 58l4 10 8 2" stroke="#ffe08a" stroke-width="1.2"/></g>
+<g fill="#ff8a2a"><ellipse cx="48" cy="58" rx="4" ry="2.5"/><ellipse cx="66" cy="72" rx="3" ry="2"/><ellipse cx="62" cy="40" rx="2.5" ry="1.6"/></g>
+<path d="M30 38a32 32 0 0 1 22-11" stroke="#ffcf8a" stroke-width="2.4" fill="none" stroke-linecap="round" opacity=".7"/>
+<path d="M30 32L18 20" stroke="#ffd59a" stroke-width="9" stroke-linecap="round" opacity=".35"/>
+<circle cx="18" cy="19" r="10" fill="url(#f0t)"/>
+<path d="M24 27a10 10 0 0 0 4-6" stroke="#ff9a3c" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<g fill="#7a6656"><circle cx="34" cy="14" r="1.8"/><circle cx="8" cy="34" r="1.4"/><circle cx="40" cy="24" r="1.2"/></g>`,
+`<defs><linearGradient id="g1a" x1="0" x2="1"><stop offset="0" stop-color="#f0b48f"/><stop offset="1" stop-color="#c96f47"/></linearGradient><linearGradient id="g1b" x1="0" x2="1"><stop offset="0" stop-color="#b85e38"/><stop offset="1" stop-color="#8a3f22"/></linearGradient>
+<radialGradient id="g1r" cx="50%" cy="30%" r="80%"><stop offset="0" stop-color="#b9b3a8"/><stop offset="1" stop-color="#6e685e"/></radialGradient></defs>
+<path d="M8 74c6-8 18-12 30-10l12-6 16 4c10-2 20 2 26 10v16H8z" fill="url(#g1r)"/>
+<g fill="#4f4a42" opacity=".55"><circle cx="20" cy="80" r="2"/><circle cx="34" cy="86" r="1.5"/><circle cx="74" cy="82" r="2.2"/><circle cx="86" cy="86" r="1.4"/><path d="M60 78l4-2 2 3-4 2z"/></g>
+<g fill="#f1ede6" opacity=".6"><circle cx="26" cy="74" r="1.4"/><circle cx="80" cy="76" r="1.6"/><path d="M46 84l3-1 1 2-3 1z"/></g>
+<path d="M50 8l15 17v38L50 80 35 63V25z" fill="url(#g1a)"/>
+<path d="M50 8l15 17H50z" fill="#f7d2bb"/><path d="M50 8L35 25h15z" fill="#eaa985"/>
+<path d="M50 25h15v38H50z" fill="url(#g1b)"/><path d="M50 63h15L50 80z" fill="#7a3a20"/><path d="M35 63h15v17z" fill="#a8532f"/>
+<path d="M40 30v28" stroke="#ffe7d6" stroke-width="2.4" stroke-linecap="round" opacity=".85"/>
+<path d="M50 8v72" stroke="#7a3a20" stroke-width=".8" opacity=".5"/>
+<path d="M76 18l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#fff4d6"/><path d="M24 30l1.2 3 3 1.2-3 1.2-1.2 3-1.2-3-3-1.2 3-1.2z" fill="#fff4d6"/>`,
+`<defs><linearGradient id="g2a" x1="0" x2="1"><stop offset="0" stop-color="#f0b48f"/><stop offset="1" stop-color="#c96f47"/></linearGradient>
+<radialGradient id="g2l" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#fff8f0"/><stop offset="1" stop-color="#f1d6c4"/></radialGradient>
+<linearGradient id="g2h" x1="0" x2="1"><stop offset="0" stop-color="#8a5a34"/><stop offset="1" stop-color="#5e3a1e"/></linearGradient></defs>
+<path d="M30 14l12 14v34L30 76 18 62V28z" fill="url(#g2a)"/><path d="M30 14l12 14H30z" fill="#f7d2bb"/><path d="M30 28h12v34H30z" fill="#b25a35"/><path d="M30 62h12L30 76z" fill="#7a3a20"/>
+<path d="M23 32v24" stroke="#ffe7d6" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+<circle cx="35" cy="46" r="2.4" fill="#1d1d1d"/>
+<path d="M68 72l16 16" stroke="url(#g2h)" stroke-width="9" stroke-linecap="round"/>
+<circle cx="56" cy="50" r="24" fill="#2f3438"/><circle cx="56" cy="50" r="20" fill="url(#g2l)"/>
+<g fill="#1f1f22"><path d="M44 46l7-4 3 4-6 4zM56 56l8-3 2 4-7 3zM58 40l6 1-1 4-5-1zM46 57l5-1 1 3-5 1zM62 47l3-2 2 2-3 2z"/></g>
+<g fill="#5a5f66"><path d="M45 47l5-3 1 2-4 2zM57 57l5-2 1 2-5 2z"/></g>
+<path d="M42 40a16 16 0 0 1 11-8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" opacity=".9"/>
+<circle cx="56" cy="50" r="24" fill="none" stroke="#6b737a" stroke-width="1.4"/>`,
+`<defs><clipPath id="g3c"><circle cx="50" cy="50" r="46"/></clipPath>
+<linearGradient id="g3w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe1ea"/><stop offset="1" stop-color="#4f9bb3"/></linearGradient>
+<linearGradient id="g3d" x1="0" x2="1"><stop offset="0" stop-color="#b8996c"/><stop offset="1" stop-color="#8a6c45"/></linearGradient></defs>
+<g clip-path="url(#g3c)"><rect x="0" y="0" width="100" height="100" fill="#f3d9a6"/><circle cx="74" cy="18" r="8" fill="#fff1c0"/>
+<rect x="0" y="34" width="100" height="66" fill="url(#g3w)"/>
+<path d="M0 34q8-3 17 0t17 0 17 0 17 0 17 0 17 0" stroke="#e8f6fa" stroke-width="2" fill="none"/>
+<g stroke="#e8f6fa" stroke-width="1" opacity=".5"><path d="M60 38l-10 30M70 38l-6 26M50 38l-12 28"/></g>
+<path d="M0 82c20-4 40-2 60-2s30 2 40 0v20H0z" fill="#c9b07e"/>
+<path d="M10 84V62c0-12 20-12 20 0v22z" fill="url(#g3d)"/><path d="M36 84V52c0-16 26-16 26 0v32z" fill="url(#g3d)"/><path d="M68 84V64c0-10 18-10 18 0v20z" fill="url(#g3d)"/>
+<g stroke="#e6d3aa" stroke-width="1.4" fill="none"><path d="M13 70c0-8 14-8 14 0M14 77c0-6 12-6 12 0"/><path d="M40 58c0-11 18-11 18 0M41 66c0-9 16-9 16 0M42 74c0-7 14-7 14 0"/><path d="M71 71c0-7 12-7 12 0M72 78c0-5 10-5 10 0"/></g>
+<g fill="#3f8f52"><path d="M10 62c0-12 20-12 20 0-3-3-7-4-10-4s-7 1-10 4z"/><path d="M36 52c0-16 26-16 26 0-4-4-8-5-13-5s-9 1-13 5z"/><path d="M68 64c0-10 18-10 18 0-3-3-6-4-9-4s-6 1-9 4z"/></g>
+<g fill="none" stroke="#fff" stroke-width="1"><circle cx="24" cy="50" r="1.6"/><circle cx="50" cy="40" r="1.2"/><circle cx="80" cy="52" r="1.4"/></g></g>
+<circle cx="50" cy="50" r="46" fill="none" stroke="#5a4632" stroke-width="2"/>`,
+`<defs><clipPath id="g4c"><circle cx="50" cy="50" r="46"/></clipPath>
+<linearGradient id="g4w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6fb3cf"/><stop offset="1" stop-color="#245f7c"/></linearGradient>
+<radialGradient id="g4b" cx="35%" cy="35%" r="70%"><stop offset="0" stop-color="#a5e3a0"/><stop offset="1" stop-color="#3f9a55"/></radialGradient></defs>
+<g clip-path="url(#g4c)"><rect width="100" height="100" fill="#f1c9a0"/>
+<rect y="26" width="100" height="50" fill="url(#g4w)"/><path d="M0 26q8-3 17 0t17 0 17 0 17 0 17 0 17 0" stroke="#d6f0f7" stroke-width="2" fill="none"/>
+<g fill="url(#g4b)" stroke="#2f7a42" stroke-width=".6"><circle cx="14" cy="58" r="3.4"/><circle cx="20.5" cy="55.5" r="3.4"/><circle cx="27" cy="55" r="3.4"/><circle cx="33.5" cy="57" r="3.4"/><circle cx="40" cy="60" r="3.4"/><circle cx="46" cy="63" r="3.4"/>
+<circle cx="56" cy="64" r="3.4"/><circle cx="62" cy="61" r="3.4"/><circle cx="68.5" cy="59" r="3.4"/><circle cx="75" cy="59" r="3.4"/><circle cx="81.5" cy="61" r="3.4"/><circle cx="88" cy="64" r="3.4"/></g>
+<g fill="#cfeff9" fill-opacity=".35" stroke="#e9f8ff" stroke-width="1.4"><circle cx="26" cy="44" r="3.6"/><circle cx="32" cy="34" r="2.4"/><circle cx="64" cy="46" r="3.6"/><circle cx="70" cy="36" r="2.4"/><circle cx="48" cy="40" r="2"/></g>
+<text x="50" y="20" text-anchor="middle" font-family="Inter,sans-serif" font-weight="700" font-size="13" fill="#2b6f8f">O<tspan font-size="8" dy="3">2</tspan></text>
+<path d="M0 76h100v5H0z" fill="#b5462a"/><path d="M0 81h100v4H0z" fill="#55575c"/><path d="M0 85h100v5H0z" fill="#c75a32"/><path d="M0 90h100v4H0z" fill="#55575c"/><path d="M0 94h100v6H0z" fill="#a8432a"/>
+<path d="M0 76h100" stroke="#e07a4f" stroke-width="1"/></g>
+<circle cx="50" cy="50" r="46" fill="none" stroke="#3a4a52" stroke-width="2"/>`,
+`<defs><radialGradient id="g5c" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#eaf6e1"/><stop offset="1" stop-color="#b9dca8"/></radialGradient>
+<radialGradient id="g5n" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#b79ad8"/><stop offset="1" stop-color="#6c4f96"/></radialGradient>
+<linearGradient id="g5m" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2a36a"/><stop offset="1" stop-color="#c8693a"/></linearGradient></defs>
+<path d="M50 10c22 0 40 14 40 36S74 90 50 90 10 76 12 52 28 10 50 10z" fill="url(#g5c)" stroke="#4f8a4a" stroke-width="3"/>
+<path d="M50 14c18 0 34 12 36 30" stroke="#fff" stroke-width="2" fill="none" opacity=".7" stroke-linecap="round"/>
+<g stroke="#8a6bb0" stroke-width="1.4" fill="none" opacity=".7"><path d="M26 46c-4 10 0 20 8 24M30 30c-6 4-8 10-8 14M62 28c6 2 10 6 12 12"/></g>
+<circle cx="46" cy="46" r="15" fill="url(#g5n)"/><circle cx="46" cy="46" r="15" fill="none" stroke="#4b3570" stroke-width="1.6" stroke-dasharray="3.5 2"/>
+<circle cx="50" cy="42" r="5" fill="#4b3570"/><path d="M38 44c2-4 6-6 10-6" stroke="#d9c8ef" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<g transform="rotate(-25 72 62)"><rect x="62" y="57" width="20" height="10" rx="5" fill="url(#g5m)" stroke="#9a4f26" stroke-width="1.2"/><path d="M65 62q2.5-4 5 0t5 0 5 0" stroke="#9a4f26" stroke-width="1" fill="none"/></g>
+<g transform="rotate(15 32 72)"><rect x="24" y="67" width="17" height="9" rx="4.5" fill="url(#g5m)" stroke="#9a4f26" stroke-width="1.2"/><path d="M27 71.5q2-3.5 4 0t4 0 4 0" stroke="#9a4f26" stroke-width="1" fill="none"/></g>
+<g fill="#7aa86f"><circle cx="70" cy="34" r="2.4"/><circle cx="62" cy="78" r="2"/><circle cx="26" cy="36" r="2"/><circle cx="76" cy="46" r="1.6"/></g>`,
+`<defs><clipPath id="g6c"><circle cx="50" cy="50" r="46"/></clipPath>
+<linearGradient id="g6w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9fd0de"/><stop offset="1" stop-color="#3d7f99"/></linearGradient>
+<linearGradient id="g6r" x1="0" x2="1"><stop offset="0" stop-color="#e2574a"/><stop offset="1" stop-color="#9c2a20"/></linearGradient></defs>
+<g clip-path="url(#g6c)"><rect width="100" height="100" fill="url(#g6w)"/>
+<g stroke="#e8f6fa" stroke-width="1" opacity=".4"><path d="M30 0l-12 60M50 0l-6 60M70 0l2 60"/></g>
+<path d="M0 82c16-6 34-6 50-4s34 4 50 0v22H0z" fill="#6e5a46"/><path d="M0 82c16-6 34-6 50-4s34 4 50 0" stroke="#8d755c" stroke-width="2" fill="none"/>
+<g fill="url(#g6r)" stroke="#6e1a12" stroke-width="1">
+<rect x="23" y="36" width="11" height="7.5" rx="3"/><rect x="23" y="44" width="11" height="7.5" rx="3"/><rect x="23" y="52" width="11" height="7.5" rx="3"/><rect x="23" y="60" width="11" height="7.5" rx="3"/><rect x="23" y="68" width="11" height="7.5" rx="3"/>
+<rect x="44" y="16" width="11" height="7.5" rx="3"/><rect x="44" y="24" width="11" height="7.5" rx="3"/><rect x="44" y="32" width="11" height="7.5" rx="3"/><rect x="44" y="40" width="11" height="7.5" rx="3"/><rect x="44" y="48" width="11" height="7.5" rx="3"/><rect x="44" y="56" width="11" height="7.5" rx="3"/><rect x="44" y="64" width="11" height="7.5" rx="3"/><rect x="44" y="72" width="11" height="4" rx="2"/>
+<rect x="65" y="44" width="11" height="7.5" rx="3"/><rect x="65" y="52" width="11" height="7.5" rx="3"/><rect x="65" y="60" width="11" height="7.5" rx="3"/><rect x="65" y="68" width="11" height="7.5" rx="3"/></g>
+<g fill="#6e1a12"><path d="M24 76h9l3 6H21zM45 76h9l3 5H42zM66 76h9l3 5H63z"/></g>
+<g fill="#ffc2b8" opacity=".8"><circle cx="26" cy="39" r="1.3"/><circle cx="26" cy="47" r="1.3"/><circle cx="47" cy="19" r="1.3"/><circle cx="47" cy="27" r="1.3"/><circle cx="68" cy="47" r="1.3"/><circle cx="68" cy="55" r="1.3"/></g></g>
+<circle cx="50" cy="50" r="46" fill="none" stroke="#2f4a55" stroke-width="2"/>`,
+`<defs><clipPath id="g7c"><circle cx="50" cy="50" r="46"/></clipPath>
+<linearGradient id="g7w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4f8fa3"/><stop offset="1" stop-color="#25586b"/></linearGradient>
+<linearGradient id="g7f" x1="0" x2="1"><stop offset="0" stop-color="#e8b86b"/><stop offset="1" stop-color="#b98238"/></linearGradient>
+<radialGradient id="g7d" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#e0b487"/><stop offset="1" stop-color="#a8774a"/></radialGradient></defs>
+<g clip-path="url(#g7c)"><rect width="100" height="100" fill="url(#g7w)"/>
+<path d="M0 74c20-4 40-4 60-2s30 2 40 0v28H0z" fill="#c9ad7d"/><path d="M0 74c20-4 40-4 60-2s30 2 40 0" stroke="#7c9b5e" stroke-width="3" fill="none"/>
+<g fill="#b09564" opacity=".6"><circle cx="14" cy="86" r="1.2"/><circle cx="40" cy="90" r="1"/><circle cx="72" cy="88" r="1.3"/></g>
+<path d="M30 74v-8" stroke="#8a6a3e" stroke-width="3"/><ellipse cx="30" cy="75" rx="7" ry="3" fill="#8a6a3e"/>
+<path d="M30 10c11 11 13 38 0 58-13-20-11-47 0-58z" fill="url(#g7f)"/>
+<path d="M30 14v52" stroke="#8a5a24" stroke-width="1.6"/>
+<path d="M30 20l-6-4M30 20l6-4M30 27l-8-5M30 27l8-5M30 34l-9-5M30 34l9-5M30 41l-9-5M30 41l9-5M30 48l-9-5M30 48l9-5M30 55l-8-5M30 55l8-5M30 62l-6-4M30 62l6-4" stroke="#8a5a24" stroke-width="1.2" fill="none"/>
+<ellipse cx="68" cy="58" rx="16" ry="19" fill="url(#g7d)" stroke="#8a6040" stroke-width="1.2"/><path d="M68 40v36" stroke="#7a5034" stroke-width="1.6"/>
+<path d="M68 45H56M68 50H54M68 55H53M68 60H53M68 65H54M68 70H56M68 45h12M68 50h14M68 55h15M68 60h15M68 65h14M68 70h12" stroke="#8a6040" stroke-width="1.1"/>
+<circle cx="70" cy="85" r="4.5" fill="#d6b07a" stroke="#8a6040"/><path d="M70 85l0-3.6M70 85l3.2 1.8M70 85l-3.2 1.8" stroke="#8a6040" stroke-width="1.2"/></g>
+<circle cx="50" cy="50" r="46" fill="none" stroke="#1f3f4a" stroke-width="2"/>`,
+`<defs><linearGradient id="g8s" x1="0" x2="1"><stop offset="0" stop-color="#c49a6c"/><stop offset=".5" stop-color="#a77a4c"/><stop offset="1" stop-color="#7d5634"/></linearGradient>
+<linearGradient id="g8a" x1="0" x2="1"><stop offset="0" stop-color="#9a6c40"/><stop offset="1" stop-color="#6e4a28"/></linearGradient></defs>
+<ellipse cx="50" cy="90" rx="34" ry="4" fill="#000" opacity=".15"/>
+<path d="M50 10c-21 0-31 10-33 23l-5 24 10-15h56l10 15-5-24c-2-13-12-23-33-23z" fill="url(#g8s)"/>
+<path d="M44 14h12c3 0 5 3 5 6l-2 18H41l-2-18c0-3 2-6 5-6z" fill="url(#g8a)"/>
+<path d="M45 22h10M44 28h12M43 33h14" stroke="#5a3a1e" stroke-width="1" opacity=".6"/>
+<path d="M31 27q5-6 10 0" stroke="#2b1d12" stroke-width="3.6" fill="none" stroke-linecap="round"/><path d="M59 27q5-6 10 0" stroke="#2b1d12" stroke-width="3.6" fill="none" stroke-linecap="round"/>
+<path d="M32 26q4-4 8 0M60 26q4-4 8 0" stroke="#d9c3a0" stroke-width=".9" fill="none"/>
+<g fill="url(#g8s)" stroke="#6a4626" stroke-width="1.1"><path d="M21 42h58l-2 6H23z"/><path d="M23 48h54l-2 6H25z"/><path d="M25 54h50l-2 6H27z"/><path d="M27 60h46l-2 6H29z"/><path d="M29 66h42l-2 6H31z"/><path d="M31 72h38l-2 6H33z"/></g>
+<path d="M42 42h16v36H42z" fill="url(#g8a)" opacity=".9"/>
+<g stroke="#5a3a1e" stroke-width="1" opacity=".6"><path d="M42 48h16M42 54h16M42 60h16M42 66h16M42 72h16"/></g>
+<path d="M33 78h34c0 8-7 12-17 12s-17-4-17-12z" fill="url(#g8s)" stroke="#6a4626" stroke-width="1.1"/><path d="M44 78h12l-2 9h-8z" fill="url(#g8a)"/>
+<path d="M22 36c4-10 14-18 26-20" stroke="#f0dcbc" stroke-width="2" fill="none" stroke-linecap="round" opacity=".7"/>`,
+`<defs><clipPath id="g9c"><circle cx="50" cy="50" r="46"/></clipPath>
+<linearGradient id="g9w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fbad0"/><stop offset="1" stop-color="#2a5f78"/></linearGradient>
+<linearGradient id="g9f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7d9fb5"/><stop offset=".6" stop-color="#b9cfdc"/><stop offset="1" stop-color="#e6eef3"/></linearGradient></defs>
+<g clip-path="url(#g9c)"><rect width="100" height="100" fill="url(#g9w)"/>
+<g stroke="#e8f6fa" stroke-width="1" opacity=".35"><path d="M24 0l-10 70M44 0l-4 70M64 0l4 70"/></g>
+<path d="M0 84c20-4 40-4 60-2s30 2 40 0v18H0z" fill="#c9b07e"/>
+<path d="M12 50c10-12 34-16 54-10 8 2 14 6 22 10-8 4-14 8-22 10-20 6-44 2-54-10z" fill="url(#g9f)"/>
+<path d="M26 42c8-12 22-16 36-12l-4 8c-10-2-22 0-32 4z" fill="#5f84a0" opacity=".9"/>
+<path d="M30 58c10 3 22 4 34 0l-4 4c-10 2-20 1-30-4z" fill="#5f84a0" opacity=".6"/>
+<path d="M12 50c-4-6-6-12-6-16l12 12zM12 50c-4 6-6 12-6 16l12-12z" fill="#5f84a0"/>
+<g stroke="#4b6f86" stroke-width="1" fill="none" opacity=".8"><path d="M24 44l4 6-4 6M30 43l4 7-4 7M36 42l4 8-4 8M42 42l4 8-4 8M48 42l4 8-4 8M54 42l4 8-4 8"/></g>
+<g fill="#3e6178"><rect x="64" y="45" width="1.6" height="9" rx=".8"/><rect x="67.5" y="45" width="1.6" height="9" rx=".8"/><rect x="71" y="45.5" width="1.6" height="8" rx=".8"/></g>
+<circle cx="80" cy="48" r="3.2" fill="#1d2a33"/><circle cx="81" cy="47" r="1" fill="#fff"/>
+<path d="M20 46c14-6 34-8 50-4" stroke="#fff" stroke-width="1.4" fill="none" opacity=".6"/></g>
+<circle cx="50" cy="50" r="46" fill="none" stroke="#1f3f4a" stroke-width="2"/>`,
+`<defs><clipPath id="g10c"><circle cx="50" cy="50" r="46"/></clipPath>
+<linearGradient id="g10s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfe3ea"/><stop offset="1" stop-color="#f4e4c4"/></linearGradient>
+<linearGradient id="g10t" x1="0" x2="1"><stop offset="0" stop-color="#7fbf5f"/><stop offset="1" stop-color="#3f8a3a"/></linearGradient>
+<radialGradient id="g10p" cx="35%" cy="35%" r="70%"><stop offset="0" stop-color="#e8b867"/><stop offset="1" stop-color="#a8702a"/></radialGradient></defs>
+<g clip-path="url(#g10c)"><rect width="100" height="100" fill="url(#g10s)"/>
+<path d="M0 60c20-8 50-8 70-4s24 4 30 2v42H0z" fill="#a48862"/>
+<path d="M0 74c20-6 50-6 100-2v28H0z" fill="#7a5a3c"/><ellipse cx="78" cy="80" rx="16" ry="4" fill="#6fa8bf"/>
+<g stroke="url(#g10t)" stroke-width="3.2" fill="none" stroke-linecap="round">
+<path d="M26 76V54l-8-12M26 54l8-14"/><path d="M50 76V46l-10-14M50 46l10-16M40 32l-4-8M40 32l6-8"/><path d="M70 72V58l-6-10M70 58l8-12"/></g>
+<g fill="url(#g10p)" stroke="#7a4f1a" stroke-width="1"><ellipse cx="18" cy="40" rx="4.4" ry="3.2"/><ellipse cx="34" cy="38" rx="4.4" ry="3.2"/><ellipse cx="36" cy="22" rx="4.4" ry="3.2"/><ellipse cx="46" cy="22" rx="4.4" ry="3.2"/><ellipse cx="60" cy="28" rx="4.4" ry="3.2"/><ellipse cx="64" cy="46" rx="4.4" ry="3.2"/><ellipse cx="78" cy="44" rx="4.4" ry="3.2"/></g>
+<g fill="#5fa84f"><path d="M10 76c3-6 9-6 12 0zM56 76c4-5 9-5 11 0zM34 76c3-4 6-4 8 0z"/></g></g>
+<circle cx="50" cy="50" r="46" fill="none" stroke="#5a4632" stroke-width="2"/>`,
+`<defs><radialGradient id="g11b" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#b07a4c"/><stop offset="1" stop-color="#5e3d22"/></radialGradient></defs>
+<ellipse cx="50" cy="90" rx="20" ry="3" fill="#000" opacity=".15"/>
+<g stroke="#4a301a" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M44 40l-10-6-8 4-4-2M56 40l10-6 8 4 4-2M44 46l-14 2-6 8-2 4M56 46l14 2 6 8 2 4M45 52l-10 10-2 12-3 3M55 52l10 10 2 12 3 3"/>
+<path d="M46 20c-4-6-8-10-14-12M54 20c4-6 8-10 14-12"/></g>
+<path d="M42 42c-10 2-22 10-26 24 8-2 20-10 26-20zM58 42c10 2 22 10 26 24-8-2-20-10-26-20z" fill="#e6f2f8" opacity=".55" stroke="#9db8c6" stroke-width=".8"/>
+<ellipse cx="50" cy="23" rx="7" ry="6.5" fill="url(#g11b)"/>
+<ellipse cx="45" cy="21" rx="2.6" ry="3" fill="#2b1d12"/><ellipse cx="55" cy="21" rx="2.6" ry="3" fill="#2b1d12"/><circle cx="44.4" cy="20" r=".8" fill="#fff"/><circle cx="54.4" cy="20" r=".8" fill="#fff"/>
+<ellipse cx="50" cy="40" rx="8.5" ry="11" fill="url(#g11b)"/>
+<path d="M50 50c8 0 11 8 11 18s-5 22-11 22-11-12-11-22 3-18 11-18z" fill="url(#g11b)"/>
+<g stroke="#3e2814" stroke-width="1.3" fill="none"><path d="M40 58h20M39.5 64h21M40 70h20M41 76h18M43 82h14"/></g>
+<path d="M46 32c-2 4-2 10 0 14M45 54c-2 6-2 14 0 20" stroke="#d9b48c" stroke-width="1.4" fill="none" opacity=".7" stroke-linecap="round"/>`,
+`<defs><clipPath id="g12c"><circle cx="50" cy="50" r="46"/></clipPath>
+<linearGradient id="g12k" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d8ecd8"/><stop offset="1" stop-color="#f1e6c4"/></linearGradient>
+<linearGradient id="g12b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6f8a3e"/><stop offset=".6" stop-color="#94ab5c"/><stop offset="1" stop-color="#d6d4a0"/></linearGradient></defs>
+<g clip-path="url(#g12c)"><rect width="100" height="100" fill="url(#g12k)"/>
+<path d="M0 62h100v38H0z" fill="#4f8fab"/><path d="M0 62q10-3 20 0t20 0 20 0 20 0 20 0" stroke="#bfe3f0" stroke-width="1.6" fill="none"/>
+<path d="M0 72c14-8 28-10 44-8 10 2 14 8 14 14v22H0z" fill="#b89b6a"/><path d="M0 72c14-8 28-10 44-8" stroke="#d6bd8a" stroke-width="2" fill="none"/>
+<path d="M94 52c-10-8-28-10-44-8-12 2-24 4-34 10l-8 6 10 3c12 3 26 4 38 2 14-2 28-4 38-13z" fill="url(#g12b)"/>
+<path d="M94 52l-12 1 12 10z" fill="#5c7534"/><path d="M84 46l-8-2-2 4z" fill="#5c7534"/>
+<path d="M8 60c6-2 12-3 18-3" stroke="#3e4f22" stroke-width="1.4" fill="none"/>
+<circle cx="22" cy="53" r="3" fill="#f3e6b0" stroke="#3e4f22" stroke-width=".8"/><circle cx="22.4" cy="52.6" r="1.6" fill="#1f2612"/>
+<g stroke="#5c7534" stroke-width="1" fill="none" opacity=".7"><path d="M36 50q4 4 0 9M44 49q4 4 0 9M52 48q4 4 0 9M60 48q4 4 0 9M68 49q4 4 0 8M76 50q3 3 0 6"/></g>
+<path d="M30 62c-2 4-6 10-10 12l4 1 3-2 2 2 3-2 2-8z" fill="#5c7534"/><path d="M58 63c0 4-2 8-6 10h10l2-8z" fill="#5c7534"/>
+<path d="M30 48c16-4 36-4 52 0" stroke="#c4d48c" stroke-width="1.4" fill="none" opacity=".7"/></g>
+<circle cx="50" cy="50" r="46" fill="none" stroke="#3a4a52" stroke-width="2"/>`,
+`<defs><linearGradient id="g13t" x1="0" x2="1"><stop offset="0" stop-color="#9a7550"/><stop offset="1" stop-color="#5e4128"/></linearGradient>
+<linearGradient id="g13b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5f8f34"/><stop offset="1" stop-color="#a6c870"/></linearGradient>
+<radialGradient id="g13e" cx="35%" cy="30%" r="70%"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#e0d2b4"/></radialGradient></defs>
+<ellipse cx="50" cy="90" rx="38" ry="4" fill="#000" opacity=".15"/>
+<path d="M20 90V52c0-4 6-6 14-6s14 2 14 6v38z" fill="url(#g13t)"/><ellipse cx="34" cy="52" rx="14" ry="5" fill="#c4a27a"/><ellipse cx="34" cy="52" rx="10" ry="3.4" fill="#4a3220"/>
+<g stroke="#4a3220" stroke-width="1.2" fill="none" opacity=".6"><path d="M24 60l4 3-4 3M30 66l4 3-4 3M38 60l4 3-4 3M26 76l4 3-4 3M38 76l4 3-4 3"/></g>
+<ellipse cx="72" cy="78" rx="11" ry="13" fill="url(#g13e)" stroke="#c9b48c" stroke-width="1.6"/><path d="M66 70q4-4 8-2" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<path d="M14 40c4-4 10-6 16-5l8 2c10-2 20-2 28 2 8 4 18 5 30-1-8 8-20 10-32 7-6 5-18 7-30 3l-8-2c-6 1-10-1-12-6z" fill="url(#g13b)"/>
+<path d="M28 42c-2 6-4 9-8 11M38 44c2 5 0 9-4 11M54 43c0 6-2 9-6 11M62 43c2 5 2 9 0 11" stroke="#4f7429" stroke-width="3" fill="none" stroke-linecap="round"/>
+<circle cx="20" cy="38.5" r="1.8" fill="#1d2a10"/><circle cx="20.5" cy="38" r=".55" fill="#fff"/>
+<path d="M30 37q12 3 26 0" stroke="#3f6a20" stroke-width="1.2" fill="none" stroke-dasharray="2 2"/>`,
+`<path d="M55 50c2 6 6 9 4 15l-4 10 0 7" stroke="#4e7335" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M55 82h-6M55 82h7M55 82l3 -3" stroke="#4e7335" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M4 40C16 41 30 40 42 38c10-2 18-2 24 0 3-5 5-11 9-14 4-3 10-3 14 0l4 4-1 3-8 1-3 1c-2 4-4 9-7 12-2 3-3 7-6 9-4 3-10 4-16 4-8 0-14-2-20-6C24 48 14 44 4 40z" fill="#6f9e4c"/>
+<path d="M90 28l3 3-1 3-8 1-3 1-3-2c3-1 8-2 12-6z" fill="#5c8a3e"/>
+<path d="M80 33l1.5 2 1.5-2 1.5 2 1.5-2 1.5 2" stroke="#fff" stroke-width=".9" fill="none"/>
+<path d="M78 33h13" stroke="#2f4720" stroke-width="1"/>
+<circle cx="82" cy="27.5" r="1.9" fill="#1d2a10"/><circle cx="82.5" cy="27" r=".6" fill="#fff"/>
+<path d="M89 26.5l1 .5" stroke="#2f4720" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M22 42q4-3 8 0M32 41q4-3 8 0M42 40q4-3 8 0M52 40q4-3 8 1" stroke="#4e7335" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<path d="M30 46c10 4 22 6 34 2" stroke="#a9cf84" stroke-width="2" fill="none" opacity=".8"/>
+<path d="M68 47l6 5 2 4M74 52l3 1" stroke="#5c8a3e" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M44 46c6 2 10 6 10 12l-3 6-6 8 0 9" stroke="#6f9e4c" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M45 81h-6M45 81h8M45 81l3-3" stroke="#6f9e4c" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M42 46c6 0 12 4 13 10-4 2-10 2-14-2z" fill="#6f9e4c"/>`,
+`<defs><clipPath id="g15c"><circle cx="50" cy="50" r="46"/></clipPath>
+<linearGradient id="g15s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f2a44"/><stop offset="1" stop-color="#3e4a6a"/></linearGradient>
+<linearGradient id="g15f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8c6a50"/><stop offset="1" stop-color="#c9a585"/></linearGradient></defs>
+<g clip-path="url(#g15c)"><rect width="100" height="100" fill="url(#g15s)"/>
+<circle cx="74" cy="22" r="8" fill="#f4ecc8"/><circle cx="71" cy="20" r="1.6" fill="#ddd2a8"/><circle cx="77" cy="25" r="1.2" fill="#ddd2a8"/>
+<g fill="#fff"><circle cx="22" cy="18" r=".9"/><circle cx="40" cy="12" r=".7"/><circle cx="54" cy="26" r=".8"/><circle cx="14" cy="34" r=".6"/></g>
+<path d="M0 74c20-4 50-6 100-2v28H0z" fill="#2c3a2a"/><path d="M8 74c2-8 6-10 8-12M14 74c0-6 2-10 6-12M84 72c2-6 4-10 8-12" stroke="#4a6a3a" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M10 66c6-2 12-2 18 2" stroke="#7a5b45" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M24 66c0-12 14-20 32-20 12 0 20 4 26 10l8 6-8 2c-4 6-12 8-26 8-18 0-32-2-32-6z" fill="url(#g15f)"/>
+<ellipse cx="66" cy="48" rx="5" ry="6" fill="#a8846a"/><ellipse cx="66" cy="49" rx="2.6" ry="3.4" fill="#e3c2aa"/>
+<circle cx="76" cy="56" r="2.4" fill="#1f1610"/><circle cx="76.7" cy="55.3" r=".8" fill="#fff"/>
+<circle cx="90" cy="62" r="1.8" fill="#3a2a20"/>
+<path d="M84 62l8-4M84 63l9 0M84 64l8 4" stroke="#e8dccf" stroke-width=".7"/>
+<path d="M34 72l-2 8M44 72l2 8M62 72l-2 8M70 70l4 8" stroke="#6e5240" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M30 56c10-6 26-8 40-4" stroke="#b9977c" stroke-width="1.6" fill="none" opacity=".8"/></g>
+<circle cx="50" cy="50" r="46" fill="none" stroke="#1f2a44" stroke-width="2"/>`,
+`<path d="M40 56C32 56 20 62 8 72c-1 2 0 4 2 4 12-2 24-6 32-12z" fill="#8f7550"/>
+<path d="M40 58C30 62 20 68 9 74" stroke="#5e4c33" stroke-width="1.6" fill="none"/>
+<g stroke="#6e5a3e" stroke-width=".9" fill="none"><path d="M35 59l-3-3M30 61l-4-3M25 64l-4-3M20 67l-4-3M15 70l-4-2M35 60l1 4M30 62l1 4M25 65l1 4M20 68l1 3M15 71l1 3"/></g>
+<path d="M54 46C44 34 34 22 20 12c0 4 2 7 4 9-4 0-7 0-10-1 2 4 6 7 10 8-4 1-8 1-11 0 3 4 7 6 12 7-3 2-7 2-10 2 4 4 10 6 16 6-2 2-5 3-8 3 6 3 14 4 22 2z" fill="#6a5a3c"/>
+<path d="M50 46L22 16M48 46L16 26M46 47L14 34M44 48L20 42" stroke="#4e4230" stroke-width="1" fill="none"/>
+<path d="M54 46C50 38 46 30 40 24" stroke="#c9b48c" stroke-width="1.6" fill="none"/>
+<path d="M48 38l-2-4M45 34l-2-3M42 30l-2-3" stroke="#2b241a" stroke-width="1.4" stroke-linecap="round"/>
+<ellipse cx="50" cy="54" rx="14" ry="10" fill="#7d6a48" transform="rotate(-18 50 54)"/>
+<path d="M40 60c6 3 14 2 20-3" stroke="#a89068" stroke-width="2" fill="none"/>
+<path d="M60 48c2-4 4-8 8-10" stroke="#7d6a48" stroke-width="7" stroke-linecap="round" fill="none"/>
+<path d="M66 34c4-4 12-4 14 1l10 3-10 3c-3 2-8 3-12 1-3-2-4-5-2-8z" fill="#7d6a48"/>
+<path d="M80 38.5h9" stroke="#3a3022" stroke-width=".9"/>
+<path d="M81 38.5l1 1.4 1-1.4 1 1.4 1-1.4 1 1.4" stroke="#fff" stroke-width=".7" fill="none"/>
+<circle cx="74" cy="35.5" r="1.8" fill="#1d1a12"/><circle cx="74.5" cy="35" r=".55" fill="#fff"/>
+<path d="M52 62l2 10-3 6M46 62l-1 10-3 6" stroke="#b08a4a" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M51 78h-4M51 78h5M42 78h-4M42 78h5" stroke="#b08a4a" stroke-width="1.6" stroke-linecap="round"/>`,
+`<defs><radialGradient id="g17p" cx="50%" cy="90%" r="90%"><stop offset="0" stop-color="#e86b8c"/><stop offset=".6" stop-color="#f3a6b8"/><stop offset="1" stop-color="#fbd6df"/></radialGradient>
+<linearGradient id="g17l" x1="0" x2="1"><stop offset="0" stop-color="#8cc66a"/><stop offset="1" stop-color="#4f8a3a"/></linearGradient></defs>
+<path d="M50 92V54" stroke="#4f8a3a" stroke-width="3.5"/>
+<path d="M50 78c-12-2-20-10-22-18 12 0 20 8 22 18zM50 68c10-2 18-10 20-18-12 0-18 8-20 18z" fill="url(#g17l)"/>
+<path d="M50 78c-8-4-14-10-20-17M50 68c6-4 12-10 18-16" stroke="#3f7a2e" stroke-width="1" fill="none"/>
+<g fill="url(#g17p)" stroke="#d97a92" stroke-width=".8"><ellipse cx="50" cy="20" rx="9" ry="15"/><ellipse cx="50" cy="20" rx="9" ry="15" transform="rotate(72 50 36)"/><ellipse cx="50" cy="20" rx="9" ry="15" transform="rotate(144 50 36)"/><ellipse cx="50" cy="20" rx="9" ry="15" transform="rotate(216 50 36)"/><ellipse cx="50" cy="20" rx="9" ry="15" transform="rotate(288 50 36)"/></g>
+<g stroke="#e06a88" stroke-width="1"><path d="M50 30V12"/><path d="M50 30V12" transform="rotate(72 50 36)"/><path d="M50 30V12" transform="rotate(144 50 36)"/><path d="M50 30V12" transform="rotate(216 50 36)"/><path d="M50 30V12" transform="rotate(288 50 36)"/></g>
+<circle cx="50" cy="36" r="8" fill="#9ccf6a"/>
+<g stroke="#e8c04a" stroke-width="1.2"><path d="M50 36l-6-8M50 36l6-8M50 36l-9 2M50 36l9 2M50 36l-5 8M50 36l5 8"/></g>
+<g fill="#c98a1a"><circle cx="44" cy="28" r="1.8"/><circle cx="56" cy="28" r="1.8"/><circle cx="41" cy="38" r="1.8"/><circle cx="59" cy="38" r="1.8"/><circle cx="45" cy="44" r="1.8"/><circle cx="55" cy="44" r="1.8"/></g>
+<circle cx="50" cy="36" r="3" fill="#6aa84f"/>`,
+`<defs><linearGradient id="f18s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b2a3e"/><stop offset=".55" stop-color="#b4492b"/><stop offset="1" stop-color="#f6a54a"/></linearGradient>
+<radialGradient id="f18f" cx="50%" cy="100%" r="100%"><stop offset="0" stop-color="#fff6d0"/><stop offset=".35" stop-color="#ffc24a"/><stop offset=".7" stop-color="#e8562a"/><stop offset="1" stop-color="#e8562a" stop-opacity="0"/></radialGradient></defs>
+<clipPath id="f18c"><circle cx="50" cy="50" r="46"/></clipPath><g clip-path="url(#f18c)"><rect x="4" y="4" width="92" height="92" fill="url(#f18s)"/>
+<path d="M80 6L66 40" stroke="#ffe7b0" stroke-width="5" stroke-linecap="round" opacity=".6"/><path d="M80 6L66 40" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M30 64c0-22 12-36 30-36s30 14 30 36z" fill="url(#f18f)"/>
+<path d="M44 52c4-6 10-10 16-10s12 4 16 10c-4-2-10-3-16-3s-12 1-16 3z" fill="#7a3a2a" opacity=".55"/>
+<g stroke="#ffd27a" stroke-width="1.6" stroke-linecap="round" opacity=".85"><path d="M60 50l-22-14M60 50l24-16M60 50l-30 0M60 50l34-2"/></g>
+<path d="M4 62h92v8H4z" fill="#3e6f86"/><path d="M4 62h92" stroke="#ffcf8a" stroke-width="1.4"/>
+<path d="M4 70c18-4 40-4 60 0s24 2 32 0v26H4z" fill="#2c2420"/>
+<g fill="#151110"><path d="M14 70c0-6 2-10 6-12 2-6 4-12 10-16 3-2 6 0 5 2l-4 1c-4 4-5 10-6 14 6 0 12 4 14 11h-3l-1-4-2 4h-3l-1-5c-2 0-4 0-6 1l-1 4h-3l0-4-2 4z"/>
+<path d="M76 72c2-8 2-16 0-24" stroke="#151110" stroke-width="2" fill="none"/><path d="M76 50c-6-4-10-2-12 2 4-2 8-1 12-2zM76 50c4-6 10-6 12-2-4-1-8 0-12 2zM76 50c-2-6-6-8-10-8 4 2 6 4 10 8zM76 50c2-6 6-8 10-6-4 1-6 3-10 6z"/></g></g><circle cx="50" cy="50" r="46" fill="none" stroke="#2c2420" stroke-width="2"/>`,
+`<defs><radialGradient id="g19f" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#c2a993"/><stop offset="1" stop-color="#8a7260"/></radialGradient>
+<radialGradient id="g19e" cx="40%" cy="35%" r="60%"><stop offset="0" stop-color="#ffe7a0"/><stop offset="1" stop-color="#e0a83a"/></radialGradient>
+<linearGradient id="g19b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a6440"/><stop offset="1" stop-color="#5a3e24"/></linearGradient></defs>
+<path d="M4 40q44-14 92 4" stroke="url(#g19b)" stroke-width="6" fill="none" stroke-linecap="round"/>
+<path d="M78 42l6-8M68 40l2-7" stroke="#6e4f33" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M84 34c2-6 8-8 12-6-2 4-6 7-12 6zM70 33c-2-6 0-10 4-12 1 4 0 9-4 12z" fill="#6aa35d"/><path d="M84 34l10-5M70 33l3-10" stroke="#4f8a3a" stroke-width=".8"/>
+<path d="M38 54c0-8 6-12 14-12s12 6 10 14c-2 10-8 16-14 16-6 0-10-8-10-18z" fill="url(#g19f)"/>
+<path d="M45 70c-6 6-10 14-8 20 2 4 8 4 10 0" stroke="#9a8270" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M43 50l-5-12M59 48l5-10" stroke="#8a7260" stroke-width="3.6" stroke-linecap="round"/>
+<path d="M35 36c0-3 6-3 6 0v3h-6zM61 34c0-3 6-3 6 0v3h-6z" fill="#8a7260"/><path d="M36 37h4M62 35h4" stroke="#f1e6da" stroke-width=".8"/>
+<circle cx="52" cy="30" r="12" fill="url(#g19f)"/>
+<circle cx="46.5" cy="29" r="5" fill="url(#g19e)"/><circle cx="57.5" cy="29" r="5" fill="url(#g19e)"/><circle cx="46.5" cy="29" r="2.6" fill="#1f1812"/><circle cx="57.5" cy="29" r="2.6" fill="#1f1812"/>
+<circle cx="45.6" cy="28" r=".9" fill="#fff"/><circle cx="56.6" cy="28" r=".9" fill="#fff"/>
+<circle cx="42" cy="20" r="3.4" fill="#8a7260"/><circle cx="62" cy="20" r="3.4" fill="#8a7260"/><circle cx="42" cy="20" r="1.6" fill="#d9b8a0"/><circle cx="62" cy="20" r="1.6" fill="#d9b8a0"/>
+<path d="M50 36q2 2 4 0" stroke="#5a4636" stroke-width="1.2" fill="none"/>`,
+`<defs><linearGradient id="g20b" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#8a4a2e"/><stop offset="1" stop-color="#d0704a"/></linearGradient>
+<radialGradient id="g20g" cx="50%" cy="0%" r="100%"><stop offset="0" stop-color="#efe3c6"/><stop offset="1" stop-color="#d9c79e"/></radialGradient></defs>
+<ellipse cx="22" cy="42" rx="18" ry="4" fill="#000" opacity=".12"/><ellipse cx="78" cy="42" rx="14" ry="4" fill="#000" opacity=".12"/>
+<path d="M50 92V64M50 64L26 44M50 64l26-20" stroke="url(#g20b)" stroke-width="6" fill="none" stroke-linecap="round"/>
+<circle cx="50" cy="64" r="5" fill="#f2a93b" stroke="#8a4a2e" stroke-width="1.6"/>
+<g fill="#3d3a36"><circle cx="12" cy="26" r="4.6"/><path d="M10 22c2-2 4-2 6 0" stroke="#3d3a36"/><ellipse cx="24" cy="25" rx="11" ry="7" transform="rotate(-10 24 25)"/></g>
+<path d="M14 29l-3 12M18 31l1 10M31 27l3 14M27 30l-2 11" stroke="#3d3a36" stroke-width="3.6" stroke-linecap="round"/>
+<path d="M9 41h4M18 41h3M32 41h4M24 41h3" stroke="#3d3a36" stroke-width="2.4" stroke-linecap="round"/>
+<g fill="#3d3a36"><circle cx="78" cy="7" r="4.2"/><path d="M73.5 13h9l1.5 13h-2.2l-1-7v20h-3.4V30h-.8v9h-3.4V19l-1 7H70z"/></g>
+<path d="M75.5 39h-3M81.5 39h3" stroke="#3d3a36" stroke-width="2.4" stroke-linecap="round"/>`,
+`<defs><linearGradient id="g21a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#cbbca4"/><stop offset="1" stop-color="#7e6d58"/></linearGradient>
+<radialGradient id="g21h" cx="35%" cy="30%" r="70%"><stop offset="0" stop-color="#b8aa98"/><stop offset="1" stop-color="#6a5e50"/></radialGradient></defs>
+<ellipse cx="50" cy="88" rx="38" ry="4" fill="#000" opacity=".15"/>
+<path d="M22 72c-6-14-4-32 8-44 8-8 20-12 30-8 10 4 14 16 10 30-4 14-14 26-28 28-10 2-16 0-20-6z" fill="url(#g21a)"/>
+<path d="M30 28c8-8 20-12 30-8l-6 14-14 2zM54 34l6-14c10 4 14 16 10 30l-12-6zM58 44l12 6c-4 14-14 26-28 28l2-14z" fill="#d6c8b0"/>
+<path d="M40 36l14-2 4 10-14 20-10-4z" fill="#e4d8c4"/>
+<g stroke="#6a5b48" stroke-width="1.4" fill="none" stroke-linecap="round"><path d="M30 28l10 8 14-2 6-14M54 34l4 10 12 6M58 44L44 64l-2 14M44 64l-10-4-12 12M34 60l6-24"/></g>
+<path d="M22 72c-6-14-4-32 8-44" stroke="#5e5040" stroke-width="2" fill="none"/>
+<path d="M32 32c4-4 10-7 16-8" stroke="#fff" stroke-width="1.6" fill="none" opacity=".6" stroke-linecap="round"/>
+<ellipse cx="80" cy="78" rx="10" ry="8" fill="url(#g21h)"/><path d="M74 74c2-2 5-3 8-3" stroke="#d9cfc2" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+<g fill="#b8a88e" stroke="#7e6d58" stroke-width=".8"><path d="M14 84l6-4 4 3-5 3z"/><path d="M62 86l5-3 3 2-4 3z"/></g>`,
+`<path stroke="#b8a888" stroke-width="1.6" d="M24 66C12 56 12 34 26 22 38 12 58 10 72 18c8 5 12 12 12 20v4l-3 2c1 3 3 6 4 10l-3 2v6l-2 4-12 1c-2-3-4-5-8-6l-6 2c-6 2-14 2-20 0-4 0-8 0-10-1z" fill="#efe6d2"/>
+<path d="M60 62c2 4 2 8 4 12l2 6c4 2 12 2 18 0 2-3 2-6 1-9l-1-5-3-1H70z" fill="#ddd0b4" stroke="#b8a888" stroke-width="1.6"/>
+<path d="M64 74c6 1 13 1 19-1" stroke="#c4b594" stroke-width="1.2" fill="none"/>
+<path d="M58 60c2 4 4 10 4 16l2 6c6 2 14 3 20 0" stroke="#bfae8c" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<path d="M84 82c1-2 1-4 0-6" stroke="#bfae8c" stroke-width="1.6" fill="none"/>
+<g fill="#fbf7ec" stroke="#b8a888" stroke-width=".8"><rect x="70" y="61" width="3" height="4.5" rx="1"/><rect x="73" y="61" width="3" height="4.5" rx="1"/><rect x="76" y="61" width="3" height="5" rx="1"/><rect x="79" y="61" width="2.6" height="5" rx="1"/>
+<rect x="70" y="66" width="3" height="4" rx="1"/><rect x="73" y="66" width="3" height="4" rx="1"/><rect x="76" y="66" width="3" height="4" rx="1"/><rect x="79" y="66" width="2.6" height="4" rx="1"/></g>
+<path d="M66 40c0-5 4-8 8-8 5 0 8 3 8 8s-3 9-8 9c-5 0-8-4-8-9z" fill="#3a332a"/>
+<path d="M68 38c1-3 4-4 6-4" stroke="#5a5044" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+<path d="M80 50c2 0 3 4 2 7l-3 1c-1-3-1-6 1-8z" fill="#3a332a"/>
+<path d="M44 56c6 0 14 0 20-2" stroke="#c9b99a" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<path d="M30 32c10-8 26-12 40-6" stroke="#d9ccb0" stroke-width="1.4" fill="none" stroke-dasharray="3 2.5"/>
+<path d="M52 13c-2 8-2 16 2 24M26 28c6 4 10 10 12 18" stroke="#d2c4a6" stroke-width="1" fill="none"/>
+<ellipse cx="38" cy="58" rx="3.2" ry="3.6" fill="#7a6c58"/>
+<path d="M28 66c2 2 4 4 4 8" stroke="#c9b99a" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<path d="M24 22c10-8 28-12 44-6" stroke="#fffaf0" stroke-width="2.4" fill="none" stroke-linecap="round" opacity=".8"/>`,
+`<defs><clipPath id="g23c"><circle cx="50" cy="50" r="46"/></clipPath>
+<linearGradient id="g23s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fc4dc"/><stop offset="1" stop-color="#f6e2b0"/></linearGradient>
+<linearGradient id="g23w" x1="0" x2="1"><stop offset="0" stop-color="#f2c75c"/><stop offset="1" stop-color="#c8922a"/></linearGradient></defs>
+<g clip-path="url(#g23c)"><rect width="100" height="100" fill="url(#g23s)"/><circle cx="20" cy="24" r="7" fill="#fff1b8"/>
+<path d="M0 62c20-8 40-8 60-4s30 4 40 0v42H0z" fill="#c9a24a"/>
+<g stroke="#a8802a" stroke-width="1.4" fill="none"><path d="M0 70q50-10 100 0M0 78q50-10 100 0M0 86q50-10 100 0M0 94q50-10 100 0"/></g>
+<path d="M50 96V26" stroke="#b8862a" stroke-width="2.6"/><path d="M66 96V40" stroke="#b8862a" stroke-width="2.2"/>
+<path d="M50 70c-8-2-14-8-16-14M50 70c8-2 14-8 16-14" stroke="#6a9a3e" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<g fill="url(#g23w)" stroke="#a87a1e" stroke-width=".9">
+<ellipse cx="44.5" cy="32" rx="4" ry="6.5" transform="rotate(-25 44.5 32)"/><ellipse cx="55.5" cy="32" rx="4" ry="6.5" transform="rotate(25 55.5 32)"/>
+<ellipse cx="44.5" cy="41" rx="4" ry="6.5" transform="rotate(-25 44.5 41)"/><ellipse cx="55.5" cy="41" rx="4" ry="6.5" transform="rotate(25 55.5 41)"/>
+<ellipse cx="44.5" cy="50" rx="4" ry="6.5" transform="rotate(-25 44.5 50)"/><ellipse cx="55.5" cy="50" rx="4" ry="6.5" transform="rotate(25 55.5 50)"/>
+<ellipse cx="50" cy="23" rx="3.5" ry="6"/>
+<ellipse cx="62" cy="46" rx="3" ry="5" transform="rotate(-25 62 46)"/><ellipse cx="70" cy="46" rx="3" ry="5" transform="rotate(25 70 46)"/><ellipse cx="62" cy="53" rx="3" ry="5" transform="rotate(-25 62 53)"/><ellipse cx="70" cy="53" rx="3" ry="5" transform="rotate(25 70 53)"/><ellipse cx="66" cy="39" rx="2.6" ry="4.6"/></g>
+<g stroke="#c99a3a" stroke-width="1" stroke-linecap="round"><path d="M50 17V8M42 28l-6-10M58 28l6-10M42 37l-8-8M58 37l8-8M66 34v-7M60 43l-5-7M72 43l5-7"/></g></g>
+<circle cx="50" cy="50" r="46" fill="none" stroke="#7a5a2a" stroke-width="2"/>`
+];
+// [más antiguo, más reciente] en Ma; un hito justo en un límite cuenta en la unidad que empieza ahí
+const EONES = [[4567,4031,"Hádico"],[4031,2500,"Arcaico"],[2500,538.8,"Proterozoico"],[538.8,0,"Fanerozoico"]];
+const ERAS = [[4031,3600,"Eoarcaica","#5b4a7a"],[3600,3200,"Paleoarcaica","#5b4a7a"],[3200,2800,"Mesoarcaica","#5b4a7a"],[2800,2500,"Neoarcaica","#5b4a7a"],
+  [2500,1600,"Paleoproterozoica","#2f6f73"],[1600,1000,"Mesoproterozoica","#2f6f73"],[1000,538.8,"Neoproterozoica","#2f6f73"],
+  [538.8,251.902,"Paleozoica","#33658f"],[251.902,66,"Mesozoica","#4d7a3a"],[66,0,"Cenozoica","#a8742f"]];
+const inU = ma => u => ma <= u[0] && (ma > u[1] || u[1] === 0);
+function era(ma) {
+  const eo = EONES.find(inU(ma)) || EONES[0], er = ERAS.find(inU(ma));
+  return [`Eón ${eo[2]}${er ? ` · Era ${er[2]}` : ""}`, er ? er[3] : "#a9442b"];
+}
+const KEY = "anio-tierra-img-";
+const MEM = {};              // respaldo en memoria si el navegador no deja guardar
+let saved = true;
+const st = {
+  get: k => { if (k in MEM) return MEM[k]; try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set: (k, v) => { MEM[k] = v; try { localStorage.setItem(k, v); } catch (e) { saved = false; } },
+  del: k => { delete MEM[k]; MEM[k] = null; try { localStorage.removeItem(k); } catch (e) {} }
+};
+const own = i => st.get(KEY + i);
+function ill(i) {
+  const o = own(i);
+  return `<span class="ill" style="background:${era(H[i][1])[1]}22">${o ? `<img alt="" src="${o.replace(/"/g, "")}" style="${frameCss(i)}">` : `<svg viewBox="0 0 100 100" aria-hidden="true">${ILL[i]}</svg>`}</span>`;
+}
+const getPos = i => { try { return JSON.parse(st.get(KEY + i + "-pos")) || {x: 50, y: 50, z: 1, a: 0}; } catch (e) { return {x: 50, y: 50, z: 1, a: 0}; } };
+const frameCss = i => { const p = getPos(i), a = +p.a || 0;
+  return a > 0
+    ? `object-fit:contain;object-position:${+p.x}% ${+p.y}%;transform:scale(${(1 - a * .6).toFixed(3)});transform-origin:center`
+    : `object-position:${+p.x}% ${+p.y}%;transform:scale(${+p.z});transform-origin:${+p.x}% ${+p.y}%`; };
+function setOwn(i, file) {
+  const fr = new FileReader();
+  fr.onload = () => { const im = new Image(); im.onload = () => {
+    const c = document.createElement("canvas"), k = Math.min(1, 480 / Math.max(im.width, im.height));
+    c.width = im.width * k; c.height = im.height * k; c.getContext("2d").drawImage(im, 0, 0, c.width, c.height);
+    const url = c.toDataURL("image/jpeg", .82);
+    st.set(KEY + i, url); st.del(KEY + i + "-pos");
+    refresh(); ficha(i);
+    if (!saved) alertBox("La imagen se ve mientras tengas la página abierta, pero este navegador no deja guardarla: al recargar desaparecerá. Abre el archivo descargado en tu navegador para que se conserve.");
+  }; im.onerror = () => alertBox("No se ha podido leer ese archivo como imagen. Prueba con un JPG o PNG."); im.src = fr.result; };
+  fr.readAsDataURL(file);
+}
+function alertBox(t) { const h = document.querySelector("#sheet .hero"); (h || $("#sheet")).insertAdjacentHTML(h ? "afterend" : "afterbegin", `<p class="res">${esc(t)}</p>`); }
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const nf = (x, d = 0) => x.toLocaleString("en-US", {maximumFractionDigits: d, minimumFractionDigits: 0}).replace(/,/g, "\u00a0").replace(".", ",").replace(/\u00a0/g, ".");
+const day = ma => (E - ma) / E * 365;          // días desde el 1 ene 00:00
+const pad = n => String(n).padStart(2, "0");
+function fecha(d, secs = true) {
+  let m = 0, rest = d;
+  while (m < 11 && rest >= ML[m]) { rest -= ML[m]; m++; }
+  const dd = Math.floor(rest), t = Math.round((rest - dd) * 86400);
+  const hh = Math.floor(t / 3600), mi = Math.floor(t % 3600 / 60), ss = t % 60;
+  return { m, txt: `${dd + 1} de ${MN[m]}`, hora: `${pad(hh)}:${pad(mi)}${secs ? ":" + pad(ss) : ""}` };
+}
+function dur(days) {                            // duración en el calendario
+  if (days >= 1) return nf(days, 1) + (days >= 2 ? " días" : " día");
+  if (days * 24 >= 1) return nf(days * 24, 1) + " h";
+  if (days * 1440 >= 1) return nf(days * 1440, 1) + " min";
+  return nf(days * 86400, 2) + " s";
+}
+function haceMa(ma) {                          // "hace 1.047 Ma"
+  if (ma >= 1) return `hace ${nf(ma, 1)} Ma`;
+  return `hace ${nf(ma, 3)} Ma (${nf(ma * 1e6)} años)`;
+}
+function anios(ma) {                            // tiempo real legible
+  const y = ma * 1e6;
+  if (y >= 1e9) return nf(y / 1e9, 2) + " mil millones de años";
+  if (y >= 1e6) return nf(y / 1e6, 1) + " millones de años";
+  return nf(y, 0) + " años";
+}
+const U = [["1 mes", 365/12], ["1 semana", 7], ["1 día", 1], ["1 hora", 1/24], ["1 minuto", 1/1440], ["1 segundo", 1/86400]];
+$("#scale").innerHTML = U.filter((u, i) => [0,2,3,4,5].includes(i)).map(([n, d]) => `<span>${n} ≈ <b>${anios(d / 365 * E)}</b></span>`).join("");
+
+const REF = [
+ [{a:"Dalrymple, G. B. (2001). The age of the Earth in the twentieth century: A problem (mostly) solved. *Geological Society, London, Special Publications*, *190*(1), 205–221.", d:"10.1144/GSL.SP.2001.190.01.14"}],
+ [{a:"Wilde, S. A., Valley, J. W., Peck, W. H., & Graham, C. M. (2001). Evidence from detrital zircons for the existence of continental crust and oceans on the Earth 4.4 Gyr ago. *Nature*, *409*, 175–178.", d:"10.1038/35051550"}],
+ [{a:"Bell, E. A., Boehnke, P., Harrison, T. M., & Mao, W. L. (2015). Potentially biogenic carbon preserved in a 4.1 billion-year-old zircon. *Proceedings of the National Academy of Sciences*, *112*(47), 14518–14521.", d:"10.1073/pnas.1517557112"}],
+ [{a:"Walter, M. R., Buick, R., & Dunlop, J. S. R. (1980). Stromatolites 3,400–3,500 Myr old from the North Pole area, Western Australia. *Nature*, *284*, 443–445.", d:"10.1038/284443a0"},
+  {a:"Allwood, A. C., Walter, M. R., Kamber, B. S., Marshall, C. P., & Burch, I. W. (2006). Stromatolite reef from the Early Archaean era of Australia. *Nature*, *441*, 714–718.", d:"10.1038/nature04764"}],
+ [{a:"Farquhar, J., Bao, H., & Thiemens, M. (2000). Atmospheric influence of Earth's earliest sulfur cycle. *Science*, *289*(5480), 756–758.", d:"10.1126/science.289.5480.756"},
+  {a:"Gumsley, A. P., Chamberlain, K. R., Bleeker, W., Söderlund, U., de Kock, M. O., Larsson, E. R., & Bekker, A. (2017). Timing and tempo of the Great Oxidation Event. *Proceedings of the National Academy of Sciences*, *114*(8), 1811–1816.", d:"10.1073/pnas.1608824114", oa:"https://escholarship.org/uc/item/5qx4z5z6"}],
+ [{a:"Lechte, M. A., Riedman, L. A., Porter, S. M., Halverson, G. P., & Whelan, M. (2026). Early fossil eukaryotes were benthic aerobes. *Nature*, *655*, 670–675.", d:"10.1038/s41586-026-10533-4"},
+  {a:"Han, T. M., & Runnegar, B. (1992). Megascopic eukaryotic algae from the 2.1-billion-year-old Negaunee Iron-Formation, Michigan. *Science*, *257*(5067), 232–235.", d:"10.1126/science.1631544"}],
+ [{a:"Butterfield, N. J. (2000). *Bangiomorpha pubescens* n. gen., n. sp.: Implications for the evolution of sex, multicellularity, and the Mesoproterozoic/Neoproterozoic radiation of eukaryotes. *Paleobiology*, *26*(3), 386–404.", u:"https://www.cambridge.org/core/journals/paleobiology/article/bangiomorpha-pubescens-n-gen-n-sp-implications-for-the-evolution-of-sex-multicellularity-and-the-mesoproterozoicneoproterozoic-radiation-of-eukaryotes/E61F0C87E1F2CD5A622AEF57ADCC97EF"},
+  {a:"Gibson, T. M., Shih, P. M., Cumming, V. M., Fischer, W. W., Crockford, P. W., Hodgskiss, M. S. W., Wörndle, S., Creaser, R. A., Rainbird, R. H., Skulski, T. M., & Halverson, G. P. (2018). Precise age of *Bangiomorpha pubescens* dates the origin of eukaryotic photosynthesis. *Geology*, *46*(2), 135–138.", d:"10.1130/G39829.1"}],
+ [{a:"Narbonne, G. M. (2005). The Ediacara biota: Neoproterozoic origin of animals and their ecosystems. *Annual Review of Earth and Planetary Sciences*, *33*, 421–442.", d:"10.1146/annurev.earth.33.092203.122519"}],
+ [{a:"Wood, R., Liu, A. G., Bowyer, F., Wilby, P. R., Dunn, F. S., Kenchington, C. G., Hoyal Cuthill, J. F., Mitchell, E. G., & Penny, A. (2019). Integrated records of environmental change and evolution challenge the Cambrian Explosion. *Nature Ecology & Evolution*, *3*(4), 528–538.", d:"10.1038/s41559-019-0821-6", oa:"https://nora.nerc.ac.uk/id/eprint/522515/"},
+  {a:"International Commission on Stratigraphy. (s. f.). *International chronostratigraphic chart*. Recuperado el 13 de diciembre de 2026, de https://stratigraphy.org/chart", u:"https://stratigraphy.org/chart", lbl:"Ver la tabla", noscholar:1}],
+ [{a:"Shu, D.-G., Luo, H.-L., Conway Morris, S., Zhang, X.-L., Hu, S.-X., Chen, L., Han, J., Zhu, M., Li, Y., & Chen, L.-Z. (1999). Lower Cambrian vertebrates from south China. *Nature*, *402*, 42–46.", d:"10.1038/46965"},
+  {a:"Yang, C., Li, X.-H., Zhu, M., Condon, D. J., & Chen, J. (2018). Geochronological constraint on the Cambrian Chengjiang biota, South China. *Journal of the Geological Society*, *175*(4), 659–666.", d:"10.1144/jgs2017-103", oa:"https://nora.nerc.ac.uk/id/eprint/521412/"}],
+ [{a:"Wellman, C. H., Osterloff, P. L., & Mohiuddin, U. (2003). Fragments of the earliest land plants. *Nature*, *425*, 282–285.", d:"10.1038/nature01884"}],
+ [{a:"Engel, M. S., & Grimaldi, D. A. (2004). New light shed on the oldest insect. *Nature*, *427*, 627–630.", d:"10.1038/nature02291"},
+  {a:"Haug, C., & Haug, J. T. (2017). The presumed oldest flying insect: More likely a myriapod? *PeerJ*, *5*, Artículo e3402.", d:"10.7717/peerj.3402", oa:"https://pmc.ncbi.nlm.nih.gov/articles/PMC5452959/"}],
+ [{a:"Daeschler, E. B., Shubin, N. H., & Jenkins, F. A., Jr. (2006). A Devonian tetrapod-like fish and the evolution of the tetrapod body plan. *Nature*, *440*, 757–763.", d:"10.1038/nature04639"},
+  {a:"Dalton, R. (2006, 5 de abril). The fish that crawled out of the water. *Nature*. https://www.nature.com/news/2006/060403/full/news060403-7.html", u:"https://www.nature.com/news/2006/060403/full/news060403-7.html", lbl:"Ver la noticia"}],
+ [{h:"Primeras evidencias fósiles de amniotas (355 Ma)", a:"Long, J. A., Niedźwiedzki, G., Garvey, J., Clement, A. M., Camens, A. B., Eury, C. A., Eason, J., & Ahlberg, P. E. (2025). Earliest amniote tracks recalibrate the timeline of tetrapod evolution. *Nature*, *641*, 1193–1200.", d:"10.1038/s41586-025-08884-5"},
+  {h:"Primeros restos esqueléticos de reptiles (318 Ma)", a:"Carroll, R. L. (1964). The earliest reptiles. *Journal of the Linnean Society of London, Zoology*, *45*(304), 61–83.", d:"10.1111/j.1096-3642.1964.tb00488.x"},
+  {h:"Diversificación temprana de los reptiles (300 Ma)", a:"Modesto, S. P., Scott, D. M., MacDougall, M. J., Sues, H. D., Evans, D. C., & Reisz, R. R. (2015). The oldest parareptile and the early diversification of reptiles. *Proceedings of the Royal Society B: Biological Sciences*, *282*(1801), 20141912.", d:"10.1098/rspb.2014.1912"}],
+ [{a:"Sereno, P. C. (1999). The evolution of dinosaurs. *Science*, *284*(5423), 2137–2147.", d:"10.1126/science.284.5423.2137"},
+  {a:"Langer, M. C., Ramezani, J., & Da Rosa, Á. A. S. (2018). U-Pb age constraints on dinosaur rise from south Brazil. *Gondwana Research*, *57*, 133–140.", d:"10.1016/j.gr.2018.01.005"},
+  {a:"Lovelace, D. M., Kufner, A. M., Fitch, A. J., Curry Rogers, K., Schmitz, M., Schwartz, D. M., LeClair-Diaz, A., St. Clair, L., Mann, J., & Teran, R. (2025). Rethinking dinosaur origins: Oldest known equatorial dinosaur-bearing assemblage (mid-late Carnian Popo Agie FM, Wyoming, USA). *Zoological Journal of the Linnean Society*, *203*(1), zlae153.", d:"10.1093/zoolinnean/zlae153", u:"https://academic.oup.com/zoolinnean/article/203/1/zlae153/7942678", lbl:"Artículo en abierto (OUP)"}],
+ [{a:"Sulej, T., Krzesiński, G., Tałanda, M., Wolniewicz, A. S., Błażejowski, B., Bonde, N., Gutowski, P., Sienkiewicz, M., & Niedźwiedzki, G. (2020). The earliest-known mammaliaform fossil from Greenland sheds light on origin of mammals. *Proceedings of the National Academy of Sciences*, *117*(43), 26861–26867.", d:"10.1073/pnas.2012437117", oa:"https://pmc.ncbi.nlm.nih.gov/articles/PMC7604429/"}],
+ [{a:"Ostrom, J. H. (1976). *Archaeopteryx* and the origin of birds. *Biological Journal of the Linnean Society*, *8*(2), 91–182.", d:"10.1111/j.1095-8312.1976.tb00244.x"},
+  {a:"Chen, R., Wang, M., Dong, L., Zhou, G., Xu, X., Deng, K., Xu, L., Zhang, C., Wang, L., Du, H., Lin, G., Lin, M., & Zhou, Z. (2025). Earliest short-tailed bird from the Late Jurassic of China. *Nature*, *638*, 441–448.", d:"10.1038/s41586-024-08410-z"}],
+ [{a:"Coiro, M., Doyle, J. A., & Hilton, J. (2019). How deep is the conflict between molecular and fossil evidence on the age of angiosperms? *New Phytologist*, *223*(1), 83–99.", d:"10.1111/nph.15708"},
+  {a:"Ding, W., Silvestro, D., Onstein, R. E., Wu, M., Zhou, Z., & Xing, Y. (2025). The stepwise rise of angiosperm-dominated terrestrial ecosystems. *Biological Reviews*, *100*(5), 2131–2149.", d:"10.1111/brv.70039", oa:"https://pmc.ncbi.nlm.nih.gov/articles/PMC12407066/"}],
+ [{a:"Schulte, P., Alegret, L., Arenillas, I., Arz, J. A., Barton, P. J., Bown, P. R., Bralower, T. J., Christeson, G. L., Claeys, P., Cockell, C. S., Collins, G. S., Deutsch, A., Goldin, T. J., Goto, K., Grajales-Nishimura, J. M., Grieve, R. A. F., Gulick, S. P. S., Johnson, K. R., Kiessling, W., . . . Willumsen, P. S. (2010). The Chicxulub asteroid impact and mass extinction at the Cretaceous-Paleogene boundary. *Science*, *327*(5970), 1214–1218.", d:"10.1126/science.1177265"}],
+ [{a:"Dunn, R. H., Rose, K. D., Rana, R. S., Kumar, K., Sahni, A., & Smith, T. (2016). New euprimate postcrania from the early Eocene of Gujarat, India, and the strepsirrhine–haplorhine divergence. *Journal of Human Evolution*, *99*, 25–51.", d:"10.1016/j.jhevol.2016.06.006"}],
+ [{a:"Langergraber, K. E., Prüfer, K., Rowney, C., Boesch, C., Crockford, C., Fawcett, K., Inoue, E., Inoue-Muruyama, M., Mitani, J. C., Muller, M. N., Robbins, M. M., Schubert, G., Stoinski, T. S., Viola, B., Watts, D., Wittig, R. M., Wrangham, R. W., Zuberbühler, K., Pääbo, S., & Vigilant, L. (2012). Generation times in wild chimpanzees and gorillas suggest earlier divergence times in great ape and human evolution. *Proceedings of the National Academy of Sciences*, *109*(39), 15716–15721.", d:"10.1073/pnas.1211740109"}],
+ [{a:"Villmoare, B., Kimbel, W. H., Seyoum, C., Campisano, C. J., DiMaggio, E. N., Rowan, J., Braun, D. R., Arrowsmith, J. R., & Reed, K. E. (2015). Early *Homo* at 2.8 Ma from Ledi-Geraru, Afar, Ethiopia. *Science*, *347*(6228), 1352–1355.", d:"10.1126/science.aaa1343", oa:"https://digitalscholarship.unlv.edu/anthro_fac_articles/76"}],
+ [{a:"Hublin, J.-J., Ben-Ncer, A., Bailey, S. E., Freidline, S. E., Neubauer, S., Skinner, M. M., Bergmann, I., Le Cabec, A., Benazzi, S., Harvati, K., & Gunz, P. (2017). New fossils from Jebel Irhoud, Morocco and the pan-African origin of *Homo sapiens*. *Nature*, *546*, 289–292.", d:"10.1038/nature22336", oa:"https://kar.kent.ac.uk/62267"}],
+ [{a:"Zeder, M. A. (2015). Core questions in domestication research. *Proceedings of the National Academy of Sciences*, *112*(11), 3191–3198.", d:"10.1073/pnas.1501711112", oa:"https://pmc.ncbi.nlm.nih.gov/articles/PMC4371924/"}]
+];
+const apaHTML = t => esc(t).replace(/\*([^*]+)\*/g, "<i>$1</i>");
+const scholar = t => "https://scholar.google.com/scholar?q=" + encodeURIComponent(t.replace(/\*/g, "").replace(/^.*?\((?:\d{4}|s\. f\.)[^)]*\)\.\s*/, "").split(". ")[0]);
+function refBlock(i) {
+  return REF[i].map(r => `<div class="apa">${r.h ? `<p class="rh">${esc(r.h)}</p>` : ""}<p>${apaHTML(r.a)}${r.d ? ` https://doi.org/${esc(r.d)}` : ""}</p>
+    <div class="links">${r.d ? `<a href="https://doi.org/${esc(r.d)}">Editorial (DOI)</a>` : ""}${r.u ? `<a href="${esc(r.u)}">${esc(r.lbl || "Editorial")}</a>` : ""}${r.oa ? `<a href="${esc(r.oa)}">Versión en abierto</a>` : ""}${r.noscholar ? "" : `<a href="${scholar(r.a)}">Buscar en Google Académico</a>`}</div>
+    ${r.nodoi ? `<p class="warn">DOI sin confirmar: búscalo en Google Académico.</p>` : ""}${r.note ? `<p class="warn">${esc(r.note)}</p>` : ""}</div>`).join("");
+}
+const OVR = {8: {dat: "540–520 Ma", eon: "Eón Fanerozoico (principalmente) · Era Paleozoica"},
+  18: {eon: "Eón Fanerozoico · Límite entre las eras Mesozoica y Cenozoica"}};  // datos propios de algunos hitos
+/* ficha */
+const ov = $("#ov");
+function ficha(i) {
+  const [n, ma, c, txt, ref, doi] = H[i], f = fecha(day(ma));
+  const tag = {firme: "Dato sólido", posible: "Interpretación posible", debate: "Fecha o atribución en debate"}[c];
+  const xo = OVR[i] || {}, er = era(ma);
+  if (xo.eon) er[0] = xo.eon;
+  if (xo.col) er[1] = xo.col;
+  $("#sheet").innerHTML = `<div class="hero" style="background:${er[1]}">${ill(i)}<div><p>${er[0]}</p><h2 id="fh">${esc(n)}</h2><span class="tag ${c}">${tag}</span></div></div>
+   <div class="facts"><div>${xo.dat ? "Datación" : "Edad"}<b>${xo.dat || haceMa(ma)}</b></div><div>En el calendario<b>${f.txt}</b>${f.hora}</div><div>Antes de medianoche<b>${dur(ma / E * 365)}</b></div></div>
+   <p>${esc(txt)}</p>
+   <h3 class="rh">${REF[i].length > 1 ? "Referencias" : "Referencia"} (APA 7)</h3>${refBlock(i)}
+   ${own(i) ? `<div class="frame"><b>Encuadre de tu imagen</b>
+     <div class="mv"><span>Horizontal</span><button type="button" data-n="x,-5">◀ Izquierda</button><input type="range" id="fx" min="0" max="100" value="${100 - getPos(i).x}" aria-label="Mover a izquierda o derecha"><button type="button" data-n="x,5">Derecha ▶</button></div>
+     <div class="mv"><span>Vertical</span><button type="button" data-n="y,-5">▲ Subir</button><input type="range" id="fy" min="0" max="100" value="${100 - getPos(i).y}" aria-label="Subir o bajar"><button type="button" data-n="y,5">Bajar ▼</button></div>
+     <label>Acercar<input type="range" id="fz" min="1" max="3" step="0.05" value="${getPos(i).z}"></label>
+     <label>Alejar<input type="range" id="fa" min="0" max="1" step="0.01" value="${getPos(i).a || 0}"></label>
+     <div class="row"><button type="button" id="fcen">Centrar</button><button type="button" id="ffit">Ajustar (foto entera)</button><button type="button" id="ffill">Rellenar el círculo</button></div>
+     <small>«Alejar» muestra la foto entera dentro del círculo y la va haciendo más pequeña.</small></div>` : ""}
+   <div class="row"><button id="xclose">Cerrar</button><label class="up"><input type="file" accept="image/*" id="xfile" hidden>Usar mi imagen</label>${own(i) ? `<button id="xreset">Volver a la ilustración</button>` : ""}</div>`;
+  if (own(i)) {
+    const hi = document.querySelector(".hero .ill img");
+    const upd = () => {
+      const p = {x: 100 - $("#fx").value, y: 100 - $("#fy").value, z: +$("#fz").value, a: +$("#fa").value};
+      st.set(KEY + i + "-pos", JSON.stringify(p));
+      hi.style.cssText = frameCss(i);
+    };
+    ["#fx", "#fy", "#fz", "#fa"].forEach(id => { $(id).oninput = upd; $(id).onchange = refresh; });
+    const preset = v => { for (const [k, val] of Object.entries(v)) $("#f" + k).value = (k === "x" || k === "y") ? 100 - val : val; upd(); refresh(); };
+    document.querySelectorAll(".mv button").forEach(b => b.onclick = () => {
+      const [k, d] = b.dataset.n.split(","), r = $("#f" + k);
+      r.value = Math.min(100, Math.max(0, +r.value + +d)); upd(); refresh();
+    });
+    $("#fcen").onclick = () => preset({x: 50, y: 50});
+    $("#ffit").onclick = () => preset({x: 50, y: 50, z: 1, a: 0.01});
+    $("#ffill").onclick = () => preset({x: 50, y: 50, z: 1, a: 0});
+  }
+  $("#xfile").onchange = e => { const f = e.target.files[0]; if (f) setOwn(i, f); };
+  if ($("#xreset")) $("#xreset").onclick = () => { st.del(KEY + i); st.del(KEY + i + "-pos"); refresh(); ficha(i); };
+  ov.hidden = false; $("#xclose").focus();
+  $("#xclose").onclick = () => { ov.hidden = true; };
+}
+ov.addEventListener("click", e => { if (e.target === ov) ov.hidden = true; });
+document.addEventListener("keydown", e => { if (e.key === "Escape") ov.hidden = true; });
+
+/* calendario */
+const byM = MN.map(() => []);
+H.forEach((h, i) => byM[fecha(day(h[1])).m].push(i));
+function monthSheet(k, mini) {
+  const m = MN[k], s = ML.slice(0, k).reduce((a, b) => a + b, 0), start = s + ML[k];
+  const items = byM[k];
+  const groups = [];
+  items.forEach(i => { const d = Math.floor(day(H[i][1]) - s) + 1, g = groups.find(x => x.d === d); g ? g.n.push(i) : groups.push({d, n: [i]}); });
+  const first = (new Date(2026, k, 1).getDay() + 6) % 7;   // lunes = 0
+  const prevLen = ML[(k + 11) % 12];
+  const ring = `<svg class="ring" viewBox="0 0 34 30" aria-hidden="true"><path d="M8 6c8-6 22-3 23 6 1 9-10 14-18 13S2 18 4 11c1-3 4-5 8-6" fill="none" stroke="#c0471a" stroke-width="2" stroke-linecap="round"/></svg>`;
+  const tail = (7 - (first + ML[k]) % 7) % 7;
+  const cells = ["L","M","X","J","V","S","D"].map(w => `<b>${w}</b>`).join("")
+    + Array.from({length: first}, (_, j) => `<span class="x" aria-hidden="true">${prevLen - first + 1 + j}</span>`).join("")
+    + Array.from({length: ML[k]}, (_, j) => {
+      const d = j + 1, g = groups.find(x => x.d === d), su = (first + j) % 7 === 6 ? "su" : "";
+      if (!g) return `<span class="${su}">${d}</span>`;
+      const names = g.n.map(i => H[i][0]).join(" · ");
+      const note = mini ? "" : `<span class="note">${esc(CORTO[g.n[0]])}${g.n.length > 1 ? " +" + (g.n.length - 1) : ""}</span>`;
+      return `<button class="${su}" data-i="${g.n[0]}" title="${esc(names)}" aria-label="${d} de ${m}: ${esc(names)}">${ring}<i class="dn">${d}</i>${note}</button>`;
+    }).join("")
+    + Array.from({length: tail}, (_, j) => `<span class="x" aria-hidden="true">${j + 1}</span>`).join("");
+  const n = mini ? 13 : 21, wire = Array.from({length: n}, (_, j) => `<i${j === (n - 1) / 2 ? ' class="gap"' : ""}></i>`).join("");
+  const top = `<span class="nail"></span><span class="string"></span><div class="pad"><div class="page"><div class="holes">${wire}</div><div class="wire">${wire}</div>`;
+  const rango = `de hace ${nf(E - s / 365 * E)} a ${nf(Math.max(0, E - start / 365 * E))} Ma`;
+  if (mini) return `<div class="wm mini">${top}<div class="mh"><h3>${m}</h3></div><div class="cal">${cells}</div></div></div></div>`;
+  
+  const vis = items;  // se muestran todos los hitos del mes
+  const pics = vis.map(i => `<button data-i="${i}" aria-label="${esc(H[i][0])}">${ill(i)}</button>`).join("") + (items.length > vis.length ? `<span class="more">+${items.length - vis.length}</span>` : "");
+  const cap = items.length ? (items.length > 4 ? `${items.length} hitos este mes` : items.map(i => H[i][0]).join(" · ")) : "Sin hitos este mes: un océano dominado por microorganismos";
+  const li = items.map(i => { const f = fecha(day(H[i][1]), false); return `<li><button data-i="${i}">${ill(i)}<em>${esc(H[i][0])}</em><span class="dh"><small>día:</small> ${f.txt.split(" ")[0]}<br><small>hora:</small> ${f.hora}</span></button></li>`; }).join("");
+  return `<div class="wm${k === 11 ? " dec" : ""}">${top}
+    <div class="photo${items.length > 8 ? " lots" : items.length > 4 ? " many" : ""}" style="background:linear-gradient(160deg,#8a9096,#6b7176)">${pics}<p class="cap">${esc(cap)}</p></div>
+    <div class="mh"><h3>${m}</h3><span>${rango}</span></div>
+    <div class="body"><div class="cal">${cells}</div>${li ? `<div class="lst"><ul>${li}</ul></div>` : ""}</div>
+    <div class="foot"><span>La historia de la Tierra en un año</span><span>1 día ≈ 12,4 Ma</span></div></div></div></div>`;
+}
+const CORTO = ["Formación","Circón","Indicio vida","Estromatolitos","Oxidación","Eucariotas","Multicelular","Ediacara","Cámbrico","Vertebrados","Plantas","Insectos","Tiktaalik","Amniotas","Dinosaurios","Mamaliaformes","Aves","Flores","Extinción","Primates","Humano–chimp.","Homo","H. sapiens","Domesticación"];
+function drawCal() { $("#months").innerHTML = MN.map((m, k) => monthSheet(k)).join(""); }
+drawCal();
+const MEDIO = ["Formación de la Tierra","Mineral más antiguo","Primer indicio de vida","Estromatolitos","Gran Oxidación","Primeros eucariotas","Primer multicelular","Fauna de Ediacara","Explosión cámbrica","Primeros vertebrados","Plantas terrestres","Posibles insectos","Tiktaalik","Primeros amniotas","Primeros dinosaurios","Mamaliaformes","Primeras aves","Plantas con flor","Extinción de los dinosaurios","Primeros primates","Humano–chimpancé","Género Homo","Homo sapiens","Domesticación"];
+let modo = "tl";
+function drawStrip() {
+  const el = $("#strip"), W = el.clientWidth || 1200;
+  const m = modo === "tl" && W < 760 ? "grid" : modo;
+  el.className = "strip" + (m === "fila" ? "" : " " + m);
+  el.style.height = "";
+  if (m !== "tl") {
+    el.innerHTML = H.map((h, i) => `<button data-i="${i}" title="${esc(h[0])}">${ill(i)}${esc(m === "grid" ? CORTO[i] : h[0])}</button>`).join("");
+    return;
+  }
+  const n = H.length, step = W / n, NR = Math.max(2, Math.ceil(96 / step)), RH = 84, LW = Math.min(110, NR * step - 8),
+    LB = NR * RH - 14, BY = LB + 46, BH = 22;
+  const xi = i => LW / 2 + i * (W - LW) / (n - 1);
+  const xd = d => d / 365 * W;
+  const SEG = [[4540,4031,"Hádico","#a9442b"],[4031,2500,"Arcaico","#5b4a7a"],[2500,538.8,"Proterozoico","#2f6f73"],[538.8,251.902,"Paleozoico","#33658f"],[251.902,66,"Mesozoico","#4d7a3a"],[66,0,"Cenozoico","#a8742f"]];
+  const col = ma => (SEG.find(u => ma <= u[0] && ma > u[1]) || SEG[SEG.length - 1])[3];
+  const ECO = [[4540,4031,"Hádico","#a9442b"],[4031,2500,"Arcaico","#5b4a7a"],[2500,538.8,"Proterozoico","#2f6f73"],[538.8,0,"Fanerozoico","#3d5a73"]];
+  const ecol = ma => (ECO.find(u => ma <= u[0] && ma > u[1]) || ECO[3])[3].replace("#3d5a73", "#6f8fab");
+  let lines = "", btns = "", dots = "";
+  H.forEach((h, i) => {
+    const top = (i % NR) * RH, x = xi(i), xb = xd(day(h[1])), y0 = top + 80;
+    lines += `<path data-i="${i}" d="M${x} ${y0} V${LB + (i % NR) * 6} L${xb} ${BY - 4}" fill="none" stroke="${ecol(h[1])}" stroke-width="2"/>`;
+    dots += `<circle data-i="${i}" cx="${xb}" cy="${BY - 4}" r="2.6" fill="#f4efe6"/>`;
+    btns += `<button data-i="${i}" title="${esc(h[0])} · día: ${esc(fecha(day(h[1]), false).txt.split(' ').slice(0, 3).join(' '))} · hora: ${esc(fecha(day(h[1]), false).hora)}" data-x="${x}" style="--ec:${ecol(h[1])};left:${x}px;top:${top}px;width:${LW}px;margin-left:${-LW / 2}px">${ill(i)}<span class="tt">${esc(MEDIO[i])}</span></button>`;
+  });
+  const w = u => (Math.min(u[0], E) - u[1]) / E * 100;
+  const segs = `<div class="eo">${ECO.map(u => `<i style="width:${w(u)}%;background:${u[3]}" title="Eón ${u[2]}">${u[2]}</i>`).join("")}</div>`;
+  let acc = 0, ticks = "";
+  ML.forEach((l, k) => { ticks += `<i class="${k % 2 ? "par" : ""}" style="width:${l / 365 * 100}%">${l / 365 * W > MN[k].length * 7 + 8 ? MN[k] : MN[k].slice(0, 3)}</i>`; acc += l; });
+  ticks = `<div class="tmb" style="top:${BY + BH + 4}px">${ticks}</div>`;
+  el.innerHTML = `<svg class="lk" aria-hidden="true">${lines}${dots}</svg>${btns}<div class="bar" style="top:${BY}px;height:${BH}px">${segs}</div>${ticks}<div class="pie" style="top:${BY + BH + 30}px"><span class="ayuda">El borde de cada icono tiene el color de su eón. Pasa el ratón por un icono para ver dónde cae.</span><span class="nota">${H.filter(h => day(h[1]) >= 318).length} de los ${n} hitos caen después del 15 de noviembre</span></div>`;
+  el.style.height = (BY + BH + 52 + (W < 1000 ? 16 : 0)) + "px";
+}
+drawStrip();
+function marca(e) { const b = e.target.closest && e.target.closest(".strip.tl button[data-i]"), i = b ? b.dataset.i : null;
+  document.querySelectorAll(".strip.tl svg.lk [data-i]").forEach(n => n.classList.toggle("on", n.dataset.i === i)); }
+["mouseover", "focusin"].forEach(t => $("#strip").addEventListener(t, marca));
+["mouseleave", "focusout"].forEach(t => $("#strip").addEventListener(t, () => marca({target: document.body})));
+
+let rsT; addEventListener("resize", () => { clearTimeout(rsT); rsT = setTimeout(drawStrip, 120); });
+$("#strip").addEventListener("click", e => { const b = e.target.closest("button[data-i]"); if (b) ficha(+b.dataset.i); });
+function refresh() { drawCal(); drawStrip(); drawZoom(); }
+$("#months").addEventListener("click", e => { const b = e.target.closest("button[data-i]"); if (b) ficha(+b.dataset.i); });
+
+/* zoom */
+const L = [
+  ["Todo el año", 0, 365, "1 mes ≈ ", 365/12],
+  ["Diciembre", 334, 365, "1 día ≈ ", 1],
+  ["31 de diciembre", 364, 365, "1 hora ≈ ", 1/24],
+  ["Última hora", 365 - 1/24, 365, "1 minuto ≈ ", 1/1440],
+  ["Último minuto", 365 - 1/1440, 365, "1 segundo ≈ ", 1/86400]
+];
+let lv = 0;
+$("#levels").innerHTML = L.map((l, k) => `<button data-k="${k}" aria-pressed="${k === 0}">${l[0]}</button>`).join("");
+const DIV = {
+  0: [[4540,4031,"Hádico","#a9442b"],[4031,2500,"Arcaico","#5b4a7a"],[2500,538.8,"Proterozoico","#2f6f73"],[538.8,251.9,"Paleozoico","#33658f"],[251.9,66,"Mesozoico","#4d7a3a"],[66,0,"Cenozoico","#a8742f"]],
+  1: [[419.62,358.86,"Devónico","#8e5a2b"],[358.86,298.9,"Carbonífero","#5f7f86"],[298.9,251.9,"Pérmico","#c2563f"],[251.9,201.4,"Triásico","#8f4fa0"],[201.4,143.1,"Jurásico","#3f8fb5"],[143.1,66,"Cretácico","#6d9a3a"],[66,23.04,"Paleógeno","#d68a3a"],[23.04,2.58,"Neógeno","#c9a227"],[2.58,0,"Cuaternario","#b58a5a"]],
+  2: [[23.04,2.58,"Neógeno","#c9a227"],[2.58,0,"Cuaternario","#b58a5a"]],
+  3: [[2.58,0.0117,"Pleistoceno","#b58a5a"],[0.0117,0,"Holoceno","#d9a86c"]],
+  4: [[2.58,0.0117,"Pleistoceno","#b58a5a"],[0.0117,0,"Holoceno","#d9a86c"]]
+};
+function drawLine(a, b, inside, extras) {
+  const tr = $("#track");
+  const maA = E * (1 - a / 365), maB = E * (1 - b / 365);
+  const pos = d => Math.min(99.4, Math.max(.6, (d - a) / (b - a) * 100));
+  const W = Math.max(320, tr.clientWidth || 1150), S = W < 600 ? 30 : 38, gap = (S + 6) / W * 100;
+  /* agrupa hitos que caen casi en el mismo punto */
+  const CL = lv === 0 ? 318 : Infinity;                      // año completo: desde el 15 de noviembre van en la llave
+  const solo = inside.filter(([, d]) => d < CL), tail = inside.filter(([, d]) => d >= CL);
+  const groups = [];
+  solo.forEach(([i, d]) => { const x = pos(d), g = groups.find(q => Math.abs(q.x - x) < gap * .45); g ? g.n.push(i) : groups.push({x, n: [i], d}); });
+  extras.forEach(([n, d], k) => groups.push({x: pos(d), ref: String.fromCharCode(97 + k), name: n, d}));
+  /* prueba: los grupos se despliegan en iconos separados, unidos a su punto por una línea */
+  const sep = [];
+  groups.forEach(g => { if (!g.n || g.n.length < 2 || W < 600) { g.dx = g.x; sep.push(g); return; }
+    const n = g.n.length; let xs = g.n.map((_, k) => g.x + (k - (n - 1) / 2) * gap);
+    const hi = 100 - gap * .5, lo = gap * .5, sh = Math.min(0, hi - xs[n - 1]) + Math.max(0, lo - xs[0]);
+    xs = xs.map(v => v + sh);
+    g.n.forEach((i, k) => sep.push({x: g.x, dx: xs[k], n: [i], d: g.d, grp: g})); });
+  groups.length = 0; sep.forEach(g => groups.push(g));
+  groups.sort((p, q) => p.dx - q.dx);
+  const lanes = []; const occ = [], fits = (L, xs) => xs.every(x => !(occ[L] || []).some(o => Math.abs(o - x) < gap * .98));
+  const put = (L, xs) => { (occ[L] = occ[L] || []).push(...xs); lanes[L] = 1; };
+  groups.filter(g => !g.grp).forEach(g => { let L = 0; while (!fits(L, [g.dx])) L++; put(L, [g.dx]); g.L = L; });
+  [...new Set(groups.filter(g => g.grp).map(g => g.grp))].forEach(G => { const m = groups.filter(g => g.grp === G), xs = m.map(g => g.dx);
+    let L = 1; while (!fits(L, xs)) L++; put(L, xs); m.forEach(g => g.L = L); });
+  for (let k = 0; k < lanes.length; k++) if (lanes[k] === undefined) lanes[k] = 1;
+  const nL = Math.max(1, lanes.length), T = 10 + nL * (S + 10) + 8, BH = 30;
+  const ticks = lv === 0 ? MN.map((m, k) => { const d0 = ML.slice(0, k).reduce((p, q) => p + q, 0); return {x: (d0 + ML[k] / 2) / 365 * 100, cut: d0 / 365 * 100, t: m.slice(0, 3)}; })
+    : lv === 1 ? [1, 5, 10, 15, 20, 25, 31].map(n => ({x: (n - .5) / 31 * 100, t: String(n)})) : [];
+  const brace = tail.length ? (() => { const x0 = pos(tail[0][1]);
+    return `<div class="brace" style="left:${x0}%;top:${T + BH + 26}px"></div>
+     <div class="btxt"><b>${tail.length} hitos</b> entre el ${fecha(tail[0][1]).txt} y el 31 de diciembre: casi toda la vida visible cabe en las últimas seis semanas. <button type="button" class="bgo">Ver diciembre →</button></div>`; })() : "";
+  const H2 = T + BH + 24 + (tail.length ? 14 : 6);
+  tr.style.height = H2 + "px";
+  $("#bands").style.top = T + "px"; $("#bands").style.height = BH + "px";
+  $("#bands").innerHTML = DIV[lv].filter(d => d[0] > maB && d[1] < maA).map(d => {
+    const from = Math.min(d[0], maA), to = Math.max(d[1], maB), w = (from - to) / (maA - maB) * 100;
+    return `<div style="width:${w}%;background:${d[3]};line-height:${BH}px" title="${d[2]}">${w > 7 ? d[2] : ""}</div>`;
+  }).join("");
+  const dots = inside.map(([, d]) => `<i class="tdot" style="left:${pos(d)}%;top:${T}px"></i>`).join("")
+    + extras.map(([, d]) => `<i class="tdot ref" style="left:${pos(d)}%;top:${T}px"></i>`).join("");
+  const icons = groups.map(g => { const top = T - 8 - S - g.L * (S + 10);
+    const lead = Math.abs(g.dx - g.x) < .01 ? `<i class="lead" style="left:${g.x}%;top:${top + S}px;height:${T - top - S}px"></i>`
+      : `<svg class="slant" aria-hidden="true"><line x1="${g.dx}%" y1="${top + S}" x2="${g.x}%" y2="${T}"/></svg>`;
+    if (g.ref) return lead + `<span class="tic ref" style="left:${g.dx}%;top:${top}px;width:${S}px;height:${S}px" title="${esc(g.name)}">${g.ref}</span>`;
+    const names = g.n.map(i => H[i][0]).join(" · ");
+    return lead + `<button class="tic" data-i="${g.n[0]}" style="left:${g.dx}%;top:${top}px;--s:${S}px" title="${esc(names)}" aria-label="${esc(names)}">${ill(g.n[0])}${g.n.length > 1 ? `<b>×${g.n.length}</b>` : ""}</button>`; }).join("");
+  const tk = ticks.map(t => `${t.cut !== undefined && t.cut > 0 ? `<i class="mcut" style="left:${t.cut}%;top:${T}px;height:${BH + 6}px"></i>` : ""}<span class="mtk" style="left:${t.x}%;top:${T + BH + 4}px">${t.t}</span>`).join("");
+  const bt = brace.split('<div class="btxt">'); tr.innerHTML = `<div class="bands" id="bands" style="top:${T}px;height:${BH}px">${$("#bands").innerHTML}</div>${tk}${dots}${icons}${bt[0]}`;
+  const back = lv > 0 ? `<div class="tback">${lv > 1 ? `<button type="button" data-go="${lv - 1}">← Volver a: ${L[lv - 1][0]}</button>` : ""}<button type="button" data-go="0">← Volver al año completo</button></div>` : "";
+  $("#tbrace").innerHTML = (bt[1] ? '<div class="btxt">' + bt[1] : "") + back;
+  $("#tbrace").querySelectorAll("[data-go]").forEach(x => x.onclick = () => { lv = +x.dataset.go; drawZoom(); $(".tline").scrollIntoView({block: "nearest", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"}); });
+  const bg = $("#tbrace").querySelector(".bgo"); if (bg) bg.onclick = () => { lv = 1; drawZoom(); $("#zsheet").scrollIntoView({block: "start", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"}); };
+  const lab = d => lv === 0 ? fecha(d).txt : lv === 1 ? fecha(d).txt : fecha(d, lv > 2).hora;
+  $("#z0").textContent = `${lab(a)} · ${haceMa(maA)}`;
+  $("#z1").textContent = `medianoche · hoy`;
+}
+const EXTRA = [["Invención de la escritura", 5000], ["Una vida humana", 80]];   // referencias, en años
+const refSec = y => y / (E * 1e6) * 365 * 86400;                    // años reales -> segundos del calendario
+function refTxt(n) {
+  if (/escritura/.test(n)) { const t = refSec(5000), r = 86400 - t, h = Math.floor(r / 3600), mi = Math.floor(r % 3600 / 60), se = Math.round(r % 60);
+    return `<b>La escritura</b>, hace unos 5.000 años: a las ${pad(h)}:${pad(mi)}:${pad(se)}. <small>Toda la historia escrita cabe en los últimos ${nf(t)} segundos.</small>`; }
+  const t = refSec(80), st = (60 - t).toFixed(2).replace(".", ",");
+  return `<b>Una vida humana de 80 años</b>: ocupa solo los últimos ${nf(t, 2)} segundos del año <small>(de las 23:59:${st} a medianoche).</small>`;
+}
+function clockSVG(mode, marks) {
+  const R = 150, n = 60, ticks = [], labels = [];
+  for (let t = 0; t < n; t++) {
+    const per = 1, major = t % 5 === 0, ang = t / (n * per) * 2 * Math.PI;
+    const r1 = R - 12, r2 = major ? R - 26 : R - 18, sx = Math.sin(ang), cy = -Math.cos(ang);
+    ticks.push(`<line x1="${(r1 * sx).toFixed(1)}" y1="${(r1 * cy).toFixed(1)}" x2="${(r2 * sx).toFixed(1)}" y2="${(r2 * cy).toFixed(1)}" stroke="currentColor" stroke-width="${major ? 3 : 1.2}" opacity="${major ? .9 : .5}"/>`);
+    if (major) { const v = mode === "h" ? (t / 5 || 12) : t, rl = R - 42; labels.push(`<text x="${(rl * sx).toFixed(1)}" y="${(rl * cy + 5).toFixed(1)}" text-anchor="middle" font-size="${mode === "h" ? 17 : 14}" font-weight="600" fill="currentColor">${mode === "h" ? v : pad(v)}</text>`); }
+  }
+  const title = {h: ["31 de diciembre", "reloj de 12 horas"], m: ["De 23:00 a 24:00", "minutos"], s: ["De 23:59:00 a 24:00", "segundos"]}[mode];
+  let prev = -99, lane = 0;
+  const dots = marks.map(mk => ({...mk, am: mode === "h" && mk.f < .5, deg: (mode === "h" ? (mk.f * 2) % 1 : mk.f) * 360})).sort((p, q) => p.deg - q.deg).map(mk => {
+    lane = mk.deg - prev < 9 ? 1 - lane : 0; prev = mk.deg;
+    const ang = mk.deg * Math.PI / 180, r = lane ? 128 : 158, sx = Math.sin(ang), cy = -Math.cos(ang);
+    const x = r * sx, y = r * cy, col = mk.ref ? "#7f8f94" : "#f2a93b", fill = mk.am ? "#fff" : col;
+    return `<g class="mkc"${mk.i !== undefined ? ` data-i="${mk.i}" tabindex="0" role="button" aria-label="${esc(H[mk.i][0])}"` : ""}><line x1="${(138 * sx).toFixed(1)}" y1="${(138 * cy).toFixed(1)}" x2="${(150 * sx).toFixed(1)}" y2="${(150 * cy).toFixed(1)}" stroke="${col}" stroke-width="4"/><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="11" fill="${fill}" stroke="${mk.am ? col : lane ? "var(--card)" : "var(--deep)"}" stroke-width="${mk.am ? 3 : 2}"/><text x="${x.toFixed(1)}" y="${(y + 4.5).toFixed(1)}" text-anchor="middle" font-size="12" font-weight="700" fill="${mk.ref ? "#fff" : "#2b1a02"}">${mk.n}</text></g>`;
+  }).join("");
+  return `<svg viewBox="-172 -172 344 344" role="img" aria-label="Reloj: ${title[0]}" style="color:var(--ink)">
+   <circle r="170" fill="var(--deep)"/><circle r="${R}" fill="var(--card)"/>
+   ${ticks.join("")}${labels.join("")}
+   <text y="46" text-anchor="middle" font-size="14" font-weight="700" fill="currentColor">${title[0]}</text>
+   <text y="63" text-anchor="middle" font-size="11" fill="var(--soft)">${title[1]}</text>
+   <text y="80" text-anchor="middle" font-size="10" fill="var(--soft)">medianoche = hoy</text>${mode === "h" ? `<g font-size="10" fill="var(--soft)"><circle cx="-56" cy="-40" r="5" fill="#fff" stroke="#f2a93b" stroke-width="2"/><text x="-48" y="-36">mañana</text><circle cx="20" cy="-40" r="5" fill="#f2a93b"/><text x="28" y="-36">tarde</text></g>` : ""}
+   <line x1="0" y1="10" x2="0" y2="-${R - 70}" stroke="var(--ink)" stroke-width="6" stroke-linecap="round"/>
+   <line x1="0" y1="14" x2="0" y2="-${R - 50}" stroke="var(--coral)" stroke-width="2" stroke-linecap="round"/>
+   <circle r="7" fill="var(--ink)"/><circle r="3" fill="var(--coral)"/>
+   ${dots}</svg>`;
+}
+function drawZoom() {
+  const [name, a, b, ulab, ud] = L[lv];
+  document.querySelectorAll("#levels button").forEach(x => x.setAttribute("aria-pressed", +x.dataset.k === lv));
+  $("#unit").innerHTML = `${name}: ${ulab}<b>${anios(ud / 365 * E)}</b>`;
+  $("#zsheet").hidden = lv > 1; $("#zline").hidden = lv < 2;
+  const inAll = H.map((h, i) => [i, day(h[1])]).filter(([, d]) => d >= a && d <= b);
+  const exAll = lv > 2 ? EXTRA.map(([n, y]) => [n, 365 - y / (E * 1e6) * 365]).filter(([, d]) => d >= a) : [];
+  drawLine(a, b, inAll, exAll);
+  if (lv === 0) { $("#zsheet").className = "months yr"; $("#zsheet").innerHTML = MN.map((m, k) => monthSheet(k, true)).join(""); return; }
+  if (lv === 1) { $("#zsheet").className = "months"; $("#zsheet").innerHTML = monthSheet(11); return; }
+  const mode = {2: "h", 3: "m", 4: "s"}[lv];
+  const frac = d => mode === "h" ? d - 364 : mode === "m" ? (d - 364) * 24 - 23 : (d - 364) * 1440 - 1439;
+  const inside = H.map((h, i) => [i, day(h[1])]).filter(([, d]) => d >= a && d <= b);
+  const extras = lv > 2 ? EXTRA.map(([n, y]) => [n, 365 - y / (E * 1e6) * 365]).filter(([, d]) => d >= a) : [];
+  const marks = inside.map(([i, d], k) => ({f: frac(d), n: k + 1, i})).concat(extras.map(([n, d], k) => ({f: frac(d), n: String.fromCharCode(97 + k), ref: true})));
+  $("#clock").innerHTML = clockSVG(mode, marks);
+  $("#zl").innerHTML = inside.map(([i, d], k) => { const f = fecha(d, true); return `<li><button data-i="${i}"><b>${k + 1}</b>${ill(i)}<span>${esc(H[i][0])} <small>${f.hora}</small></span></button></li>`; }).join("")
+    + extras.map(([n, d], k) => `<li class="ref"><b>${String.fromCharCode(97 + k)}</b><span>${refTxt(n)}</span></li>`).join("");
+  const before = H.filter(h => day(h[1]) < a).length;
+  const last = H.map((h, i) => [i, day(h[1])]).filter(([, d]) => d < a).pop();
+  $("#off").textContent = inside.length
+    ? `${before} hitos quedan antes de este tramo. ${inside.length}${inside.length > 1 ? " caben" : " cabe"} en él.`
+    : `Ningún hito de la lista cabe en ${lv === 4 ? "el último minuto" : "este tramo"}: el más reciente, «${H[last[0]][0].toLowerCase()}», cae a las ${fecha(last[1], true).hora}. Todo lo que llamamos historia, desde la escritura, ocurre en los últimos ${nf(refSec(5000))} segundos.`;
+}
+$("#clock").addEventListener("click", e => { const g = e.target.closest("[data-i]"); if (g) ficha(+g.dataset.i); });
+$("#clock").addEventListener("keydown", e => { const g = e.target.closest("[data-i]"); if (g && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); ficha(+g.dataset.i); } });
+$("#zsheet").addEventListener("click", e => { const b = e.target.closest("button[data-i]"); if (b) ficha(+b.dataset.i); });
+$("#track").addEventListener("click", e => { const b = e.target.closest(".tic[data-i]"); if (b) ficha(+b.dataset.i); });
+$("#zl").addEventListener("click", e => { const b = e.target.closest("button[data-i]"); if (b) ficha(+b.dataset.i); });
+$("#levels").addEventListener("click", e => { const b = e.target.closest("button"); if (b) { lv = +b.dataset.k; drawZoom(); } });
+drawZoom();
+
+/* predice */
+const Q = [7, 8, 13, 14, 18, 21, 22, 23, 3, 10];  // índices de H
+let qi = 0, res = [], checked = false;
+function drawPred() {
+  const pc = $("#pcard");
+  if (qi >= Q.length) {
+    const errs = res.map(r => Math.abs(r.g - r.r)), mean = errs.reduce((s, x) => s + x, 0) / errs.length;
+    const early = res.filter(r => r.g < r.r).length;
+    pc.innerHTML = `<p class="count">Resultado</p><h2>Tu error medio: ${dur(mean)} del calendario</h2>
+     <div class="sum"><div><b>${anios(mean / 365 * E)}</b>de error medio en tiempo real</div><div><b>${early} de ${res.length}</b>hitos colocados antes de su fecha real</div><div><b>${res.length - early} de ${res.length}</b>colocados después</div></div>
+     <p>Si colocaste muchos hitos demasiado pronto, es una pista de cómo imaginamos el tiempo profundo: tendemos a repartir la historia de la vida por todo el año, cuando la mayor parte de los animales y plantas que conocemos caben en las últimas seis semanas.</p>
+     <div class="row"><button class="primary" id="again">Empezar de nuevo</button></div>`;
+    $("#again").onclick = () => { qi = 0; res = []; drawPred(); };
+    return;
+  }
+  const i = Q[qi]; checked = false;
+  pc.innerHTML = `<p class="count">Hito ${qi + 1} de ${Q.length}</p><div class="ptitle">${ill(i)}<h2>${esc(H[i][0])}</h2></div>
+   <label for="pr">¿Qué día del año crees que ocurre?</label>
+   <div class="ybar"><div class="months12">${MN.map(m => `<div>${m.slice(0, 3)}</div>`).join("")}</div><span class="pin you" id="pyou"></span><span class="pin real" id="preal" hidden></span></div>
+   <input type="range" id="pr" min="0" max="364.99" step="0.5" value="182">
+   <p class="guess" id="pg"></p>
+   <div id="pres"></div>
+   <div class="row"><button class="primary" id="pchk">Comprobar</button><button id="pnext" hidden>Siguiente</button></div>`;
+  const r = $("#pr"), upd = () => { $("#pyou").style.left = r.value / 365 * 100 + "%"; $("#pg").textContent = "Tu respuesta: " + fecha(+r.value).txt; };
+  r.oninput = upd; upd();
+  $("#pchk").onclick = () => {
+    if (checked) return; checked = true;
+    const g = +r.value, d = day(H[i][1]), f = fecha(d);
+    res.push({g, r: d});
+    r.disabled = true;
+    $("#preal").hidden = false; $("#preal").style.left = d / 365 * 100 + "%";
+    const off = Math.abs(g - d);
+    $("#pres").innerHTML = `<div class="res"><b>Fecha real: ${f.txt}, ${f.hora}</b> (${haceMa(H[i][1])}).<br>Te has desviado ${dur(off)}, que equivalen a ${anios(off / 365 * E)}.</div>`;
+    $("#pchk").hidden = true; $("#pnext").hidden = false; $("#pnext").focus();
+  };
+  $("#pnext").onclick = () => { qi++; drawPred(); };
+}
+drawPred();
+
+/* reto */
+const R = [
+ {q: "En este calendario, ¿cuánto dura una vida humana de 80 años?",
+  o: ["Un día", "Una hora", "Un minuto", "Medio segundo"], c: 3,
+  e: "80 años son 0,56 segundos. Toda tu vida cabe en un parpadeo del 31 de diciembre.",
+  bars: [["1 minuto del calendario", 60], ["Una vida humana", 0.56]]},
+ {q: "¿Cuántas vidas humanas de 80 años caben en la historia de Homo sapiens (unos 315.000 años)?",
+  o: ["Unas 40", "Unas 400", "Unas 4.000", "Unas 40.000"], c: 2,
+  e: "Unas 3.900 vidas seguidas. Aun así, toda nuestra especie ocupa solo los últimos 36 minutos del año.",
+  bars: [["Homo sapiens", 315000], ["Una vida humana", 80]]},
+ {q: "¿Cuánto tiempo del calendario separa la extinción de los dinosaurios no aviares de la aparición de Homo sapiens?",
+  o: ["Unos minutos", "Unas horas", "Unos 5 días", "Más de un mes"], c: 2,
+  e: "Los dinosaurios no aviares desaparecen el 26 de diciembre y Homo sapiens llega el 31 a las 23:23. Nunca coincidieron: los separan unos 66 millones de años.",
+  bars: [["Extinción → Homo sapiens", 65.7], ["Homo sapiens → hoy", 0.315]]},
+ {q: "Los dinosaurios no aviares duraron unos 164 millones de años. Homo sapiens lleva unos 315.000. ¿Cuántas veces más duraron ellos?",
+  o: ["Unas 5 veces", "Unas 50 veces", "Unas 500 veces", "Unas 5.000 veces"], c: 2,
+  e: "Unas 520 veces más. En el calendario, 13 días frente a 36 minutos.",
+  bars: [["Dinosaurios no aviares", 164], ["Homo sapiens", 0.315]]},
+ {q: "¿Qué parte del año ocupa la historia de los animales, desde la fauna de Ediacara hasta hoy?",
+  o: ["La mitad del año", "Un trimestre", "Unas 7 semanas", "Un solo día"], c: 2,
+  e: "Unas 6,6 semanas: desde el 15 de noviembre. Durante más de diez meses del calendario la vida fue sobre todo microscópica.",
+  bars: [["Todo el año", 4540], ["Historia de los animales", 575]]},
+ {q: "La Gran Oxidación cae el 22 de junio. ¿Qué seres vivos había entonces en la Tierra?",
+  o: ["Solo microorganismos", "Peces", "Plantas terrestres", "Dinosaurios"], c: 0,
+  e: "Solo microorganismos. Hasta agosto no aparecen los primeros eucariotas, y los animales no llegan hasta noviembre."},
+ {q: "¿En qué mes aparecen los primeros eucariotas, células con núcleo?",
+  o: ["Febrero", "Mayo", "Agosto", "Noviembre"], c: 2,
+  e: "El 13 de agosto, hace unos 1.750 millones de años. Durante más de siete meses del calendario, toda la vida fue de células sin núcleo.",
+  bars: [["Antes de los eucariotas", 2790], ["Con eucariotas", 1750]]},
+ {q: "¿Cuánto tiempo del calendario pasa entre los primeros estromatolitos y el primer multicelular de un grupo actual?",
+  o: ["Unos días", "Un mes", "Unos 3 meses", "Más de 6 meses"], c: 3,
+  e: "Del 27 de marzo al 8 de octubre: más de seis meses, unos 2.400 millones de años de vida casi solo microscópica.",
+  bars: [["Estromatolitos → multicelular", 2433], ["Multicelular → hoy", 1047]]},
+ {q: "¿Qué día del calendario aparecen los primeros dinosaurios?",
+  o: ["1 de julio", "1 de noviembre", "13 de diciembre", "30 de diciembre"], c: 2,
+  e: "El 13 de diciembre, hace unos 230 millones de años. Casi todo el año ya había pasado.",
+  bars: [["Antes de los dinosaurios", 4310], ["Desde los dinosaurios", 230]]},
+ {q: "¿Qué aparece antes: los primeros mamaliaformes (parientes de los mamíferos) o las primeras aves?",
+  o: ["Las aves", "Los mamaliaformes", "A la vez"], c: 1,
+  e: "Los mamaliaformes, el 14 de diciembre; las aves, el 19. Los dos grupos conviven con los dinosaurios durante millones de años.",
+  bars: [["Mamaliaformes (hace 215 Ma)", 215], ["Aves (hace 150 Ma)", 150]]},
+ {q: "¿A qué hora del 31 de diciembre aparece el género Homo?",
+  o: ["A las 00:05", "A mediodía", "A las 18:35", "A las 23:59"], c: 2,
+  e: "A las 18:35, hace unos 2,8 millones de años. Homo sapiens no llega hasta las 23:23.",
+  bars: [["Género Homo", 2.8], ["Homo sapiens", 0.315]]},
+ {q: "Toda la historia escrita, unos 5.000 años, ¿cuánto ocupa en el calendario?",
+  o: ["Unos 35 segundos", "Unos 5 minutos", "Una hora", "Medio día"], c: 0,
+  e: "Unos 35 segundos. Todo lo que cuentan los libros de historia cabe en el último medio minuto del año.",
+  bars: [["1 minuto del calendario", 60], ["Historia escrita", 34.7]]},
+ {q: "¿Llegaron a convivir los primeros humanos con los dinosaurios no aviares?",
+  o: ["Sí, los primeros humanos los cazaban", "Sí, pero solo durante poco tiempo", "No: los separan unos 63 millones de años"], c: 2,
+  e: "No. Los dinosaurios no aviares desaparecen el 26 de diciembre y el género Homo aparece el 31 a las 18:35. Entre medias hay casi cinco días de calendario.",
+  idea: "Situar juntos en el tiempo a humanos y dinosaurios es una de las confusiones más repetidas sobre el tiempo geológico.",
+  src: "Trend (2001); Libarkin, Kurdziel y Anderson (2007)",
+  bars: [["Extinción → género Homo", 63.2], ["Género Homo → hoy", 2.8]]},
+ {q: "¿Qué intervalo es más largo: de los primeros animales (Ediacara) a los primeros dinosaurios, o de los primeros dinosaurios a hoy?",
+  o: ["El primero", "El segundo", "Son casi iguales"], c: 0,
+  e: "El primero: unos 345 millones de años frente a 230. Saber el orden de los hitos no basta para saber cuánto tiempo hay entre ellos.",
+  idea: "Muchos estudiantes ordenan bien los hitos pero fallan al estimar cuánto tiempo los separa: orden y escala van por separado.",
+  src: "Libarkin, Kurdziel y Anderson (2007)",
+  bars: [["Ediacara → dinosaurios", 345], ["Dinosaurios → hoy", 230]]},
+ {q: "Con la Tierra formada el 1 de enero, ¿cuándo aparecen los primeros indicios de vida?",
+  o: ["En febrero o marzo", "En verano", "En noviembre", "El 31 de diciembre"], c: 0,
+  e: "Muy pronto: el posible indicio químico es del 5 de febrero y los primeros estromatolitos, del 27 de marzo. La vida es casi tan antigua como la Tierra; lo que tarda es la vida grande.",
+  idea: "Las estimaciones del alumnado sobre cuándo surge la vida y otros hitos varían enormemente, a menudo en órdenes de magnitud.",
+  src: "Catley y Novick (2009)",
+  bars: [["Formación → primeros estromatolitos", 1060], ["Estromatolitos → hoy", 3480]]},
+ {q: "¿Los seres humanos descendemos de los chimpancés?",
+  o: ["Sí, somos chimpancés evolucionados", "No: compartimos con ellos un antepasado común", "No: no tenemos ningún parentesco"], c: 1,
+  e: "Compartimos un antepasado común, que vivió hace unos 7 millones de años (31 de diciembre, 10:29). Desde entonces los dos linajes han evolucionado por separado: los chimpancés actuales tampoco son ese antepasado.",
+  idea: "Leer el árbol de la vida como una escalera hace pensar que las especies actuales «se convierten» unas en otras.",
+  src: "Gregory (2008)"},
+ {q: "Homo sapiens aparece el 31 de diciembre a las 23:23. ¿Significa que es la meta o la cima de la evolución?",
+  o: ["Sí, es el resultado final", "Sí, porque es la especie más reciente", "No: la evolución no tiene meta y todas las especies actuales siguen evolucionando"], c: 2,
+  e: "No. Aparecer tarde no es estar «más arriba». Bacterias, algas o aves han evolucionado durante el mismo tiempo que nuestro linaje y siguen haciéndolo.",
+  idea: "Pensar que la evolución avanza hacia una meta o hacia formas «superiores» es una de las ideas erróneas más extendidas.",
+  src: "Gregory (2009)"},
+ {q: "Las bacterias aparecieron hace más de 3.400 millones de años. ¿Son las actuales iguales que aquellas?",
+  o: ["Sí, son organismos primitivos que dejaron de evolucionar", "No: llevan evolucionando todo ese tiempo, igual que cualquier otro linaje"], c: 1,
+  e: "No. Las bacterias actuales son el resultado de más de 3.400 millones de años de evolución: es el linaje que más tiempo lleva cambiando.",
+  idea: "Llamar «primitivas» a las especies actuales de grupos antiguos lleva a pensar que no han evolucionado.",
+  src: "Gregory (2008)"},
+ {q: "Las aves descienden de dinosaurios. ¿Cómo ocurrió ese cambio?",
+  o: ["Algunos dinosaurios se transformaron en aves durante su vida", "Las poblaciones cambiaron poco a poco a lo largo de muchas generaciones"], c: 1,
+  e: "A lo largo de muchas generaciones: evolucionan las poblaciones, no los individuos. Entre los primeros dinosaurios (13 de diciembre) y las primeras aves (19 de diciembre) pasan unos 80 millones de años.",
+  idea: "Atribuir el cambio evolutivo a individuos que se transforman durante su vida, en lugar de a poblaciones a lo largo de generaciones.",
+  src: "Gregory (2009)"}
+];
+const FUENTES = `Catley, K. M., y Novick, L. R. (2009). Digging deep: Exploring college students' knowledge of macroevolutionary time. Journal of Research in Science Teaching, 46(3), 311–332.
+Gregory, T. R. (2008). Understanding evolutionary trees. Evolution: Education and Outreach, 1, 121–137.
+Gregory, T. R. (2009). Understanding natural selection: Essential concepts and common misconceptions. Evolution: Education and Outreach, 2, 156–175.
+Libarkin, J. C., Kurdziel, J. P., y Anderson, S. W. (2007). College student conceptions of geological time and the disconnect between ordering and scale. Journal of Geoscience Education, 55, 413–422.
+Trend, R. (2001). Deep time framework: A preliminary study of U.K. primary teachers' conceptions of geological time and perceptions of geoscience. Journal of Research in Science Teaching, 38(2), 191–221.`;
+let ri = 0, rs = [];
+function drawReto() {
+  const rc = $("#rcard");
+  const dots = R.map((_, k) => `<span class="${rs[k] === undefined ? "" : rs[k] ? "ok" : "no"}"></span>`).join("");
+  if (ri >= R.length) {
+    const ok = rs.filter(Boolean).length;
+    rc.innerHTML = `<div class="score">${dots}</div><h2>${ok} de ${R.length} aciertos</h2>
+     <p>Lo difícil de estas preguntas no es el cálculo, sino la intuición: las duraciones humanas son tan breves que casi desaparecen en la escala de la historia de la vida.</p>
+     <div class="row"><button class="primary" id="ragain">Volver a empezar</button></div>
+     <details class="fuentes"><summary>Fuentes de las ideas previas</summary><p>${FUENTES.split("\n").map(esc).join("<br>")}</p></details>`;
+    $("#ragain").onclick = () => { ri = 0; rs = []; drawReto(); };
+    return;
+  }
+  const r = R[ri];
+  rc.innerHTML = `<div class="score">${dots}</div><p class="count">Pregunta ${ri + 1} de ${R.length}${r.idea ? " · idea previa" : ""}</p><h2>${esc(r.q)}</h2>
+   <div class="opts">${r.o.map((o, k) => `<button data-k="${k}">${esc(o)}</button>`).join("")}</div><div id="rres"></div>`;
+  rc.querySelectorAll(".opts button").forEach(b => b.onclick = () => {
+    if (rs[ri] !== undefined) return;
+    const k = +b.dataset.k; rs[ri] = k === r.c;
+    rc.querySelectorAll(".opts button").forEach((x, j) => { x.disabled = true; if (j === r.c) x.classList.add("ok"); else if (j === k) x.classList.add("no"); });
+    const mx = r.bars ? Math.max(...r.bars.map(x => x[1])) : 1;
+    $("#rres").innerHTML = `<div class="res"><b>${rs[ri] ? "¡Correcto!" : "No exactamente."}</b> ${esc(r.e)}</div>
+     ${r.idea ? `<p class="idea"><b>Idea previa documentada.</b> ${esc(r.idea)} <span>(${esc(r.src)})</span></p>` : ""}
+     ${r.bars ? `<div class="cmp">${r.bars.map(([n, v], j) => `<div><span>${esc(n)}</span><i class="${j ? "" : "b"}" style="width:${v / mx * 100}%"></i></div>`).join("")}</div>
+     <p class="count">Barras a la misma escala.</p>` : ""}
+     <div class="row"><button class="primary" id="rnext">${ri < R.length - 1 ? "Siguiente" : "Ver resultado"}</button></div>`;
+    rc.querySelector(".score").innerHTML = R.map((_, j) => `<span class="${rs[j] === undefined ? "" : rs[j] ? "ok" : "no"}"></span>`).join("");
+    $("#rnext").onclick = () => { ri++; drawReto(); };
+    $("#rnext").focus();
+  });
+}
+drawReto();
+
+const lg = U.map(([, d]) => Math.log10(d / 365 * E * 1e6)), mx = Math.max(...lg), mn = Math.min(...lg) - .6;
+$("#eq").innerHTML = U.map(([n, d], k) => `<div><span>${n}</span><span class="bar" style="width:${(lg[k] - mn) / (mx - mn) * 100}%"></span><span>${anios(d / 365 * E)}</span></div>`).join("");
+
+/* eones y eras */
+{
+  const ECOL = {Hádico: "#a9442b", Arcaico: "#5b4a7a", Proterozoico: "#2f6f73", Fanerozoico: "#3d5a73"};
+  const ERCOL = ["#6e5a96","#62508a","#57477e","#4c3e72","#2f7a7f","#2a6d72","#256065","#33658f","#4d7a3a","#a8742f"];
+  const seg = (u, col, k, kind) => { const w = (u[0] - u[1]) / E * 100; return `<button style="width:${w}%;background:${col}" data-k="${kind}${k}" title="${u[2]}">${w > 6 ? u[2] : ""}</button>`; };
+  $("#gmonths").innerHTML = MN.map(m => `<span>${m.slice(0, 3)}</span>`).join("");
+  const eonsBar = [[E, 4031, "Hádico"], ...EONES.slice(1)];
+  $("#geon").innerHTML = eonsBar.map((u, k) => seg(u, ECOL[u[2]], k, "o")).join("");
+  const hadeanGap = [E, 4031, "Sin eras"];
+  $("#gera").innerHTML = `<button style="width:${(E - 4031) / E * 100}%;background:var(--sea);color:var(--soft)" disabled>sin eras</button>` + ERAS.map((u, k) => seg(u, ERCOL[k], k, "e")).join("");
+  const hitosIn = (a, b) => H.map((h, i) => i).filter(i => H[i][1] <= a && (H[i][1] > b || b === 0));
+  const stats = (a, b) => { const d0 = fecha(day(a)), d1 = b === 0 ? {txt: "31 de diciembre"} : fecha(day(b)), len = (a - b) / E * 365;
+    return `<dl><dt>Tiempo real</dt><dd>de hace ${nf(a, 1)} Ma a ${b ? "hace " + nf(b, 1) + " Ma" : "hoy"}</dd>
+      <dt>Duración</dt><dd>${nf(a - b, 1)} Ma</dd><dt>Calendario</dt><dd>del ${d0.txt} al ${d1.txt}</dd>
+      <dt>Ocupa</dt><dd>${dur(len)} (${nf(len / 365 * 100, 1)} % del año)</dd></dl>`; };
+  const hitoBtns = hs => hs.length ? `<div class="hs">${hs.map(i => `<button data-i="${i}" title="${esc(H[i][0])}" aria-label="${esc(H[i][0])}">${ill(i)}</button>`).join("")}</div>` : `<p class="count" style="margin:0">Ningún hito de la lista.</p>`;
+  const card = (id, title, sub, col, a, b) => `<div class="ec" id="ec-${id}"><h3 style="background:${col}">${title}<small>${sub}</small></h3><div class="eb">${stats(a, b)}${hitoBtns(hitosIn(a, b))}</div></div>`;
+  const eonCards = eonsBar.map((eo, k) => { const n = ERAS.filter(u => u[0] <= eo[0] && u[1] >= eo[1]).length;
+    return card("o" + k, "Eón " + eo[2], n ? `${n} eras` : "Sin eras formales", ECOL[eo[2]], eo[0], eo[1]); }).join("");
+  const eraCards = ERAS.map((u, j) => card("e" + j, "Era " + u[2], "Eón " + (EONES.find(e => u[0] <= e[0] && u[1] >= e[1]) || [])[2], ERCOL[j], u[0], u[1])).join("");
+  $("#ecards").innerHTML = `<h3 class="gtit">Eones</h3><div class="egrid eo">${eonCards}</div><h3 class="gtit">Eras</h3><div class="egrid">${eraCards}</div>`;
+  $("#ecards").addEventListener("click", e => { const b = e.target.closest("button[data-i]"); if (b) ficha(+b.dataset.i); });
+  const jump = e => { const b = e.target.closest("button[data-k]"); if (!b) return; const k = b.dataset.k;
+    const id = k;
+    const c = $("#ec-" + id); if (!c) return; document.querySelectorAll(".ec.sel,.eonbox.sel").forEach(x => x.classList.remove("sel")); c.classList.add("sel"); c.scrollIntoView({block: "nearest", behavior: "smooth"}); };
+  $("#geon").addEventListener("click", jump); $("#gera").addEventListener("click", jump);
+}
+
+/* línea completa (prueba) */
+{
+  const ECOLF = {Hádico: "#a9442b", Arcaico: "#5b4a7a", Proterozoico: "#2f6f73", Fanerozoico: "#3d5a73"};
+  const EONF = [[4540,4031,"Hádico"],[4031,2500,"Arcaico"],[2500,538.8,"Proterozoico"],[538.8,0,"Fanerozoico"]];
+  const ERC = ["#6e5a96","#62508a","#57477e","#4c3e72","#2f7a7f","#2a6d72","#256065","#33658f","#4d7a3a","#a8742f"];
+  const PERF = [[2500,2300,"Sidérico"],[2300,2050,"Riácico"],[2050,1800,"Orosírico"],[1800,1600,"Estatérico"],[1600,1400,"Calímico"],[1400,1200,"Ectásico"],[1200,1000,"Esténico"],
+    [1000,720,"Tónico"],[720,635,"Criogénico"],[635,538.8,"Ediacárico"],[538.8,486.85,"Cámbrico"],[486.85,443.1,"Ordovícico"],[443.1,419.62,"Silúrico"],[419.62,358.86,"Devónico"],
+    [358.86,298.9,"Carbonífero"],[298.9,251.902,"Pérmico"],[251.902,201.4,"Triásico"],[201.4,143.1,"Jurásico"],[143.1,66,"Cretácico"],[66,23.04,"Paleógeno"],[23.04,2.58,"Neógeno"],[2.58,0,"Cuaternario"]];
+  const EPOF = [[66,56,"Paleoceno"],[56,33.9,"Eoceno"],[33.9,23.04,"Oligoceno"],[23.04,5.333,"Mioceno"],[5.333,2.58,"Plioceno"],[2.58,0.0117,"Pleistoceno"],[0.0117,0,"Holoceno"]];
+  const mix = (hex, k) => { const n = parseInt(hex.slice(1), 16), c = [n >> 16, n >> 8 & 255, n & 255].map(v => Math.round(v + (255 - v) * k)); return "#" + c.map(v => v.toString(16).padStart(2, "0")).join(""); };
+  const eraOf = ma => ERAS.findIndex(u => ma <= u[0] && ma > u[1]);
+  PERF.forEach((p, k) => { const j = eraOf((p[0] + p[1]) / 2); p[3] = mix(ERC[j], k % 2 ? .28 : .1); });
+  const inR = ma => u => ma <= u[0] && ma > u[1];
+  const pctD = (ma, a, b) => (day(ma) - a) / (b - a) * 100;
+  const fd = ma => { const f = fecha(day(ma), false); return {d: f.txt, h: f.hora}; };
+  const bar = (list, col, a, b, lab) => `<div class="fbar">${list.filter(u => day(u[1]) > a && day(Math.min(u[0], E)) < b).map((u, k) => {
+      const x0 = Math.max(a, day(Math.min(u[0], E))), x1 = Math.min(b, day(u[1])), w = (x1 - x0) / (b - a) * 100;
+      return `<i style="width:${w}%;background:${col(u, k)};color:#fff" title="${u[2]} · de hace ${nf(Math.min(u[0], E), 1)} a ${nf(u[1], 1)} Ma">${w > lab ? u[2] : w > lab * .45 ? u[2].slice(0, 4) + "." : ""}</i>`; }).join("")}</div>`;
+  let fmode = "icono";
+  function pan(el, a, b, rows, cut) {
+    const W = Math.max(760, el.clientWidth || 1000) - 120, S = 34, gap = (S + 6) / W * 100, NL = 2;
+    let its = H.map((h, i) => ({i, x: pctD(h[1], a, b), d: day(h[1])})).filter(o => o.x >= -.01 && o.x <= 100.01);
+    const rest = cut ? its.filter(o => o.d >= cut) : []; if (cut) its = its.filter(o => o.d < cut);
+    const last = Array(NL).fill(100 + gap / 2);
+    its.slice().reverse().forEach(o => { let best = 0, bx = -Infinity;
+      for (let L = 0; L < NL; L++) { const dx = Math.min(o.x, last[L] - gap); if (dx > bx + .01) { bx = dx; best = L; } }
+      o.dx = Math.max(gap / 2, bx); o.L = best; last[best] = o.dx; });
+    const LS = S + (fmode === "icono" ? 28 : 10), UL = Math.max(1, ...its.map(o => o.L + 1)), HH = UL * LS + 22;
+    let lines = "";
+    const hb = its.map(o => { const top = 14 + o.L * LS, ec = ECOLF[(EONF.find(inR(H[o.i][1])) || EONF[3])[2]];
+      lines += `<line class="up" x1="${o.dx}%" y1="${top}" x2="${o.x}%" y2="0"/>`;
+      return `<button data-i="${o.i}" title="${esc(H[o.i][0])} · día ${fd(H[o.i][1]).d}, ${fd(H[o.i][1]).h}" style="left:${o.dx}%;top:${top}px;--ec:${ec}">${ill(o.i)}${fmode === "icono" ? `<small class="fdt">${fd(H[o.i][1]).d.replace(/ de (\S{3})\S*/, " $1")}</small>` : ""}</button>`; }).join("");
+    if (cut) { const x0 = pctD(E * (1 - cut / 365), a, b);
+      
+      var br = `<span class="btx" style="right:0;left:auto;transform:none;bottom:2px;top:auto;text-align:right;white-space:nowrap">Los otros ${rest.length} hitos, en el Fanerozoico ↓</span>`; }
+    const hits = `<div class="fhit dn" style="height:${HH}px"><svg aria-hidden="true">${lines}</svg>${hb}${cut ? br : ""}</div>`;
+    let ticks = "";
+    const maA = E * (1 - a / 365), maB = E * (1 - b / 365), spn = maA - maB, stp = spn > 2500 ? 500 : spn > 800 ? 250 : 50;
+    let mat = ""; for (let m = Math.floor(maA / stp) * stp; m >= 0; m -= stp) { const x = pctD(m, a, b); if (x >= 0 && x <= 100.1 && !(a === 0 && m > E - stp * .3)) mat += `<i style="left:${x}%"></i><span style="left:${x}%;${x < 2 ? "transform:none" : x > 98 ? "transform:translateX(-100%)" : ""}">${nf(m)}</span>`; }
+    mat += a === 0 ? `<span style="left:0%;transform:none">4.540</span>` : "";
+    /* calendario: bloques de meses alternos con el nombre completo y, en los tramos cortos, marcas de días */
+    let mb = "", dk = "", acc0 = 0;
+    ML.forEach((l, k) => { const x0 = Math.max(a, acc0), x1 = Math.min(b, acc0 + l);
+      if (x1 > x0) { const w = (x1 - x0) / (b - a) * 100, px = w / 100 * W;
+        mb += `<i class="${k % 2 ? "par" : ""}" style="width:${w}%" title="${MN[k]}">${px > MN[k].length * 7.2 + 8 ? MN[k] : px > 34 ? MN[k].slice(0, 3) + "." : ""}</i>`;
+        if (b - a <= 200) for (let d = 1; d <= l; d++) { const dd = acc0 + d - 1; if (dd < a || dd >= b) continue;
+          const st = b - a > 60 ? 5 : 1, lab = d === 1 || (b - a > 60 ? d % 10 === 0 && d <= l - 4 : d % 5 === 0 && d <= l - 2);
+          if ((d - 1) % st === 0 || d % 5 === 0) dk += `<i class="${lab ? "lg" : ""}" style="left:${(dd - a) / (b - a) * 100}%"></i>${lab ? `<span style="left:${(dd + .5 - a) / (b - a) * 100}%">${d}</span>` : ""}`; } }
+      acc0 += l; });
+    /* fechas de los hitos sobre la línea del mes */
+    const corta = ma => fd(ma).d.replace(/ de (\S{3})\S*/, " $1");
+    const seen = {}, rowsEnd = [-1, -1, -1, -1]; let dts = "", nr = 0;
+    its.slice().sort((p, q) => p.x - q.x).forEach(o => { const t = corta(H[o.i][1]); if (seen[t]) return; seen[t] = 1;
+      const tw = (t.length * 6.3 + 10) / W * 100, cx = Math.min(100 - tw / 2, Math.max(tw / 2, o.x));
+      let r = 0; while (r < 3 && cx - tw / 2 < rowsEnd[r]) r++; rowsEnd[r] = cx + tw / 2; nr = Math.max(nr, r + 1);
+      dts += `<i style="left:${o.x}%"></i><span style="left:${cx}%;top:${3 + r * 16}px"><b style="height:${3 + r * 16}px;margin-left:${(o.x - cx) / 100 * W}px"></b>${t}</span>`; });
+    if (fmode !== "mes") dts = "";
+    ticks = `<div class="fmb">${mb}${dts ? `<div class="fmk">${dts.replace(/<span[^]*?<\/span>/g, "")}</div>` : ""}</div>${dts ? `<div class="fdts" style="height:${nr * 16 + 6}px">${dts.replace(/<i [^>]*><\/i>/g, "")}</div>` : ""}`;
+    el.innerHTML = `<div class="fin"><div class="frow"><span>Hace (Ma)</span><div class="fmes fma">${mat}</div></div>` + rows.map(r => `<div class="frow"><span>${r[0]}</span>${r[1]}</div>`).join("") + `<div class="frow"><span>Hitos</span>${hits}</div>` + `<div class="frow"><span>Mes</span><div>${ticks}</div></div>`
+      + `</div>`;
+    { const fh = el.querySelector(".fhit"), bars = el.querySelectorAll(".fbar"), lb = bars[bars.length - 1];
+      if (fh && lb) { const dlt = fh.getBoundingClientRect().top - lb.getBoundingClientRect().bottom; if (dlt > 0) fh.querySelectorAll("line.up").forEach(l => l.setAttribute("y2", -dlt)); } }
+  }
+  function eraBar(list, col, a, b, el, pre) {
+    const Wp = Math.max(760, el.clientWidth || 1000) - 152;
+    const segs = list.filter(u => day(u[1]) > a && day(Math.min(u[0], E)) < b).map((u, k) => { const x0 = Math.max(a, day(Math.min(u[0], E))), x1 = Math.min(b, day(u[1]));
+      return {u, k, l: (x0 - a) / (b - a) * 100, w: (x1 - x0) / (b - a) * 100}; });
+    const fits = g => g.w / 100 * Wp > g.u[2].length * 6.6 + 12;
+    let lastR = [-1, -1, -1, -1], call = "", n = 0;
+    const html = segs.map(g => `<i style="width:${g.w}%;background:${col(g.u, g.k)};color:#fff" title="Era ${g.u[2]} · de hace ${nf(Math.min(g.u[0], E), 1)} a ${nf(g.u[1], 1)} Ma">${fits(g) ? g.u[2] : ""}</i>`).join("");
+    segs.filter(g => !fits(g)).forEach(g => { const c = g.l + g.w / 2, tw = (g.u[2].length * 7 + 14) / Wp * 100;
+      const cc = Math.min(c, 100 - tw / 2 + .3); let r = 0; while (r < 3 && cc - tw / 2 < lastR[r]) r++; lastR[r] = cc + tw / 2; n = Math.max(n, r + 1);
+      const cx = Math.min(c, 100 - tw / 2 + .3), off = (c - cx) / 100 * Wp;
+      call += `<span style="left:${cx}%;top:${r * 17}px;color:${col(g.u, g.k)}"><i style="height:${4 + r * 17}px;top:${-r * 17 - 4}px;margin-left:${off}px"></i>${g.u[2]}</span>`; });
+    return `<div><div class="fbar">${pre || ""}${html}</div>${call ? `<div class="fcall" style="height:${n * 17 + 4}px">${call}</div>` : ""}</div>`;
+  }
+  function drawFull() {
+    const a2 = day(538.8);
+    pan($("#fpan"), 0, 365, [["Eones", bar(EONF, u => ECOLF[u[2]], 0, 365, 5)], ["Eras", eraBar(ERAS, (u, k) => ERC[k], 0, 365, $("#fpan"), `<i style="width:${(E - 4031) / E * 100}%;background:var(--sea);color:var(--soft)">sin eras</i>`)]], a2);
+    const gris = t => `<div class="fbar"><i style="width:100%;background:var(--sea);color:var(--soft)">${t}</i></div>`;
+    const Z = [
+      [EONF[0], [["Eras", gris("El Hádico no tiene eras formales")]]],
+      [EONF[1], [["Eras", eraBar(ERAS.slice(0, 4), (u, k) => ERC[k], day(4031), day(2500), $("#fpan"))]]],
+      [EONF[2], [["Eras", eraBar(ERAS.slice(4, 7), (u, k) => ERC[4 + k], day(2500), a2, $("#fpan"))]]],
+      [EONF[3], [["Eras", eraBar(ERAS.slice(7), (u, k) => ERC[7 + k], a2, 365, $("#fpan"))]]]];
+    $("#fzooms").innerHTML = Z.map(([u], k) => { const d0 = fd(Math.min(u[0], E)).d, d1 = u[1] ? fd(u[1]).d : "31 de diciembre", n = H.filter(h => inR(h[1])(u) || (k === 0 && h[1] >= E)).length;
+      return `<h2 class="fh2"><span class="fsw" style="background:${ECOLF[u[2]]}"></span>Eón ${u[2]} <small>del ${d0} al ${d1} · hace ${nf(Math.min(u[0], E), 1)}–${nf(u[1], 1)} Ma · ${n} ${n === 1 ? "hito" : "hitos"}</small></h2><div class="fpan" id="fz${k}"></div>`; }).join("");
+    Z.forEach(([u, rows], k) => pan($("#fz" + k), day(Math.min(u[0], E)), u[1] ? day(u[1]) : 365, rows));
+
+  }
+  drawFull();
+  ["#fpan", "#fzooms"].forEach(q => $(q).addEventListener("click", e => { const b = e.target.closest("button[data-i]"); if (b) ficha(+b.dataset.i); }));
+  let fT; addEventListener("resize", () => { clearTimeout(fT); fT = setTimeout(drawFull, 150); });
+  document.querySelector("#tabs").addEventListener("click", e => { const b = e.target.closest("button"); if (b && b.dataset.v === "full") requestAnimationFrame(drawFull); });
+}
+
+/* ordena y coloca (prueba) */
+{
+  const SEL = [0, 2, 3, 4, 5, 8, 10, 14, 18, 22];
+  let ord = [], pos = {}, moved = {};
+  const shuffle = a => { const b = a.slice(); for (let k = b.length - 1; k > 0; k--) { const j = Math.floor(Math.random() * (k + 1)); [b[k], b[j]] = [b[j], b[k]]; }
+    return b.every((v, k) => v === a[k]) ? shuffle(a) : b; };
+  const short = d => fecha(d, false).txt.replace(/ de (\S{3})\S*/, " $1");
+  let picked = [];
+  function list(check) {
+    const rest = SEL.length - picked.length;
+    $("#opick").innerHTML = check ? "" : ord.map(i => `<button type="button" data-p="${i}" ${picked.includes(i) ? "disabled" : ""}>${ill(i)}${esc(H[i][0])}</button>`).join("");
+    $("#olist").innerHTML = picked.map((i, k) => { const ok = SEL[k] === i;
+      return `<li data-i="${i}" class="${check ? (ok ? "ok" : "no") : ""}"><span class="n">${k + 1}</span>${check ? `${ill(i)}<em>${esc(H[i][0])}<br><span class="pos">${ok ? "✓ Bien colocado" : "Va en el puesto " + (SEL.indexOf(i) + 1)} · ${haceMa(H[i][1])}</span></em>` : `<button type="button" class="back" data-b="${i}" aria-label="Quitar ${esc(H[i][0])} de la lista">${ill(i)}<em>${esc(H[i][0])}</em><span class="pos">quitar ✕</span></button>`}</li>`; }).join("")
+      + (check ? "" : Array.from({length: rest}, (_, k) => `<li class="empty"><span class="n">${picked.length + k + 1}</span>${k === 0 ? "Pulsa el siguiente hito" : ""}</li>`).join(""));
+    $("#ochk").disabled = picked.length < SEL.length;
+  }
+  function start() {
+    ord = shuffle(SEL); picked = []; pos = {}; moved = {};
+    $("#ord1").hidden = false; $("#ord2").hidden = true; $("#os1").className = "on"; $("#os2").className = "";
+    $("#onext").hidden = true; $("#ochk").hidden = false; $("#ochk2").disabled = false; $("#ores1").innerHTML = ""; $("#ores2").innerHTML = ""; list(false);
+  }
+  $("#opick").addEventListener("click", e => { const b = e.target.closest("[data-p]"); if (!b) return; picked.push(+b.dataset.p); list(false); });
+  $("#olist").addEventListener("click", e => { const b = e.target.closest("[data-b]"); if (!b) return; picked = picked.filter(i => i !== +b.dataset.b); list(false); });
+  $("#ochk").onclick = () => { const n = picked.filter((v, k) => SEL[k] === v).length; list(true); $("#ochk").hidden = true; $("#onext").hidden = false;
+    $("#ores1").innerHTML = `<div class="res"><b>${n} de ${SEL.length} en su sitio.</b> ${n === SEL.length ? "Ordenar suele resultar bastante fácil." : "Fíjate en los que no están en su sitio."} Ahora viene lo difícil: ¿cuánto tiempo hay entre uno y otro?</div>`; };
+  /* paso 2 */
+  const ms = () => ML.map((l, k) => `<i class="${k % 2 ? "par" : ""}" style="width:${l / 365 * 100}%"></i>`).join("");
+  function rows(check) {
+    $("#omh").innerHTML = ML.map((l, k) => `<span style="width:${l / 365 * 100}%">${MN[k].slice(0, 3)}</span>`).join("");
+    $("#orows").innerHTML = SEL.map(i => { const d = pos[i] ?? 0, t = day(H[i][1]), x = d / 365 * 100, tx = t / 365 * 100;
+      return `<div class="orow"><b>${esc(H[i][0])}</b><div class="otrack" data-i="${i}"><div class="ms">${ms()}</div>${check ? `<span class="ogap" style="left:${Math.min(x, tx)}%;width:${Math.abs(tx - x)}%"></span><span class="otrue" style="left:${tx}%" title="Fecha real: ${fecha(t, false).txt}"></span>` : ""}<button type="button" class="othumb ${moved[i] ? "" : "new"}" data-i="${i}" style="left:${x}%" role="slider" aria-label="${esc(H[i][0])}" aria-valuemin="0" aria-valuemax="365" aria-valuenow="${Math.round(d)}" aria-valuetext="${moved[i] ? short(d) : "sin colocar"}">${ill(i)}</button></div>
+        <span class="od">${check ? `tú: ${short(d)}<br><b style="color:#2e8b57">real: ${short(t)}</b>` : moved[i] ? short(d) : "sin colocar"}</span></div>`; }).join("");
+  }
+  $("#onext").onclick = () => { $("#ord1").hidden = true; $("#ord2").hidden = false; $("#os1").className = ""; $("#os2").className = "on"; rows(false); };
+  let dragT = null;
+  const setFrom = (tr, cx) => { const r = tr.getBoundingClientRect(), i = +tr.dataset.i; pos[i] = Math.max(0, Math.min(364.99, (cx - r.left) / r.width * 365)); moved[i] = true; };
+  const paint = i => { const th = document.querySelector(`.othumb[data-i="${i}"]`), od = th.closest(".orow").querySelector(".od");
+    th.style.left = pos[i] / 365 * 100 + "%"; th.classList.remove("new"); od.textContent = short(pos[i]); th.setAttribute("aria-valuenow", Math.round(pos[i])); th.setAttribute("aria-valuetext", short(pos[i])); };
+  $("#orows").addEventListener("pointerdown", e => { const tr = e.target.closest(".otrack"); if (!tr || $("#ochk2").disabled) return; e.preventDefault(); dragT = tr; tr.setPointerCapture(e.pointerId); setFrom(tr, e.clientX); paint(+tr.dataset.i); });
+  $("#orows").addEventListener("pointermove", e => { if (!dragT) return; setFrom(dragT, e.clientX); paint(+dragT.dataset.i); });
+  ["pointerup", "pointercancel"].forEach(t => $("#orows").addEventListener(t, () => { dragT = null; }));
+  $("#orows").addEventListener("keydown", e => { const th = e.target.closest(".othumb"); if (!th || $("#ochk2").disabled) return; const i = +th.dataset.i, st = e.shiftKey ? 30 : 3;
+    if (e.key === "ArrowRight" || e.key === "ArrowLeft") { e.preventDefault(); pos[i] = Math.max(0, Math.min(364.99, (pos[i] ?? 0) + (e.key === "ArrowRight" ? st : -st))); moved[i] = true; paint(i); } });
+  $("#ochk2").onclick = () => {
+    const miss = SEL.filter(i => !moved[i]);
+    if (miss.length) { $("#ores2").innerHTML = `<div class="res">Te falta colocar ${miss.length === 1 ? "un hito" : miss.length + " hitos"}: ${miss.map(i => esc(H[i][0])).join(", ")}.</div>`; return; }
+    rows(true); $("#ochk2").disabled = true;
+    const err = SEL.map(i => pos[i] - day(H[i][1])), ab = err.map(Math.abs), m = ab.reduce((p, q) => p + q, 0) / err.length;
+    const early = err.filter(v => v < -15).length, late = err.filter(v => v > 15).length, close = ab.filter(v => v <= 15).length;
+    const worst = SEL[ab.indexOf(Math.max(...ab))];
+    $("#ores2").innerHTML = `<div class="res"><b>${close} de ${SEL.length} a menos de 15 días de su fecha real.</b> De media te has desviado ${nf(m, 0)} días, que en tiempo real son unos ${nf(m / 365 * E, 0)} millones de años.<br>
+      ${early > late ? `Has colocado ${early} hitos <b>antes</b> de su fecha real. Es lo más habitual: tendemos a repartirlos por todo el año, cuando la mayoría se amontonan al final.` : late > early ? `Has colocado ${late} hitos <b>después</b> de su fecha real.` : "Tus errores se reparten hacia los dos lados."}
+      La mayor diferencia está en <b>${esc(H[worst][0])}</b>, que ocurrió el ${fecha(day(H[worst][1]), false).txt}.</div>
+      <div class="idea"><b>Para pensar:</b> <span>¿Por qué ordenar los hitos resulta más fácil que colocarlos en el año? ¿Qué parte del año ocupa la vida formada solo por microorganismos?</span></div>`;
+  };
+  $("#oagain").onclick = start;
+  start();
+}
+
+/* pestañas */
+document.querySelector("#tabs").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  document.querySelectorAll("#tabs button").forEach(x => x.setAttribute("aria-selected", x === b));
+  document.querySelectorAll(".view").forEach(v => v.hidden = v.id !== "v-" + b.dataset.v);
+});
+}
+</script>
+</body>
+</html>
